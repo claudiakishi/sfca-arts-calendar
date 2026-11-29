@@ -1,153 +1,17 @@
 {
  "events": [
   {
-   "id": "3641da76-89c3-45ea-9900-ade15991a1ad",
-   "slug": "small-business-saturday-in-hanapepe-town",
-   "title": "Small Business Saturday in Hanapepe Town",
-   "shortDesc": "The Hanapepe Business & Community Association will host Small Business Saturday in Historic Hanapepe —  Kauai&",
-   "startDate": "2026-11-28T00:00:00.000Z",
-   "startTime": null,
-   "endDate": "2026-11-28T23:59:59.000Z",
-   "imageUrl": "https://kauaifestivals.com/wp-content/uploads/2026/11/IMG_7967.jpeg",
-   "isFree": true,
-   "isFeatured": false,
-   "ticketUrl": null,
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": "FREE",
-   "island": {
-    "slug": "kauai",
-    "name": "Kauai"
-   },
-   "location": {
-    "name": "Historic Hanapepe Town",
-    "address": null,
-    "city": "Hanapepe"
-   },
-   "categories": [
-    {
-     "slug": "food-drink",
-     "name": "Food & Drink"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/small-business-saturday-in-hanapepe-town"
-  },
-  {
-   "id": "867cb69b-e385-41cb-92b7-a1dd356a2fc5",
-   "slug": "cirque-du-soleil-auana-338",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-11-28T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jba9",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-338"
-  },
-  {
-   "id": "fb2ab9f4-99fa-47c7-82ec-0efa9eb6258b",
-   "slug": "cirque-du-soleil-auana-339",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-11-28T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbFP",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-339"
-  },
-  {
-   "id": "1959a08c-f77e-4712-9f6e-65f5fbf2a2c0",
-   "slug": "the-nutcracker-by-ballet-hawaii-at-prince-waikiki",
-   "title": "The Nutcracker by Ballet Hawaii at Prince Waikiki",
-   "shortDesc": "Celebrate the holiday season with a special mini performance of The Nutcracker by Ballet Hawaii at Prince Waikiki. Enjoy",
-   "startDate": "2026-11-28T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://cdn.sanity.io/images/e5vqq5tb/production/27368cb5703e9d74e468f6f0d090ea7dfa3752a7-8192x5464.jpg?w=1600&auto=format",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.princewaikiki.com/experience/activities-events/?eventId=mini-performances-of-the-nutcracker-by-ballet-hawaii-bb407101&preselectedDate=2026-11-28",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": null,
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "festivals",
-     "name": "Festivals"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/the-nutcracker-by-ballet-hawaii-at-prince-waikiki"
-  },
-  {
-   "id": "cee8b874-b9fd-4354-8c78-fe80405fb168",
-   "slug": "the-book-of-mormon-touring-3",
+   "id": "92394bd4-3be5-485c-b38c-58604b8f62c1",
+   "slug": "the-book-of-mormon-touring-5",
    "title": "The Book of Mormon (Touring)",
    "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
-   "startDate": "2026-11-28T00:00:00.000Z",
-   "startTime": "14:00",
+   "startDate": "2026-11-29T00:00:00.000Z",
+   "startTime": "13:00",
    "endDate": null,
    "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-11-28-2026/event/0A00648EB7CB828B",
+   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-11-29-2026/event/0A00648EB7D3829F",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -166,195 +30,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-3"
-  },
-  {
-   "id": "77afdcc7-f273-4613-89ec-3dc224e6ebc1",
-   "slug": "10th-annual-keep-it-kaimuk-saturday",
-   "title": "10th Annual Keep it Kaimukī Saturday",
-   "shortDesc": "Celebrate Small Business Saturday and 10 years of shopping local at the 10th Annual Keep it Kaimukī Saturday. This free,",
-   "startDate": "2026-11-28T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://cdn.sanity.io/images/e5vqq5tb/production/0e17a872fe4a31a9993bebc7ea033ab49c3ba923-2048x1365.jpg?w=1600&auto=format",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.keepitkaimuki.com/",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": null,
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "festivals",
-     "name": "Festivals"
-    },
-    {
-     "slug": "food-drink",
-     "name": "Food & Drink"
-    },
-    {
-     "slug": "markets",
-     "name": "Farmers Markets"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/10th-annual-keep-it-kaimuk-saturday"
-  },
-  {
-   "id": "0c62f2da-63fc-482f-b71d-472f73c28fc5",
-   "slug": "huki-canoe-show-at-polynesian-cultural-center-2026-11-28",
-   "title": "HUKI: Canoe Show at Polynesian Cultural Center",
-   "shortDesc": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
-   "startDate": "2026-11-28T00:00:00.000Z",
-   "startTime": "12:40",
-   "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/huki-hukilau.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
-   "priceMin": 94.95,
-   "priceMax": null,
-   "priceNote": "Included with admission from $94.95",
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-11-28"
-  },
-  {
-   "id": "75d932e3-56c0-4273-9355-483d8195b9ab",
-   "slug": "ha-breath-of-life-evening-show-2026-11-28",
-   "title": "HA: Breath of Life Evening Show",
-   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-   "startDate": "2026-11-28T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": "Included with evening packages",
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
-   },
-   "categories": [
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-11-28"
-  },
-  {
-   "id": "b794c6f8-f53f-476c-b833-e19a199e22e3",
-   "slug": "kupua-by-hailiopua-baker",
-   "title": "Kupua by Haili'ōpua Baker",
-   "shortDesc": "Kupua presents two traditional stories: “Ka ʻEnuhe” and “Ka Puhi a me Ka Loli”",
-   "startDate": "2026-11-28T14:00:00.000Z",
-   "startTime": "14:00",
-   "endDate": "2026-11-28T16:30:00.000Z",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185008290%2F75194497565%2F1%2Foriginal.20260520-041339?w=1024&auto=format%2Ccompress&q=75&sharp=10&s=0f183c480d015adb4e2bcc14a0eac20a",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.eventbrite.com/e/kupua-by-hailiopua-baker-tickets-1989971560506",
-   "priceMin": 9.89,
-   "priceMax": 31.13,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Kumu Kahua Theatre",
-    "address": "46 Merchant St",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "concerts",
-     "name": "Concerts & Live Music"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/kupua-by-hailiopua-baker"
-  },
-  {
-   "id": "72b99e9a-614b-4163-b648-a8e5dba40d0f",
-   "slug": "a-reading-of-david-auburns-proof",
-   "title": "A Reading of David Auburn’s Proof",
-   "shortDesc": "In the Pulitzer and Tony-winning Proof, David Auburn has fashioned an exhilarating and assured play – a subtle and gripping exploration of loss, guilt,…",
-   "startDate": "2026-11-29T00:00:00.000Z",
-   "startTime": "19:00",
-   "endDate": null,
-   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/11/1794819400986-efb1eef4-2f22-409a-bcc2-8ac7ba7afd3a_1-e1794862543126.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://proartsmaui.org/event/a-reading-of-david-auburns-proof/",
-   "priceMin": 4,
-   "priceMax": 11,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "ProArts Playhouse",
-    "address": "1280 South Kihei Road",
-    "city": "Kihei"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/a-reading-of-david-auburns-proof"
+   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-5"
   },
   {
    "id": "c1b3416d-6673-496b-84cc-be502ef91988",
@@ -389,6 +65,38 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-340"
   },
   {
+   "id": "72b99e9a-614b-4163-b648-a8e5dba40d0f",
+   "slug": "a-reading-of-david-auburns-proof",
+   "title": "A Reading of David Auburn’s Proof",
+   "shortDesc": "In the Pulitzer and Tony-winning Proof, David Auburn has fashioned an exhilarating and assured play – a subtle and gripping exploration of loss, guilt,…",
+   "startDate": "2026-11-29T00:00:00.000Z",
+   "startTime": "19:00",
+   "endDate": null,
+   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/11/1794819400986-efb1eef4-2f22-409a-bcc2-8ac7ba7afd3a_1-e1794862543126.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://proartsmaui.org/event/a-reading-of-david-auburns-proof/",
+   "priceMin": 4,
+   "priceMax": 11,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "ProArts Playhouse",
+    "address": "1280 South Kihei Road",
+    "city": "Kihei"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/a-reading-of-david-auburns-proof"
+  },
+  {
    "id": "70542c2d-a9d0-4c67-b7ce-54504add4155",
    "slug": "cirque-du-soleil-auana-341",
    "title": "Cirque du Soleil: Auana",
@@ -419,38 +127,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-341"
-  },
-  {
-   "id": "92394bd4-3be5-485c-b38c-58604b8f62c1",
-   "slug": "the-book-of-mormon-touring-5",
-   "title": "The Book of Mormon (Touring)",
-   "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
-   "startDate": "2026-11-29T00:00:00.000Z",
-   "startTime": "13:00",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-11-29-2026/event/0A00648EB7D3829F",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-5"
   },
   {
    "id": "3c5a84fe-ed0a-495f-8d6d-7d7b0560568f",
@@ -487,6 +163,42 @@
     }
    ],
    "url": "https://alohacalendar.com/events/l-kokoa-commemorating-the-independence-day-of-the-hawaiian-kingdom"
+  },
+  {
+   "id": "8c72dd24-53bc-4d59-964a-c19debb5456f",
+   "slug": "kupua-by-hailiopua-baker-2026-11-29",
+   "title": "Kupua by Haili'ōpua Baker",
+   "shortDesc": "Kupua presents two traditional stories: “Ka ʻEnuhe” and “Ka Puhi a me Ka Loli”",
+   "startDate": "2026-11-29T14:00:00.000Z",
+   "startTime": "14:00",
+   "endDate": "2026-11-29T16:30:00.000Z",
+   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185008290%2F75194497565%2F1%2Foriginal.20260520-041339?w=1024&auto=format%2Ccompress&q=75&sharp=10&s=0f183c480d015adb4e2bcc14a0eac20a",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.eventbrite.com/e/kupua-by-hailiopua-baker-tickets-1989971620686",
+   "priceMin": 9.89,
+   "priceMax": 31.13,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Kumu Kahua Theatre",
+    "address": "46 Merchant St",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "concerts",
+     "name": "Concerts & Live Music"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/kupua-by-hailiopua-baker-2026-11-29"
   },
   {
    "id": "c49bdf06-7dfc-4522-8e73-897a4ad20c73",
@@ -637,6 +349,106 @@
    "url": "https://alohacalendar.com/events/anahola-farmers-market-2026-11-30"
   },
   {
+   "id": "bb68f633-7985-4106-a919-240b4a778ef3",
+   "slug": "ha-breath-of-life-evening-show-2026-12-01",
+   "title": "HA: Breath of Life Evening Show",
+   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+   "startDate": "2026-12-01T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.polynesia.com/packages",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": "Included with evening packages",
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Polynesian Cultural Center",
+    "address": "55-370 Kamehameha Hwy",
+    "city": "Laie"
+   },
+   "categories": [
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-01"
+  },
+  {
+   "id": "6a9930c9-61b1-4667-b438-784a9df53613",
+   "slug": "world-aids-day",
+   "title": "World AIDS Day",
+   "shortDesc": "Join us as we come together to reflect on the progress made and the work still ahead in the fight!",
+   "startDate": "2026-12-01T00:00:00.000Z",
+   "startTime": "14:00",
+   "endDate": null,
+   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/06/IMG_1707.jpg",
+   "isFree": true,
+   "isFeatured": false,
+   "ticketUrl": "https://proartsmaui.org/event/world-aids-day-dec-1-2026/",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "ProArts Playhouse",
+    "address": "1280 South Kihei Road",
+    "city": "Kihei"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/world-aids-day"
+  },
+  {
+   "id": "b8320a6e-92ab-45a8-bb96-ce17e7c2a373",
+   "slug": "the-book-of-mormon-touring-8",
+   "title": "The Book of Mormon (Touring)",
+   "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
+   "startDate": "2026-12-01T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-01-2026/event/0A00648EB7E082B0",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-8"
+  },
+  {
    "id": "37352b2f-3a6c-4fdc-b8fd-c24c2ac6ec13",
    "slug": "huki-canoe-show-at-polynesian-cultural-center-2026-12-01",
    "title": "HUKI: Canoe Show at Polynesian Cultural Center",
@@ -675,106 +487,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-01"
-  },
-  {
-   "id": "bb68f633-7985-4106-a919-240b4a778ef3",
-   "slug": "ha-breath-of-life-evening-show-2026-12-01",
-   "title": "HA: Breath of Life Evening Show",
-   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-   "startDate": "2026-12-01T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": "Included with evening packages",
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
-   },
-   "categories": [
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-01"
-  },
-  {
-   "id": "b8320a6e-92ab-45a8-bb96-ce17e7c2a373",
-   "slug": "the-book-of-mormon-touring-8",
-   "title": "The Book of Mormon (Touring)",
-   "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
-   "startDate": "2026-12-01T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-01-2026/event/0A00648EB7E082B0",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-8"
-  },
-  {
-   "id": "6a9930c9-61b1-4667-b438-784a9df53613",
-   "slug": "world-aids-day",
-   "title": "World AIDS Day",
-   "shortDesc": "Join us as we come together to reflect on the progress made and the work still ahead in the fight!",
-   "startDate": "2026-12-01T00:00:00.000Z",
-   "startTime": "14:00",
-   "endDate": null,
-   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/06/IMG_1707.jpg",
-   "isFree": true,
-   "isFeatured": false,
-   "ticketUrl": "https://proartsmaui.org/event/world-aids-day-dec-1-2026/",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "ProArts Playhouse",
-    "address": "1280 South Kihei Road",
-    "city": "Kihei"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/world-aids-day"
   },
   {
    "id": "e13176d4-6a0f-42b5-a48b-5358e75c078d",
@@ -917,38 +629,6 @@
    "url": "https://alohacalendar.com/events/makai-music-art-festival-kauai-2026-12-02"
   },
   {
-   "id": "798e396f-3caa-40e1-8e6c-2576f3754ff8",
-   "slug": "the-book-of-mormon-touring-10",
-   "title": "The Book of Mormon (Touring)",
-   "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
-   "startDate": "2026-12-03T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-03-2026/event/0A00648EB7E882C2",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-10"
-  },
-  {
    "id": "abb22b3a-3889-4889-92e9-f00398f547e4",
    "slug": "cirque-du-soleil-auana-345",
    "title": "Cirque du Soleil: Auana",
@@ -979,78 +659,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-345"
-  },
-  {
-   "id": "7a49b26a-3f3c-4674-a2f8-3c687aceae51",
-   "slug": "ha-breath-of-life-evening-show-2026-12-03",
-   "title": "HA: Breath of Life Evening Show",
-   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-   "startDate": "2026-12-03T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": "Included with evening packages",
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
-   },
-   "categories": [
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-03"
-  },
-  {
-   "id": "53388625-8325-422d-af2f-3ffc9c5e8084",
-   "slug": "keiki-craft-storytime",
-   "title": "Keiki Craft & Storytime",
-   "shortDesc": "Join us at Hui No‘eau for a sweet morning of stories, creativity, and connection! Keiki Craft & Storytime invites our littlest artists and their grown-ups to…",
-   "startDate": "2026-12-03T00:00:00.000Z",
-   "startTime": "10:00",
-   "endDate": null,
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1791936960040-BPJXWWWBJNRWGHN7BDO3/KCAST-+FLYER+%281%29.png",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.huinoeau.com/art-events/2025/8/hui-holidays-2026-sa84y-h2nhp-8pzaa-p6jg6",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "Hui Noʻeau Visual Arts Center",
-    "address": "2841 Baldwin Ave",
-    "city": "Makawao"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/keiki-craft-storytime"
   },
   {
    "id": "1b493478-6cb9-4997-b0b1-1f50e5c2ad75",
@@ -1093,17 +701,89 @@
    "url": "https://alohacalendar.com/events/hui-holidays-2026-kaluanui-night-market"
   },
   {
-   "id": "cc9daaf1-0914-488e-bf7c-c88d8037f864",
-   "slug": "cirque-du-soleil-auana-344",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "id": "53388625-8325-422d-af2f-3ffc9c5e8084",
+   "slug": "keiki-craft-storytime",
+   "title": "Keiki Craft & Storytime",
+   "shortDesc": "Join us at Hui No‘eau for a sweet morning of stories, creativity, and connection! Keiki Craft & Storytime invites our littlest artists and their grown-ups to…",
    "startDate": "2026-12-03T00:00:00.000Z",
-   "startTime": "17:30",
+   "startTime": "10:00",
    "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1791936960040-BPJXWWWBJNRWGHN7BDO3/KCAST-+FLYER+%281%29.png",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jb14",
+   "ticketUrl": "https://www.huinoeau.com/art-events/2025/8/hui-holidays-2026-sa84y-h2nhp-8pzaa-p6jg6",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "Hui Noʻeau Visual Arts Center",
+    "address": "2841 Baldwin Ave",
+    "city": "Makawao"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/keiki-craft-storytime"
+  },
+  {
+   "id": "7a49b26a-3f3c-4674-a2f8-3c687aceae51",
+   "slug": "ha-breath-of-life-evening-show-2026-12-03",
+   "title": "HA: Breath of Life Evening Show",
+   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+   "startDate": "2026-12-03T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.polynesia.com/packages",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": "Included with evening packages",
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Polynesian Cultural Center",
+    "address": "55-370 Kamehameha Hwy",
+    "city": "Laie"
+   },
+   "categories": [
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-03"
+  },
+  {
+   "id": "798e396f-3caa-40e1-8e6c-2576f3754ff8",
+   "slug": "the-book-of-mormon-touring-10",
+   "title": "The Book of Mormon (Touring)",
+   "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
+   "startDate": "2026-12-03T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-03-2026/event/0A00648EB7E882C2",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -1112,8 +792,8 @@
     "name": "Oahu"
    },
    "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
     "city": "Honolulu"
    },
    "categories": [
@@ -1122,7 +802,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-344"
+   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-10"
   },
   {
    "id": "773c4ad8-543d-4e72-8aa6-71c2d66cec1e",
@@ -1165,6 +845,38 @@
    "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-03"
   },
   {
+   "id": "cc9daaf1-0914-488e-bf7c-c88d8037f864",
+   "slug": "cirque-du-soleil-auana-344",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-03T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jb14",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-344"
+  },
+  {
    "id": "5da1cd05-d566-4358-b5bf-bd57537836af",
    "slug": "kauai-museum-1st-thursday-courtyard-market-2026-12-03",
    "title": "Kauai Museum 1st Thursday Courtyard Market",
@@ -1203,6 +915,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/kauai-museum-1st-thursday-courtyard-market-2026-12-03"
+  },
+  {
+   "id": "8b208d75-338b-4146-8223-27f6e2b7d4e4",
+   "slug": "cirque-du-soleil-auana-347",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-04T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbGa",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-347"
   },
   {
    "id": "47f49078-2d7c-461f-b070-4ba082681448",
@@ -1245,38 +989,6 @@
    "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-04"
   },
   {
-   "id": "8b208d75-338b-4146-8223-27f6e2b7d4e4",
-   "slug": "cirque-du-soleil-auana-347",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-04T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbGa",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-347"
-  },
-  {
    "id": "285bbb24-5062-476a-9294-57eae3ece0ec",
    "slug": "ha-breath-of-life-evening-show-2026-12-04",
    "title": "HA: Breath of Life Evening Show",
@@ -1313,38 +1025,6 @@
    "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-04"
   },
   {
-   "id": "c73aeb12-80be-4d8c-8c17-b3e52b21c333",
-   "slug": "the-book-of-mormon-touring-11",
-   "title": "The Book of Mormon (Touring)",
-   "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
-   "startDate": "2026-12-04T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-04-2026/event/0A00648EB7EC82CA",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-11"
-  },
-  {
    "id": "6b2d93a6-e6eb-4c1e-a7a0-f39aba57305b",
    "slug": "cirque-du-soleil-auana-346",
    "title": "Cirque du Soleil: Auana",
@@ -1375,46 +1055,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-346"
-  },
-  {
-   "id": "19f6f80b-7098-492c-83b2-46c4483c92b9",
-   "slug": "makalii-rising",
-   "title": "Makali’i Rising",
-   "shortDesc": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
-   "startDate": "2026-12-04T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/09/Makahiki-square-rev-e1795643703707.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://proartsmaui.org/event/makahiki-dec-4-2026/",
-   "priceMin": 21.2,
-   "priceMax": 42.4,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "ProArts Playhouse",
-    "address": "1280 South Kihei Road",
-    "city": "Kihei"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/makalii-rising"
   },
   {
    "id": "74f50878-6c1a-4220-b30f-cceb16ffe1e0",
@@ -1455,6 +1095,78 @@
     }
    ],
    "url": "https://alohacalendar.com/events/aloha-christmas-lobby-party-at-romer-house-waikiki"
+  },
+  {
+   "id": "c73aeb12-80be-4d8c-8c17-b3e52b21c333",
+   "slug": "the-book-of-mormon-touring-11",
+   "title": "The Book of Mormon (Touring)",
+   "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
+   "startDate": "2026-12-04T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-04-2026/event/0A00648EB7EC82CA",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-11"
+  },
+  {
+   "id": "19f6f80b-7098-492c-83b2-46c4483c92b9",
+   "slug": "makalii-rising",
+   "title": "Makali’i Rising",
+   "shortDesc": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
+   "startDate": "2026-12-04T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/09/Makahiki-square-rev-e1795643703707.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://proartsmaui.org/event/makahiki-dec-4-2026/",
+   "priceMin": 21.2,
+   "priceMax": 42.4,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "ProArts Playhouse",
+    "address": "1280 South Kihei Road",
+    "city": "Kihei"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/makalii-rising"
   },
   {
    "id": "669b137a-70fb-43d7-894b-48a24faa1e4d",
@@ -1569,17 +1281,17 @@
    "url": "https://alohacalendar.com/events/friday-night-funny-tipsy-pig-ii-dec-4th"
   },
   {
-   "id": "b572cb96-40e2-48e9-b51d-1eeba530379d",
-   "slug": "cirque-du-soleil-auana-349",
+   "id": "d25f5419-0fcf-42db-97f1-1a261ba9be63",
+   "slug": "cirque-du-soleil-auana-348",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
    "startDate": "2026-12-05T00:00:00.000Z",
-   "startTime": "20:00",
+   "startTime": "17:30",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbFS",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jb1F",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -1598,7 +1310,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-349"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-348"
   },
   {
    "id": "fd240664-cfd0-4d84-ac49-4c97ac9ec6ee",
@@ -1631,6 +1343,258 @@
     }
    ],
    "url": "https://alohacalendar.com/events/iration-2026-12-05"
+  },
+  {
+   "id": "b572cb96-40e2-48e9-b51d-1eeba530379d",
+   "slug": "cirque-du-soleil-auana-349",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-05T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbFS",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-349"
+  },
+  {
+   "id": "d031a8f7-1d70-496e-b98c-8be2c369f50a",
+   "slug": "the-book-of-mormon-touring-12",
+   "title": "The Book of Mormon (Touring)",
+   "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
+   "startDate": "2026-12-05T00:00:00.000Z",
+   "startTime": "14:00",
+   "endDate": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-05-2026/event/0A00648EB7F082D1",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-12"
+  },
+  {
+   "id": "5986d917-2161-42f3-ba3f-e7f6fe39988b",
+   "slug": "ha-breath-of-life-evening-show-2026-12-05",
+   "title": "HA: Breath of Life Evening Show",
+   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+   "startDate": "2026-12-05T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.polynesia.com/packages",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": "Included with evening packages",
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Polynesian Cultural Center",
+    "address": "55-370 Kamehameha Hwy",
+    "city": "Laie"
+   },
+   "categories": [
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-05"
+  },
+  {
+   "id": "8d00c7df-1e2b-41fd-9c23-ac03aebc76c6",
+   "slug": "makalii-rising-2026-12-05",
+   "title": "Makali’i Rising",
+   "shortDesc": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
+   "startDate": "2026-12-05T00:00:00.000Z",
+   "startTime": "16:00",
+   "endDate": null,
+   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/09/Makahiki-square-rev-e1795643703707.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://proartsmaui.org/event/makahiki-dec-5-2026-4pm/",
+   "priceMin": 21.2,
+   "priceMax": 42.4,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "ProArts Playhouse",
+    "address": "1280 South Kihei Road",
+    "city": "Kihei"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/makalii-rising-2026-12-05"
+  },
+  {
+   "id": "182bb97f-8f16-488f-ab97-4be6cc171f21",
+   "slug": "mele-kalikimaka-ei-nei",
+   "title": "MELE KALIKIMAKA, EI NEI",
+   "shortDesc": "Celebrate the holiday season with Hawaiʻi’s premier musical trio! Fresh off winning six major honors at the 2026 Nā Hōkū Hanohano Awards—including Group of…",
+   "startDate": "2026-12-05T00:00:00.000Z",
+   "startTime": null,
+   "endDate": null,
+   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/10/Ei-Nei-4x5-700px.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Du1I5MAJ",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Hawaii Theatre Center",
+    "address": "1130 Bethel Street",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/mele-kalikimaka-ei-nei"
+  },
+  {
+   "id": "4b94a88c-c2bc-4ebb-bab7-392c2f6d3dbd",
+   "slug": "huki-canoe-show-at-polynesian-cultural-center-2026-12-05",
+   "title": "HUKI: Canoe Show at Polynesian Cultural Center",
+   "shortDesc": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
+   "startDate": "2026-12-05T00:00:00.000Z",
+   "startTime": "12:40",
+   "endDate": null,
+   "imageUrl": "https://www.polynesia.com/globalassets/huki-hukilau.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.polynesia.com/packages",
+   "priceMin": 94.95,
+   "priceMax": null,
+   "priceNote": "Included with admission from $94.95",
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Polynesian Cultural Center",
+    "address": "55-370 Kamehameha Hwy",
+    "city": "Laie"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-05"
+  },
+  {
+   "id": "83f29483-7cb9-4136-b5be-2c29a11a9745",
+   "slug": "makalii-rising-2026-12-05-1",
+   "title": "Makali’i Rising",
+   "shortDesc": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
+   "startDate": "2026-12-05T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/09/Makahiki-square-rev-e1795643703707.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://proartsmaui.org/event/makahiki-dec-5-2026-730pm/",
+   "priceMin": 21.2,
+   "priceMax": 42.4,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "ProArts Playhouse",
+    "address": "1280 South Kihei Road",
+    "city": "Kihei"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/makalii-rising-2026-12-05-1"
   },
   {
    "id": "4b733bb1-f063-4d85-a6f9-6b64174f1504",
@@ -1681,258 +1645,6 @@
    "url": "https://alohacalendar.com/events/the-20th-annual-paradise-studio-tour-2026-12-05"
   },
   {
-   "id": "8d00c7df-1e2b-41fd-9c23-ac03aebc76c6",
-   "slug": "makalii-rising-2026-12-05",
-   "title": "Makali’i Rising",
-   "shortDesc": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
-   "startDate": "2026-12-05T00:00:00.000Z",
-   "startTime": "16:00",
-   "endDate": null,
-   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/09/Makahiki-square-rev-e1795643703707.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://proartsmaui.org/event/makahiki-dec-5-2026-4pm/",
-   "priceMin": 21.2,
-   "priceMax": 42.4,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "ProArts Playhouse",
-    "address": "1280 South Kihei Road",
-    "city": "Kihei"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/makalii-rising-2026-12-05"
-  },
-  {
-   "id": "5986d917-2161-42f3-ba3f-e7f6fe39988b",
-   "slug": "ha-breath-of-life-evening-show-2026-12-05",
-   "title": "HA: Breath of Life Evening Show",
-   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-   "startDate": "2026-12-05T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": "Included with evening packages",
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
-   },
-   "categories": [
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-05"
-  },
-  {
-   "id": "4b94a88c-c2bc-4ebb-bab7-392c2f6d3dbd",
-   "slug": "huki-canoe-show-at-polynesian-cultural-center-2026-12-05",
-   "title": "HUKI: Canoe Show at Polynesian Cultural Center",
-   "shortDesc": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
-   "startDate": "2026-12-05T00:00:00.000Z",
-   "startTime": "12:40",
-   "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/huki-hukilau.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
-   "priceMin": 94.95,
-   "priceMax": null,
-   "priceNote": "Included with admission from $94.95",
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-05"
-  },
-  {
-   "id": "182bb97f-8f16-488f-ab97-4be6cc171f21",
-   "slug": "mele-kalikimaka-ei-nei",
-   "title": "MELE KALIKIMAKA, EI NEI",
-   "shortDesc": "Celebrate the holiday season with Hawaiʻi’s premier musical trio! Fresh off winning six major honors at the 2026 Nā Hōkū Hanohano Awards—including Group of…",
-   "startDate": "2026-12-05T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/10/Ei-Nei-4x5-700px.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Du1I5MAJ",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Hawaii Theatre Center",
-    "address": "1130 Bethel Street",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/mele-kalikimaka-ei-nei"
-  },
-  {
-   "id": "d031a8f7-1d70-496e-b98c-8be2c369f50a",
-   "slug": "the-book-of-mormon-touring-12",
-   "title": "The Book of Mormon (Touring)",
-   "shortDesc": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
-   "startDate": "2026-12-05T00:00:00.000Z",
-   "startTime": "14:00",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/70c/f8408501-c120-4b57-a857-a1711722970c_241621_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-05-2026/event/0A00648EB7F082D1",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-12"
-  },
-  {
-   "id": "83f29483-7cb9-4136-b5be-2c29a11a9745",
-   "slug": "makalii-rising-2026-12-05-1",
-   "title": "Makali’i Rising",
-   "shortDesc": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
-   "startDate": "2026-12-05T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/09/Makahiki-square-rev-e1795643703707.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://proartsmaui.org/event/makahiki-dec-5-2026-730pm/",
-   "priceMin": 21.2,
-   "priceMax": 42.4,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "ProArts Playhouse",
-    "address": "1280 South Kihei Road",
-    "city": "Kihei"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/makalii-rising-2026-12-05-1"
-  },
-  {
-   "id": "d25f5419-0fcf-42db-97f1-1a261ba9be63",
-   "slug": "cirque-du-soleil-auana-348",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-05T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jb1F",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-348"
-  },
-  {
    "id": "570b6120-d6ef-47ab-b056-368c1b417863",
    "slug": "hike-paepoo-a-me-kahanalu",
    "title": "Hōʻike Paepoʻo a me Kahanalu",
@@ -1977,49 +1689,17 @@
    "url": "https://alohacalendar.com/events/hike-paepoo-a-me-kahanalu"
   },
   {
-   "id": "4df829f2-c746-4b8d-b950-d17bdcb8f24d",
-   "slug": "cirque-du-soleil-auana-351",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "id": "d51c65c4-45e5-4693-8e8c-1ffdac13011b",
+   "slug": "makalii-rising-2026-12-06",
+   "title": "Makali’i Rising",
+   "shortDesc": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
    "startDate": "2026-12-06T00:00:00.000Z",
-   "startTime": "20:00",
+   "startTime": "14:00",
    "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/09/Makahiki-square-rev-e1795643703707.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbaN",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-351"
-  },
-  {
-   "id": "03b84dae-941e-4293-b642-34b68ad3f86f",
-   "slug": "magic-in-paradise",
-   "title": "Magic in Paradise",
-   "shortDesc": "Prepare to be dazzled by world-class entertainer and expert in sleight-of-hand magic, Maui’s own David Kuraya.",
-   "startDate": "2026-12-06T00:00:00.000Z",
-   "startTime": "19:00",
-   "endDate": null,
-   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2025/08/proarts-maui-magic-show-e1775872260579.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://proartsmaui.org/event/magic-in-paradise-dec-6-2026/",
+   "ticketUrl": "https://proartsmaui.org/event/makahiki-dec-6-2026/",
    "priceMin": 21.2,
    "priceMax": 42.4,
    "priceNote": null,
@@ -2038,11 +1718,15 @@
      "name": "Family & Keiki"
     },
     {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
      "slug": "arts",
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/magic-in-paradise"
+   "url": "https://alohacalendar.com/events/makalii-rising-2026-12-06"
   },
   {
    "id": "c54118a9-194c-4ac1-a3d0-d10d21160d3e",
@@ -2075,38 +1759,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-14"
-  },
-  {
-   "id": "6364e47e-dedd-41de-9d11-3591bbb4c033",
-   "slug": "masters-of-illusion-up-close-personal",
-   "title": "MASTERS OF ILLUSION – UP CLOSE & PERSONAL",
-   "shortDesc": "Featuring some of the world's best close-up and comedy magicians in an entertaining show for the entire family. It's lively, spontaneous, interactive and,…",
-   "startDate": "2026-12-06T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/10/120626-MOI_4x5_700px.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000EhUyrMAF",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Hawaii Theatre Center",
-    "address": "1130 Bethel Street",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/masters-of-illusion-up-close-personal"
   },
   {
    "id": "49a5e122-465d-4378-8db8-8ac992720207",
@@ -2149,36 +1801,40 @@
    "url": "https://alohacalendar.com/events/mochi-mistletoe-christmas-brunch"
   },
   {
-   "id": "05ed3a57-73fe-4957-a5b7-07a5a7436121",
-   "slug": "maui-pops-orchestra-holiday-pops",
-   "title": "MAUI POPS ORCHESTRA - Holiday Pops",
-   "shortDesc": "MAUI POPS ORCHESTRA -  Holiday Pops",
+   "id": "03b84dae-941e-4293-b642-34b68ad3f86f",
+   "slug": "magic-in-paradise",
+   "title": "Magic in Paradise",
+   "shortDesc": "Prepare to be dazzled by world-class entertainer and expert in sleight-of-hand magic, Maui’s own David Kuraya.",
    "startDate": "2026-12-06T00:00:00.000Z",
-   "startTime": null,
+   "startTime": "19:00",
    "endDate": null,
-   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/3f25fe41d24b3271f6485c37d48bc4254b70ca51.webp",
+   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2025/08/proarts-maui-magic-show-e1775872260579.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://mauiarts.org/show-details/maui-pops-orchestra-holiday-pops-2026",
-   "priceMin": null,
-   "priceMax": null,
+   "ticketUrl": "https://proartsmaui.org/event/magic-in-paradise-dec-6-2026/",
+   "priceMin": 21.2,
+   "priceMax": 42.4,
    "priceNote": null,
    "island": {
     "slug": "maui",
     "name": "Maui"
    },
    "location": {
-    "name": "Maui Arts & Cultural Center",
-    "address": "One Cameron Way",
-    "city": "Kahului"
+    "name": "ProArts Playhouse",
+    "address": "1280 South Kihei Road",
+    "city": "Kihei"
    },
    "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
     {
      "slug": "arts",
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/maui-pops-orchestra-holiday-pops"
+   "url": "https://alohacalendar.com/events/magic-in-paradise"
   },
   {
    "id": "c2af87f4-daf5-4ae5-89b7-30c7d6feb50a",
@@ -2213,80 +1869,100 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-350"
   },
   {
-   "id": "d51c65c4-45e5-4693-8e8c-1ffdac13011b",
-   "slug": "makalii-rising-2026-12-06",
-   "title": "Makali’i Rising",
-   "shortDesc": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
+   "id": "05ed3a57-73fe-4957-a5b7-07a5a7436121",
+   "slug": "maui-pops-orchestra-holiday-pops",
+   "title": "MAUI POPS ORCHESTRA - Holiday Pops",
+   "shortDesc": "MAUI POPS ORCHESTRA -  Holiday Pops",
    "startDate": "2026-12-06T00:00:00.000Z",
-   "startTime": "14:00",
+   "startTime": null,
    "endDate": null,
-   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/09/Makahiki-square-rev-e1795643703707.jpg",
+   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/3f25fe41d24b3271f6485c37d48bc4254b70ca51.webp",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://proartsmaui.org/event/makahiki-dec-6-2026/",
-   "priceMin": 21.2,
-   "priceMax": 42.4,
+   "ticketUrl": "https://mauiarts.org/show-details/maui-pops-orchestra-holiday-pops-2026",
+   "priceMin": null,
+   "priceMax": null,
    "priceNote": null,
    "island": {
     "slug": "maui",
     "name": "Maui"
    },
    "location": {
-    "name": "ProArts Playhouse",
-    "address": "1280 South Kihei Road",
-    "city": "Kihei"
+    "name": "Maui Arts & Cultural Center",
+    "address": "One Cameron Way",
+    "city": "Kahului"
    },
    "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
     {
      "slug": "arts",
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/makalii-rising-2026-12-06"
+   "url": "https://alohacalendar.com/events/maui-pops-orchestra-holiday-pops"
   },
   {
-   "id": "f7b6d0a6-fdd6-4972-8c77-8eaeee481aec",
-   "slug": "ha-breath-of-life-evening-show-2026-12-07",
-   "title": "HA: Breath of Life Evening Show",
-   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-   "startDate": "2026-12-07T00:00:00.000Z",
-   "startTime": "19:30",
+   "id": "4df829f2-c746-4b8d-b950-d17bdcb8f24d",
+   "slug": "cirque-du-soleil-auana-351",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-06T00:00:00.000Z",
+   "startTime": "20:00",
    "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbaN",
    "priceMin": null,
    "priceMax": null,
-   "priceNote": "Included with evening packages",
+   "priceNote": null,
    "island": {
     "slug": "oahu",
     "name": "Oahu"
    },
    "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
    },
    "categories": [
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
     {
      "slug": "arts",
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-07"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-351"
+  },
+  {
+   "id": "6364e47e-dedd-41de-9d11-3591bbb4c033",
+   "slug": "masters-of-illusion-up-close-personal",
+   "title": "MASTERS OF ILLUSION – UP CLOSE & PERSONAL",
+   "shortDesc": "Featuring some of the world's best close-up and comedy magicians in an entertaining show for the entire family. It's lively, spontaneous, interactive and,…",
+   "startDate": "2026-12-06T00:00:00.000Z",
+   "startTime": null,
+   "endDate": null,
+   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/10/120626-MOI_4x5_700px.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000EhUyrMAF",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Hawaii Theatre Center",
+    "address": "1130 Bethel Street",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/masters-of-illusion-up-close-personal"
   },
   {
    "id": "8bfdcb36-24ae-4359-8c4f-46c7bc2572be",
@@ -2369,6 +2045,42 @@
    "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-07"
   },
   {
+   "id": "f7b6d0a6-fdd6-4972-8c77-8eaeee481aec",
+   "slug": "ha-breath-of-life-evening-show-2026-12-07",
+   "title": "HA: Breath of Life Evening Show",
+   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+   "startDate": "2026-12-07T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.polynesia.com/packages",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": "Included with evening packages",
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Polynesian Cultural Center",
+    "address": "55-370 Kamehameha Hwy",
+    "city": "Laie"
+   },
+   "categories": [
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-07"
+  },
+  {
    "id": "79bd7034-7d28-47f1-87c0-00fbf3d5a4ea",
    "slug": "t-rex-extended-cut-screenings-2026-10-11",
    "title": "T. REX: Extended Cut Screenings",
@@ -2449,74 +2161,6 @@
    "url": "https://alohacalendar.com/events/anahola-farmers-market-2026-12-07"
   },
   {
-   "id": "1b3b530c-77de-4e8f-84e2-773a1d101f2f",
-   "slug": "kupuna-movie-mornings-its-a-wonderful-life-1946",
-   "title": "Kupuna Movie Mornings – “IT’S A WONDERFUL LIFE” (1946)",
-   "shortDesc": "Series Title: Rise & Shine - Kupuna Movie Mornings It's a Wonderful Life (1946) Date and Time: Tuesday, December 8, 2026 Start Time: 11:30 AM Doors Open:…",
-   "startDate": "2026-12-08T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/11/Its-a-Wonderful-Life_700x.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Fqq3WMAR",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Hawaii Theatre Center",
-    "address": "1130 Bethel Street",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/kupuna-movie-mornings-its-a-wonderful-life-1946"
-  },
-  {
-   "id": "dda8ed68-4fff-45a9-a105-4f2eacc76452",
-   "slug": "ha-breath-of-life-evening-show-2026-12-08",
-   "title": "HA: Breath of Life Evening Show",
-   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-   "startDate": "2026-12-08T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": "Included with evening packages",
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
-   },
-   "categories": [
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-08"
-  },
-  {
    "id": "cb83a58b-4301-4acd-93f9-710da2718710",
    "slug": "huki-canoe-show-at-polynesian-cultural-center-2026-12-08",
    "title": "HUKI: Canoe Show at Polynesian Cultural Center",
@@ -2555,6 +2199,74 @@
     }
    ],
    "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-08"
+  },
+  {
+   "id": "dda8ed68-4fff-45a9-a105-4f2eacc76452",
+   "slug": "ha-breath-of-life-evening-show-2026-12-08",
+   "title": "HA: Breath of Life Evening Show",
+   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+   "startDate": "2026-12-08T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.polynesia.com/packages",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": "Included with evening packages",
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Polynesian Cultural Center",
+    "address": "55-370 Kamehameha Hwy",
+    "city": "Laie"
+   },
+   "categories": [
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-08"
+  },
+  {
+   "id": "1b3b530c-77de-4e8f-84e2-773a1d101f2f",
+   "slug": "kupuna-movie-mornings-its-a-wonderful-life-1946",
+   "title": "Kupuna Movie Mornings – “IT’S A WONDERFUL LIFE” (1946)",
+   "shortDesc": "Series Title: Rise & Shine - Kupuna Movie Mornings It's a Wonderful Life (1946) Date and Time: Tuesday, December 8, 2026 Start Time: 11:30 AM Doors Open:…",
+   "startDate": "2026-12-08T00:00:00.000Z",
+   "startTime": null,
+   "endDate": null,
+   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/11/Its-a-Wonderful-Life_700x.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Fqq3WMAR",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Hawaii Theatre Center",
+    "address": "1130 Bethel Street",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/kupuna-movie-mornings-its-a-wonderful-life-1946"
   },
   {
    "id": "05e9ecf6-b402-407f-83d6-74c8cf295cea",
@@ -2665,28 +2377,28 @@
    "url": "https://alohacalendar.com/events/makai-music-art-festival-kauai-2026-12-09"
   },
   {
-   "id": "56b74275-4754-4590-aa6c-04a63ee5873c",
-   "slug": "cirque-du-soleil-auana-355",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "id": "892867dc-863a-4f10-bdfd-bd0359f48435",
+   "slug": "the-blind-boys-of-alabama",
+   "title": "The BLIND BOYS of ALABAMA",
+   "shortDesc": "The BLIND BOYS of ALABAMA",
    "startDate": "2026-12-10T00:00:00.000Z",
-   "startTime": "20:00",
+   "startTime": null,
    "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/59e4226d56c1c5e7c5cc7887b46a871d9e699399.webp",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jb1f",
+   "ticketUrl": "https://mauiarts.org/show-details/the-blind-boys-of-alabama",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
    "island": {
-    "slug": "oahu",
-    "name": "Oahu"
+    "slug": "maui",
+    "name": "Maui"
    },
    "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
+    "name": "Maui Arts & Cultural Center",
+    "address": "One Cameron Way",
+    "city": "Kahului"
    },
    "categories": [
     {
@@ -2694,7 +2406,43 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-355"
+   "url": "https://alohacalendar.com/events/the-blind-boys-of-alabama"
+  },
+  {
+   "id": "d3e46e34-1744-435f-8ffe-750d6545896a",
+   "slug": "ha-breath-of-life-evening-show-2026-12-10",
+   "title": "HA: Breath of Life Evening Show",
+   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+   "startDate": "2026-12-10T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.polynesia.com/packages",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": "Included with evening packages",
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Polynesian Cultural Center",
+    "address": "55-370 Kamehameha Hwy",
+    "city": "Laie"
+   },
+   "categories": [
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-10"
   },
   {
    "id": "79475dad-5c6e-4c86-b0d3-9e3f7075c965",
@@ -2731,6 +2479,70 @@
     }
    ],
    "url": "https://alohacalendar.com/events/keiki-craft-storytime-2026-12-10"
+  },
+  {
+   "id": "9d35475c-7e7f-41c2-8af2-c794999250f6",
+   "slug": "cirque-du-soleil-auana-354",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-10T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7j9je",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-354"
+  },
+  {
+   "id": "56b74275-4754-4590-aa6c-04a63ee5873c",
+   "slug": "cirque-du-soleil-auana-355",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-10T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jb1f",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-355"
   },
   {
    "id": "5ec643c7-ad7a-46bb-afef-c304450233d5",
@@ -2771,106 +2583,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-10"
-  },
-  {
-   "id": "d3e46e34-1744-435f-8ffe-750d6545896a",
-   "slug": "ha-breath-of-life-evening-show-2026-12-10",
-   "title": "HA: Breath of Life Evening Show",
-   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-   "startDate": "2026-12-10T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": "Included with evening packages",
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
-   },
-   "categories": [
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-10"
-  },
-  {
-   "id": "9d35475c-7e7f-41c2-8af2-c794999250f6",
-   "slug": "cirque-du-soleil-auana-354",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-10T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7j9je",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-354"
-  },
-  {
-   "id": "892867dc-863a-4f10-bdfd-bd0359f48435",
-   "slug": "the-blind-boys-of-alabama",
-   "title": "The BLIND BOYS of ALABAMA",
-   "shortDesc": "The BLIND BOYS of ALABAMA",
-   "startDate": "2026-12-10T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/59e4226d56c1c5e7c5cc7887b46a871d9e699399.webp",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://mauiarts.org/show-details/the-blind-boys-of-alabama",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "Maui Arts & Cultural Center",
-    "address": "One Cameron Way",
-    "city": "Kahului"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/the-blind-boys-of-alabama"
   },
   {
    "id": "2295cf8f-26ce-4ff3-8c03-492c88044bbf",
@@ -2945,6 +2657,42 @@
    "url": "https://alohacalendar.com/events/makalii-rising-2026-12-10"
   },
   {
+   "id": "2c684408-d387-4736-ac21-c09040408107",
+   "slug": "ha-breath-of-life-evening-show-2026-12-11",
+   "title": "HA: Breath of Life Evening Show",
+   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+   "startDate": "2026-12-11T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.polynesia.com/packages",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": "Included with evening packages",
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Polynesian Cultural Center",
+    "address": "55-370 Kamehameha Hwy",
+    "city": "Laie"
+   },
+   "categories": [
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-11"
+  },
+  {
    "id": "e0bc18a4-08d0-44a4-860a-805fad43047b",
    "slug": "jiaoying-summers",
    "title": "JIAOYING SUMMERS",
@@ -3017,138 +2765,6 @@
    "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-11"
   },
   {
-   "id": "0ad59453-888d-4c80-aff7-01e9cc424cb4",
-   "slug": "a-roots-school-production-superheroes",
-   "title": "A Roots School Production: Superheroes",
-   "shortDesc": "A Roots School Production about a fun-filled theatrical adventure featuring familiar superheroes, unexpected challenges, laugh-out-loud moments, and a…",
-   "startDate": "2026-12-11T00:00:00.000Z",
-   "startTime": "12:00",
-   "endDate": null,
-   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/11/Superheroes-Square-V6-1-e1795587405549.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://proartsmaui.org/event/a-roots-school-production-superheroes-dec-11-2026/",
-   "priceMin": 12.72,
-   "priceMax": 21.2,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "ProArts Playhouse",
-    "address": "1280 South Kihei Road",
-    "city": "Kihei"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/a-roots-school-production-superheroes"
-  },
-  {
-   "id": "47bee26e-cce4-4832-ac08-dc858c98077a",
-   "slug": "cirque-du-soleil-auana-356",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-11T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbaZ",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-356"
-  },
-  {
-   "id": "09ebf6d9-d928-415b-9851-bb5bdfcccdb9",
-   "slug": "whose-live-anyway",
-   "title": "WHOSE LIVE ANYWAY?",
-   "shortDesc": "WHOSE LIVE ANYWAY?",
-   "startDate": "2026-12-11T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/8c993b7109cae931b943bcdd7e090c1d9ea8922f.webp",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://mauiarts.org/show-details/whose-live-anyway2026",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "Maui Arts & Cultural Center",
-    "address": "One Cameron Way",
-    "city": "Kahului"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/whose-live-anyway"
-  },
-  {
-   "id": "1dacf812-6b90-461c-b1a5-9b5e721bcee1",
-   "slug": "cirque-du-soleil-auana-357",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-11T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbFg",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-357"
-  },
-  {
    "id": "88be5873-b620-442f-8afc-d868266581bc",
    "slug": "makalii-rising-2026-12-11",
    "title": "Makali’i Rising",
@@ -3189,40 +2805,136 @@
    "url": "https://alohacalendar.com/events/makalii-rising-2026-12-11"
   },
   {
-   "id": "2c684408-d387-4736-ac21-c09040408107",
-   "slug": "ha-breath-of-life-evening-show-2026-12-11",
-   "title": "HA: Breath of Life Evening Show",
-   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+   "id": "1dacf812-6b90-461c-b1a5-9b5e721bcee1",
+   "slug": "cirque-du-soleil-auana-357",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
    "startDate": "2026-12-11T00:00:00.000Z",
-   "startTime": "19:30",
+   "startTime": "20:00",
    "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbFg",
    "priceMin": null,
    "priceMax": null,
-   "priceNote": "Included with evening packages",
+   "priceNote": null,
    "island": {
     "slug": "oahu",
     "name": "Oahu"
    },
    "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
    },
    "categories": [
     {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-357"
+  },
+  {
+   "id": "0ad59453-888d-4c80-aff7-01e9cc424cb4",
+   "slug": "a-roots-school-production-superheroes",
+   "title": "A Roots School Production: Superheroes",
+   "shortDesc": "A Roots School Production about a fun-filled theatrical adventure featuring familiar superheroes, unexpected challenges, laugh-out-loud moments, and a…",
+   "startDate": "2026-12-11T00:00:00.000Z",
+   "startTime": "12:00",
+   "endDate": null,
+   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/11/Superheroes-Square-V6-1-e1795587405549.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://proartsmaui.org/event/a-roots-school-production-superheroes-dec-11-2026/",
+   "priceMin": 12.72,
+   "priceMax": 21.2,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "ProArts Playhouse",
+    "address": "1280 South Kihei Road",
+    "city": "Kihei"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
     },
     {
      "slug": "arts",
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-11"
+   "url": "https://alohacalendar.com/events/a-roots-school-production-superheroes"
+  },
+  {
+   "id": "09ebf6d9-d928-415b-9851-bb5bdfcccdb9",
+   "slug": "whose-live-anyway",
+   "title": "WHOSE LIVE ANYWAY?",
+   "shortDesc": "WHOSE LIVE ANYWAY?",
+   "startDate": "2026-12-11T00:00:00.000Z",
+   "startTime": null,
+   "endDate": null,
+   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/8c993b7109cae931b943bcdd7e090c1d9ea8922f.webp",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://mauiarts.org/show-details/whose-live-anyway2026",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "Maui Arts & Cultural Center",
+    "address": "One Cameron Way",
+    "city": "Kahului"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/whose-live-anyway"
+  },
+  {
+   "id": "47bee26e-cce4-4832-ac08-dc858c98077a",
+   "slug": "cirque-du-soleil-auana-356",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-11T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbaZ",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-356"
   },
   {
    "id": "df179ec3-ea87-4271-9ee5-c8897430bdf5",
@@ -3301,42 +3013,6 @@
    "url": "https://alohacalendar.com/events/friday-night-funny-tipsy-pig-ii-dec-11th"
   },
   {
-   "id": "9382bfcf-dd0b-4dcf-a4dd-f4fb3fbab462",
-   "slug": "a-roots-school-production-superheroes-2026-12-12",
-   "title": "A Roots School Production: Superheroes",
-   "shortDesc": "A Roots School Production about a fun-filled theatrical adventure featuring familiar superheroes, unexpected challenges, laugh-out-loud moments, and a…",
-   "startDate": "2026-12-12T00:00:00.000Z",
-   "startTime": "14:00",
-   "endDate": null,
-   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/11/Superheroes-Square-V6-1-e1795587405549.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://proartsmaui.org/event/a-roots-school-production-superheroes-dec-12-2026/",
-   "priceMin": 12.72,
-   "priceMax": 21.2,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "ProArts Playhouse",
-    "address": "1280 South Kihei Road",
-    "city": "Kihei"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/a-roots-school-production-superheroes-2026-12-12"
-  },
-  {
    "id": "90c74301-7256-4e9d-838c-37010c42ca03",
    "slug": "makalii-rising-2026-12-12",
    "title": "Makali’i Rising",
@@ -3377,85 +3053,17 @@
    "url": "https://alohacalendar.com/events/makalii-rising-2026-12-12"
   },
   {
-   "id": "ed2aa16c-37c6-46d6-a568-4995ea99e940",
-   "slug": "ha-breath-of-life-evening-show-2026-12-12",
-   "title": "HA: Breath of Life Evening Show",
-   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+   "id": "a7b4746d-b66b-4b08-9d54-6baf96b9a4a6",
+   "slug": "hui-holidays-2026-santas-workshop",
+   "title": "Hui Holidays 2026: Santa's Workshop",
+   "shortDesc": "Bring the whole family to the Hui for a festive day of holiday fun! Meet Santa from 11:30 AM–1:30 PM and enjoy FREE Keiki art activities, handmade treasures…",
    "startDate": "2026-12-12T00:00:00.000Z",
-   "startTime": "19:30",
+   "startTime": "11:00",
    "endDate": null,
-   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
+   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1794027283054-VZHJYABEW5E00V53BJMD/HH26-Gen-FB-Event-Banner+%289%29.png",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.polynesia.com/packages",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": "Included with evening packages",
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Polynesian Cultural Center",
-    "address": "55-370 Kamehameha Hwy",
-    "city": "Laie"
-   },
-   "categories": [
-    {
-     "slug": "cultural",
-     "name": "Cultural & Heritage"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-12"
-  },
-  {
-   "id": "a5727a5b-1500-4a24-b13c-62973228263e",
-   "slug": "sacred-hearts-academy-the-nutcracker-2026",
-   "title": "SACRED HEARTS ACADEMY – THE NUTCRACKER 2026",
-   "shortDesc": "Sacred Hearts invites you to experience the magic of the holiday season with our presentation of The Nutcracker at the historic Hawaii Theatre! Let yourself…",
-   "startDate": "2026-12-12T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/11/121226-SHA-Nutcracker_700x.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000FtSuHMAV",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Hawaii Theatre Center",
-    "address": "1130 Bethel Street",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/sacred-hearts-academy-the-nutcracker-2026"
-  },
-  {
-   "id": "639750fe-7b4a-4573-ba24-6f472155d563",
-   "slug": "jiaoying-summers-2026-12-12",
-   "title": "JIAOYING SUMMERS",
-   "shortDesc": "JIAOYING SUMMERS",
-   "startDate": "2026-12-12T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/46021dbf0d41e761e920a34848ab671139b6695b.webp",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://mauiarts.org/show-details/jiaoying-summers",
+   "ticketUrl": "https://www.huinoeau.com/art-events/2026/12/save-the-date-hui-holidays-santa-workshop-2025-77bw3",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -3464,17 +3072,61 @@
     "name": "Maui"
    },
    "location": {
-    "name": "Maui Arts & Cultural Center",
-    "address": "One Cameron Way",
-    "city": "Kahului"
+    "name": "Hui Noʻeau Visual Arts Center",
+    "address": "2841 Baldwin Ave",
+    "city": "Makawao"
    },
    "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
     {
      "slug": "arts",
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/jiaoying-summers-2026-12-12"
+   "url": "https://alohacalendar.com/events/hui-holidays-2026-santas-workshop"
+  },
+  {
+   "id": "9382bfcf-dd0b-4dcf-a4dd-f4fb3fbab462",
+   "slug": "a-roots-school-production-superheroes-2026-12-12",
+   "title": "A Roots School Production: Superheroes",
+   "shortDesc": "A Roots School Production about a fun-filled theatrical adventure featuring familiar superheroes, unexpected challenges, laugh-out-loud moments, and a…",
+   "startDate": "2026-12-12T00:00:00.000Z",
+   "startTime": "14:00",
+   "endDate": null,
+   "imageUrl": "https://proartsmaui.org/wp-content/uploads/2026/11/Superheroes-Square-V6-1-e1795587405549.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://proartsmaui.org/event/a-roots-school-production-superheroes-dec-12-2026/",
+   "priceMin": 12.72,
+   "priceMax": 21.2,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "ProArts Playhouse",
+    "address": "1280 South Kihei Road",
+    "city": "Kihei"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/a-roots-school-production-superheroes-2026-12-12"
   },
   {
    "id": "6672c00e-770f-42ca-a848-106d280b777c",
@@ -3509,40 +3161,36 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-358"
   },
   {
-   "id": "7a7d3986-4a64-4fe0-b6d1-84b29fffc62a",
-   "slug": "home-kona-dance-performing-arts",
-   "title": "HOME — Kona Dance & Performing Arts",
-   "shortDesc": "Kona Dance and Performing Arts presents “HOME.” on December 12th at 5pm. Let us take you on a journey deep into the heart of the human experience, as our youth…",
+   "id": "1afc31a9-1383-4025-ab7f-4e42a2eeb729",
+   "slug": "ballet-hawaiis-the-nutcracker",
+   "title": "Ballet Hawaii's The Nutcracker",
+   "shortDesc": "Ballet Hawaii's holiday production of Tchaikovsky's The Nutcracker, a Honolulu family tradition, at the Blaisdell Concert Hall.",
    "startDate": "2026-12-12T00:00:00.000Z",
-   "startTime": "17:00",
+   "startTime": "16:00",
    "endDate": null,
-   "imageUrl": "https://kahilu.org/wp-content/uploads/2026/11/Kona-Dance-and-Performing-Arts-HOME-Kahilu-Thumbnail-2.jpg",
+   "imageUrl": "https://s1.ticketm.net/dam/a/790/03212b3c-ae22-4694-bf2e-038ab9291790_SOURCE",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://events.kahilu.org/ChooseSeats/65401",
+   "ticketUrl": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-12-2026/event/0A00653DB0B2EB51",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
    "island": {
-    "slug": "big-island",
-    "name": "Big Island"
+    "slug": "oahu",
+    "name": "Oahu"
    },
    "location": {
-    "name": "Kahilu Theatre",
-    "address": "67-1186 Lindsey Rd",
-    "city": "Waimea"
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
+    "city": "Honolulu"
    },
    "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
     {
      "slug": "arts",
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/home-kona-dance-performing-arts"
+   "url": "https://alohacalendar.com/events/ballet-hawaiis-the-nutcracker"
   },
   {
    "id": "bb74ebaf-0b1b-4522-8630-6cde84b1e265",
@@ -3585,6 +3233,38 @@
    "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-12"
   },
   {
+   "id": "639750fe-7b4a-4573-ba24-6f472155d563",
+   "slug": "jiaoying-summers-2026-12-12",
+   "title": "JIAOYING SUMMERS",
+   "shortDesc": "JIAOYING SUMMERS",
+   "startDate": "2026-12-12T00:00:00.000Z",
+   "startTime": null,
+   "endDate": null,
+   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/46021dbf0d41e761e920a34848ab671139b6695b.webp",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://mauiarts.org/show-details/jiaoying-summers",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "Maui Arts & Cultural Center",
+    "address": "One Cameron Way",
+    "city": "Kahului"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/jiaoying-summers-2026-12-12"
+  },
+  {
    "id": "50520e93-0a06-4229-9875-4b0711d5a647",
    "slug": "cirque-du-soleil-auana-359",
    "title": "Cirque du Soleil: Auana",
@@ -3617,17 +3297,89 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-359"
   },
   {
-   "id": "1afc31a9-1383-4025-ab7f-4e42a2eeb729",
-   "slug": "ballet-hawaiis-the-nutcracker",
-   "title": "Ballet Hawaii's The Nutcracker",
-   "shortDesc": "Ballet Hawaii's holiday production of Tchaikovsky's The Nutcracker, a Honolulu family tradition, at the Blaisdell Concert Hall.",
+   "id": "ed2aa16c-37c6-46d6-a568-4995ea99e940",
+   "slug": "ha-breath-of-life-evening-show-2026-12-12",
+   "title": "HA: Breath of Life Evening Show",
+   "shortDesc": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
    "startDate": "2026-12-12T00:00:00.000Z",
-   "startTime": "16:00",
+   "startTime": "19:30",
    "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/790/03212b3c-ae22-4694-bf2e-038ab9291790_SOURCE",
+   "imageUrl": "https://www.polynesia.com/globalassets/ha-breath-of-life-fire-exhibition.jpeg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-12-2026/event/0A00653DB0B2EB51",
+   "ticketUrl": "https://www.polynesia.com/packages",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": "Included with evening packages",
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Polynesian Cultural Center",
+    "address": "55-370 Kamehameha Hwy",
+    "city": "Laie"
+   },
+   "categories": [
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-12"
+  },
+  {
+   "id": "7a7d3986-4a64-4fe0-b6d1-84b29fffc62a",
+   "slug": "home-kona-dance-performing-arts",
+   "title": "HOME — Kona Dance & Performing Arts",
+   "shortDesc": "Kona Dance and Performing Arts presents “HOME.” on December 12th at 5pm. Let us take you on a journey deep into the heart of the human experience, as our youth…",
+   "startDate": "2026-12-12T00:00:00.000Z",
+   "startTime": "17:00",
+   "endDate": null,
+   "imageUrl": "https://kahilu.org/wp-content/uploads/2026/11/Kona-Dance-and-Performing-Arts-HOME-Kahilu-Thumbnail-2.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://events.kahilu.org/ChooseSeats/65401",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "big-island",
+    "name": "Big Island"
+   },
+   "location": {
+    "name": "Kahilu Theatre",
+    "address": "67-1186 Lindsey Rd",
+    "city": "Waimea"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/home-kona-dance-performing-arts"
+  },
+  {
+   "id": "a5727a5b-1500-4a24-b13c-62973228263e",
+   "slug": "sacred-hearts-academy-the-nutcracker-2026",
+   "title": "SACRED HEARTS ACADEMY – THE NUTCRACKER 2026",
+   "shortDesc": "Sacred Hearts invites you to experience the magic of the holiday season with our presentation of The Nutcracker at the historic Hawaii Theatre! Let yourself…",
+   "startDate": "2026-12-12T00:00:00.000Z",
+   "startTime": null,
+   "endDate": null,
+   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/11/121226-SHA-Nutcracker_700x.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000FtSuHMAV",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -3636,8 +3388,8 @@
     "name": "Oahu"
    },
    "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
+    "name": "Hawaii Theatre Center",
+    "address": "1130 Bethel Street",
     "city": "Honolulu"
    },
    "categories": [
@@ -3646,47 +3398,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/ballet-hawaiis-the-nutcracker"
-  },
-  {
-   "id": "a7b4746d-b66b-4b08-9d54-6baf96b9a4a6",
-   "slug": "hui-holidays-2026-santas-workshop",
-   "title": "Hui Holidays 2026: Santa's Workshop",
-   "shortDesc": "Bring the whole family to the Hui for a festive day of holiday fun! Meet Santa from 11:30 AM–1:30 PM and enjoy FREE Keiki art activities, handmade treasures…",
-   "startDate": "2026-12-12T00:00:00.000Z",
-   "startTime": "11:00",
-   "endDate": null,
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1794027283054-VZHJYABEW5E00V53BJMD/HH26-Gen-FB-Event-Banner+%289%29.png",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.huinoeau.com/art-events/2026/12/save-the-date-hui-holidays-santa-workshop-2025-77bw3",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "Hui Noʻeau Visual Arts Center",
-    "address": "2841 Baldwin Ave",
-    "city": "Makawao"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/hui-holidays-2026-santas-workshop"
+   "url": "https://alohacalendar.com/events/sacred-hearts-academy-the-nutcracker-2026"
   },
   {
    "id": "cd240b19-3fe3-4df6-935d-a2c8dc97b20a",
@@ -3741,6 +3453,102 @@
    "url": "https://alohacalendar.com/events/sip-shop"
   },
   {
+   "id": "6dd6483a-efb1-4728-bd09-890492a8c56b",
+   "slug": "whose-live-anyway-2026",
+   "title": "WHOSE LIVE ANYWAY? – 2026",
+   "shortDesc": "The current cast members of the Emmy - nominated TV show Whose Line Is It Anyway? are proud to present their new improv tour: WHOSE LIVE ANYWAY? WHOSE LIVE…",
+   "startDate": "2026-12-13T00:00:00.000Z",
+   "startTime": "19:00",
+   "endDate": null,
+   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/07/WhoseLive_4x5_700x.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl000006bU3hMAE",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Hawaii Theatre Center",
+    "address": "1130 Bethel Street",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/whose-live-anyway-2026"
+  },
+  {
+   "id": "c420fda9-768f-4907-a2d8-c67a5a49d589",
+   "slug": "jal-honolulu-marathon",
+   "title": "JAL Honolulu Marathon",
+   "shortDesc": "The JAL Honolulu Marathon returns on December 13, 2026, bringing runners from around the world to Oʻahu for a 26.2-mile",
+   "startDate": "2026-12-13T00:00:00.000Z",
+   "startTime": null,
+   "endDate": null,
+   "imageUrl": "https://cdn.sanity.io/images/e5vqq5tb/production/23d31401966b30ce2703270e766cef746a1a4a2b-4320x2880.jpg?w=1600&auto=format",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.honolulumarathon.org/",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": null,
+   "categories": [
+    {
+     "slug": "sports",
+     "name": "Sports & Fitness"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/jal-honolulu-marathon"
+  },
+  {
+   "id": "7f20e4d2-d70b-4a08-8099-e585e1e2a751",
+   "slug": "ballet-hawaiis-the-nutcracker-2026-12-13",
+   "title": "Ballet Hawaii's The Nutcracker",
+   "shortDesc": "Ballet Hawaii's holiday production of Tchaikovsky's The Nutcracker, a Honolulu family tradition, at the Blaisdell Concert Hall.",
+   "startDate": "2026-12-13T00:00:00.000Z",
+   "startTime": "14:00",
+   "endDate": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/790/03212b3c-ae22-4694-bf2e-038ab9291790_SOURCE",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-13-2026/event/0A00653DB0B8EB5A",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/ballet-hawaiis-the-nutcracker-2026-12-13"
+  },
+  {
    "id": "dd495693-13e9-49cb-9238-35b3fb6b7d18",
    "slug": "makalii-rising-2026-12-13",
    "title": "Makali’i Rising",
@@ -3781,38 +3589,6 @@
    "url": "https://alohacalendar.com/events/makalii-rising-2026-12-13"
   },
   {
-   "id": "6dd6483a-efb1-4728-bd09-890492a8c56b",
-   "slug": "whose-live-anyway-2026",
-   "title": "WHOSE LIVE ANYWAY? – 2026",
-   "shortDesc": "The current cast members of the Emmy - nominated TV show Whose Line Is It Anyway? are proud to present their new improv tour: WHOSE LIVE ANYWAY? WHOSE LIVE…",
-   "startDate": "2026-12-13T00:00:00.000Z",
-   "startTime": "19:00",
-   "endDate": null,
-   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/07/WhoseLive_4x5_700x.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl000006bU3hMAE",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Hawaii Theatre Center",
-    "address": "1130 Bethel Street",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/whose-live-anyway-2026"
-  },
-  {
    "id": "bd537762-2988-4d22-9cde-6d2abc0298c2",
    "slug": "cirque-du-soleil-auana-360",
    "title": "Cirque du Soleil: Auana",
@@ -3843,70 +3619,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-360"
-  },
-  {
-   "id": "7f20e4d2-d70b-4a08-8099-e585e1e2a751",
-   "slug": "ballet-hawaiis-the-nutcracker-2026-12-13",
-   "title": "Ballet Hawaii's The Nutcracker",
-   "shortDesc": "Ballet Hawaii's holiday production of Tchaikovsky's The Nutcracker, a Honolulu family tradition, at the Blaisdell Concert Hall.",
-   "startDate": "2026-12-13T00:00:00.000Z",
-   "startTime": "14:00",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/790/03212b3c-ae22-4694-bf2e-038ab9291790_SOURCE",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-13-2026/event/0A00653DB0B8EB5A",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/ballet-hawaiis-the-nutcracker-2026-12-13"
-  },
-  {
-   "id": "c420fda9-768f-4907-a2d8-c67a5a49d589",
-   "slug": "jal-honolulu-marathon",
-   "title": "JAL Honolulu Marathon",
-   "shortDesc": "The JAL Honolulu Marathon returns on December 13, 2026, bringing runners from around the world to Oʻahu for a 26.2-mile",
-   "startDate": "2026-12-13T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://cdn.sanity.io/images/e5vqq5tb/production/23d31401966b30ce2703270e766cef746a1a4a2b-4320x2880.jpg?w=1600&auto=format",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.honolulumarathon.org/",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": null,
-   "categories": [
-    {
-     "slug": "sports",
-     "name": "Sports & Fitness"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/jal-honolulu-marathon"
   },
   {
    "id": "b4ab6f2d-4d48-487c-bb8d-2d2ad2c34d26",
@@ -4209,17 +3921,17 @@
    "url": "https://alohacalendar.com/events/makai-music-art-festival-kauai-2026-12-16"
   },
   {
-   "id": "f74d9052-e380-41e2-8ce3-fde5ac513cac",
-   "slug": "cirque-du-soleil-auana-365",
+   "id": "d8fd05a0-1411-4544-90ae-e8480faf619f",
+   "slug": "cirque-du-soleil-auana-364",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
    "startDate": "2026-12-17T00:00:00.000Z",
-   "startTime": "20:00",
+   "startTime": "17:30",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jba4",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbGA",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -4238,7 +3950,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-365"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-364"
   },
   {
    "id": "f10cf25c-a54c-42df-b66d-bee517ab02d8",
@@ -4277,17 +3989,17 @@
    "url": "https://alohacalendar.com/events/keiki-craft-storytime-2026-12-17"
   },
   {
-   "id": "d8fd05a0-1411-4544-90ae-e8480faf619f",
-   "slug": "cirque-du-soleil-auana-364",
+   "id": "f74d9052-e380-41e2-8ce3-fde5ac513cac",
+   "slug": "cirque-du-soleil-auana-365",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
    "startDate": "2026-12-17T00:00:00.000Z",
-   "startTime": "17:30",
+   "startTime": "20:00",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbGA",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jba4",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -4306,7 +4018,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-364"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-365"
   },
   {
    "id": "2b4b8761-117e-4e5a-8b20-8982f7fc9ff2",
@@ -4581,17 +4293,17 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-368"
   },
   {
-   "id": "c971b127-eef7-4698-86de-6c41327c8c49",
-   "slug": "cirque-du-soleil-auana-371",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-20T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "id": "a2a18062-a6fa-45a6-921e-cf7cb1907f2e",
+   "slug": "the-stars-tonight-trivia-dome",
+   "title": "The Stars Tonight: Trivia Dome",
+   "shortDesc": "Two showtimes available each night:      6:15-7:15 p.m.    7:30-8:30 p.m.         In-person at the J. Watumull Plan",
+   "startDate": "2026-12-19T04:15:00.000Z",
+   "startTime": null,
+   "endDate": "2026-12-19T05:15:00.000Z",
+   "imageUrl": "https://www.bishopmuseum.org/wp-content/uploads/2024/01/Stars-Tonight-Featured-Image.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbad",
+   "ticketUrl": "https://www.bishopmuseum.org/calendar/the-stars-tonight-trivia-dome-2026/",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -4600,81 +4312,29 @@
     "name": "Oahu"
    },
    "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
+    "name": "Bishop Museum",
+    "address": "1525 Bernice Street",
     "city": "Honolulu"
    },
    "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "nightlife",
+     "name": "Nightlife"
+    },
+    {
+     "slug": "cultural",
+     "name": "Cultural & Heritage"
+    },
     {
      "slug": "arts",
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-371"
-  },
-  {
-   "id": "f66ca3c0-b283-4609-ae58-f3f89dd1141d",
-   "slug": "cirque-du-soleil-auana-370",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-20T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbaV",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-370"
-  },
-  {
-   "id": "afc920f0-0e27-4867-b2b0-cd72bfc8514c",
-   "slug": "elf-in-concert-2026-12-20",
-   "title": "Elf in Concert",
-   "shortDesc": "The Hawaiʻi Symphony Orchestra plays John Debney's score live while the holiday film Elf screens on the big screen at the Blaisdell Concert Hall.",
-   "startDate": "2026-12-20T00:00:00.000Z",
-   "startTime": "14:00",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/81e/3f7537a1-7d5e-4dc6-9483-478f800f881e_SOURCE",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/elf-in-concert-honolulu-hawaii-12-20-2026/event/0A00650EA3BB0E93",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/elf-in-concert-2026-12-20"
+   "url": "https://alohacalendar.com/events/the-stars-tonight-trivia-dome"
   },
   {
    "id": "48a644a0-3c66-48c3-80c0-83214a92a817",
@@ -4711,6 +4371,102 @@
     }
    ],
    "url": "https://alohacalendar.com/events/magic-in-paradise-2026-12-20"
+  },
+  {
+   "id": "f66ca3c0-b283-4609-ae58-f3f89dd1141d",
+   "slug": "cirque-du-soleil-auana-370",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-20T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbaV",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-370"
+  },
+  {
+   "id": "c971b127-eef7-4698-86de-6c41327c8c49",
+   "slug": "cirque-du-soleil-auana-371",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-20T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbad",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-371"
+  },
+  {
+   "id": "afc920f0-0e27-4867-b2b0-cd72bfc8514c",
+   "slug": "elf-in-concert-2026-12-20",
+   "title": "Elf in Concert",
+   "shortDesc": "The Hawaiʻi Symphony Orchestra plays John Debney's score live while the holiday film Elf screens on the big screen at the Blaisdell Concert Hall.",
+   "startDate": "2026-12-20T00:00:00.000Z",
+   "startTime": "14:00",
+   "endDate": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/81e/3f7537a1-7d5e-4dc6-9483-478f800f881e_SOURCE",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/elf-in-concert-honolulu-hawaii-12-20-2026/event/0A00650EA3BB0E93",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/elf-in-concert-2026-12-20"
   },
   {
    "id": "2f5088d5-65e2-4ba3-b7b0-84a9e8fe26e0",
@@ -4751,42 +4507,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/anahola-farmers-market-2026-12-21"
-  },
-  {
-   "id": "662ea287-e873-4f13-8012-0023d65a492b",
-   "slug": "the-nutcracker-ballet",
-   "title": "The Nutcracker Ballet",
-   "shortDesc": "West Hawai’i Dance Theatre lights up the holidays with a presentation of The Nutcracker.",
-   "startDate": "2026-12-23T00:00:00.000Z",
-   "startTime": "14:00",
-   "endDate": null,
-   "imageUrl": "https://kahilu.org/wp-content/uploads/2026/10/Kahilu-Art-wPresents.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://events.kahilu.org/EventAvailability?WebEventId=Nutcracker2026",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "big-island",
-    "name": "Big Island"
-   },
-   "location": {
-    "name": "Kahilu Theatre",
-    "address": "67-1186 Lindsey Rd",
-    "city": "Waimea"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/the-nutcracker-ballet"
   },
   {
    "id": "64a0021c-5757-40a2-8ba7-e3e6a3b0c58c",
@@ -4853,6 +4573,42 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-372"
   },
   {
+   "id": "662ea287-e873-4f13-8012-0023d65a492b",
+   "slug": "the-nutcracker-ballet",
+   "title": "The Nutcracker Ballet",
+   "shortDesc": "West Hawai’i Dance Theatre lights up the holidays with a presentation of The Nutcracker.",
+   "startDate": "2026-12-23T00:00:00.000Z",
+   "startTime": "14:00",
+   "endDate": null,
+   "imageUrl": "https://kahilu.org/wp-content/uploads/2026/10/Kahilu-Art-wPresents.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://events.kahilu.org/EventAvailability?WebEventId=Nutcracker2026",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "big-island",
+    "name": "Big Island"
+   },
+   "location": {
+    "name": "Kahilu Theatre",
+    "address": "67-1186 Lindsey Rd",
+    "city": "Waimea"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/the-nutcracker-ballet"
+  },
+  {
    "id": "b6a3a937-2b15-414b-bacd-9f9e3d95ce48",
    "slug": "makai-music-art-festival-kauai-2026-12-23",
    "title": "Makai Music & Art Festival Kauai",
@@ -4895,42 +4651,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/makai-music-art-festival-kauai-2026-12-23"
-  },
-  {
-   "id": "45eca758-1190-469f-9047-ef44b0a35790",
-   "slug": "keiki-craft-storytime-2026-12-24",
-   "title": "Keiki Craft & Storytime",
-   "shortDesc": "Join us at Hui No‘eau for a sweet morning of stories, creativity, and connection! Keiki Craft & Storytime invites our littlest artists and their grown-ups to…",
-   "startDate": "2026-12-24T00:00:00.000Z",
-   "startTime": "10:00",
-   "endDate": null,
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1791936960040-BPJXWWWBJNRWGHN7BDO3/KCAST-+FLYER+%281%29.png",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.huinoeau.com/art-events/2025/8/hui-holidays-2026-sa84y-h2nhp-8pzaa-m7g53-6zz9e",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "Hui Noʻeau Visual Arts Center",
-    "address": "2841 Baldwin Ave",
-    "city": "Makawao"
-   },
-   "categories": [
-    {
-     "slug": "family",
-     "name": "Family & Keiki"
-    },
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/keiki-craft-storytime-2026-12-24"
   },
   {
    "id": "ba9f1782-073b-4892-b74a-c3aeea9c8d7c",
@@ -4995,6 +4715,42 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-374"
+  },
+  {
+   "id": "45eca758-1190-469f-9047-ef44b0a35790",
+   "slug": "keiki-craft-storytime-2026-12-24",
+   "title": "Keiki Craft & Storytime",
+   "shortDesc": "Join us at Hui No‘eau for a sweet morning of stories, creativity, and connection! Keiki Craft & Storytime invites our littlest artists and their grown-ups to…",
+   "startDate": "2026-12-24T00:00:00.000Z",
+   "startTime": "10:00",
+   "endDate": null,
+   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1791936960040-BPJXWWWBJNRWGHN7BDO3/KCAST-+FLYER+%281%29.png",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.huinoeau.com/art-events/2025/8/hui-holidays-2026-sa84y-h2nhp-8pzaa-m7g53-6zz9e",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "Hui Noʻeau Visual Arts Center",
+    "address": "2841 Baldwin Ave",
+    "city": "Makawao"
+   },
+   "categories": [
+    {
+     "slug": "family",
+     "name": "Family & Keiki"
+    },
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/keiki-craft-storytime-2026-12-24"
   },
   {
    "id": "3b4cd584-2cfc-4792-ad83-e57da7819904",
@@ -5097,6 +4853,38 @@
    "url": "https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-12-25"
   },
   {
+   "id": "655a9852-1c2a-44a1-9e44-bb8c4b4013fd",
+   "slug": "cirque-du-soleil-auana-378",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-26T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbFw",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-378"
+  },
+  {
    "id": "682a0d59-31ed-4f22-96cd-224afdb2e4f9",
    "slug": "cirque-du-soleil-auana-379",
    "title": "Cirque du Soleil: Auana",
@@ -5129,17 +4917,17 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-379"
   },
   {
-   "id": "655a9852-1c2a-44a1-9e44-bb8c4b4013fd",
-   "slug": "cirque-du-soleil-auana-378",
+   "id": "d6e89902-4237-43f2-9a32-d6ad7295b9ba",
+   "slug": "cirque-du-soleil-auana-381",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-26T00:00:00.000Z",
-   "startTime": "17:30",
+   "startDate": "2026-12-27T00:00:00.000Z",
+   "startTime": "20:00",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbFw",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbGk",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -5158,7 +4946,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-378"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-381"
   },
   {
    "id": "ce452b3e-dbfb-4547-956a-d7d57fd959aa",
@@ -5225,38 +5013,6 @@
    "url": "https://alohacalendar.com/events/rocky-mountain-high-experience-a-john-denver-christmas"
   },
   {
-   "id": "d6e89902-4237-43f2-9a32-d6ad7295b9ba",
-   "slug": "cirque-du-soleil-auana-381",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-27T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbGk",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-381"
-  },
-  {
    "id": "7d837d7c-5690-49eb-bd1c-a74e1e09654c",
    "slug": "anahola-farmers-market-2026-12-28",
    "title": "Anahola Farmers Market",
@@ -5297,6 +5053,38 @@
    "url": "https://alohacalendar.com/events/anahola-farmers-market-2026-12-28"
   },
   {
+   "id": "f184fbe3-2ce3-4535-9ecb-7655ca6ff9e9",
+   "slug": "cirque-du-soleil-auana-382",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2026-12-30T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbFa",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-382"
+  },
+  {
    "id": "2885814d-48bf-42fb-8fe5-a7f8f85417d0",
    "slug": "cirque-du-soleil-auana-383",
    "title": "Cirque du Soleil: Auana",
@@ -5329,17 +5117,17 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-383"
   },
   {
-   "id": "f184fbe3-2ce3-4535-9ecb-7655ca6ff9e9",
-   "slug": "cirque-du-soleil-auana-382",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2026-12-30T00:00:00.000Z",
-   "startTime": "17:30",
+   "id": "c1989599-e5f0-432b-9a31-438bfa7a6330",
+   "slug": "dark-side-of-the-beach-nye",
+   "title": "DARK SIDE OF THE BEACH NYE",
+   "shortDesc": "Dark side of the Beach brings together some of Hawaii’s most we'll-versed and talented musicians, with decades of combined performance experience and a…",
+   "startDate": "2026-12-31T00:00:00.000Z",
+   "startTime": null,
    "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/09/DSOB-FHB-4x5-1-e1789678589623.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbFa",
+   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000DoNQ9MAN",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -5348,8 +5136,8 @@
     "name": "Oahu"
    },
    "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
+    "name": "Hawaii Theatre Center",
+    "address": "1130 Bethel Street",
     "city": "Honolulu"
    },
    "categories": [
@@ -5358,7 +5146,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-382"
+   "url": "https://alohacalendar.com/events/dark-side-of-the-beach-nye"
   },
   {
    "id": "f7f74057-b115-49c3-ab49-2a7b9eff8a53",
@@ -5425,17 +5213,17 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-385"
   },
   {
-   "id": "c1989599-e5f0-432b-9a31-438bfa7a6330",
-   "slug": "dark-side-of-the-beach-nye",
-   "title": "DARK SIDE OF THE BEACH NYE",
-   "shortDesc": "Dark side of the Beach brings together some of Hawaii’s most we'll-versed and talented musicians, with decades of combined performance experience and a…",
-   "startDate": "2026-12-31T00:00:00.000Z",
-   "startTime": null,
+   "id": "a36b2f97-1047-4ac2-838d-ce64723d8654",
+   "slug": "cirque-du-soleil",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-01T00:00:00.000Z",
+   "startTime": "17:30",
    "endDate": null,
-   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/09/DSOB-FHB-4x5-1-e1789678589623.jpg",
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000DoNQ9MAN",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8d",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -5444,8 +5232,8 @@
     "name": "Oahu"
    },
    "location": {
-    "name": "Hawaii Theatre Center",
-    "address": "1130 Bethel Street",
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
     "city": "Honolulu"
    },
    "categories": [
@@ -5454,7 +5242,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/dark-side-of-the-beach-nye"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil"
   },
   {
    "id": "5744654c-f29e-459d-b38e-dd34e84e726f",
@@ -5521,38 +5309,6 @@
    "url": "https://alohacalendar.com/events/hasan-hates-ronny-ronny-hates-hasan"
   },
   {
-   "id": "a36b2f97-1047-4ac2-838d-ce64723d8654",
-   "slug": "cirque-du-soleil",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-01T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8d",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil"
-  },
-  {
    "id": "e8448f3c-e872-4374-8dab-949a13f42c07",
    "slug": "kauai-beach-resort-kauai-made-craft-fair-fridays-2027-01-01",
    "title": "Kauai Beach Resort Kauai Made Craft Fair Fridays",
@@ -5589,38 +5345,6 @@
    "url": "https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2027-01-01"
   },
   {
-   "id": "f5a7cfdc-59da-4a58-9ac1-f06c64587646",
-   "slug": "cirque-du-soleil-2027-01-02",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-02T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8A",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-02"
-  },
-  {
    "id": "f5a99e0b-1bc2-49f0-b1b1-0a677e24f7aa",
    "slug": "cirque-du-soleil-2027-01-02-1",
    "title": "Cirque du Soleil: Auana",
@@ -5651,6 +5375,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-02-1"
+  },
+  {
+   "id": "f5a7cfdc-59da-4a58-9ac1-f06c64587646",
+   "slug": "cirque-du-soleil-2027-01-02",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-02T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8A",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-02"
   },
   {
    "id": "e919e099-a5d8-473c-9682-b40dba798055",
@@ -5821,38 +5577,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-06"
   },
   {
-   "id": "c8b0f4b6-42e9-4f74-8fc5-e0a8c1806a26",
-   "slug": "cirque-du-soleil-2027-01-07",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-07T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8o",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-07"
-  },
-  {
    "id": "8e7febf0-a489-46e0-a94a-0c384295ba04",
    "slug": "cirque-du-soleil-2027-01-07-1",
    "title": "Cirque du Soleil: Auana",
@@ -5883,6 +5607,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-07-1"
+  },
+  {
+   "id": "c8b0f4b6-42e9-4f74-8fc5-e0a8c1806a26",
+   "slug": "cirque-du-soleil-2027-01-07",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-07T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8o",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-07"
   },
   {
    "id": "f864c708-3975-429e-bf6f-17e4c41086c3",
@@ -6089,6 +5845,38 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-09-1"
   },
   {
+   "id": "330b3d06-df4d-4479-8320-f92e4b72ef1e",
+   "slug": "77th-annual-narcissus-queen-pageant-2027",
+   "title": "77th ANNUAL NARCISSUS QUEEN PAGEANT – 2027",
+   "shortDesc": "The Chinese Chamber of Commerce of Hawai‘i proudly presents the 77th Annual Narcissus Queen Pageant - an evening honoring tradition, cultural excellence,…",
+   "startDate": "2027-01-09T00:00:00.000Z",
+   "startTime": null,
+   "endDate": null,
+   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/11/NP7798rz.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000FI0P7MAL",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Hawaii Theatre Center",
+    "address": "1130 Bethel Street",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/77th-annual-narcissus-queen-pageant-2027"
+  },
+  {
    "id": "36136920-4803-4775-aade-c08cc79acc8a",
    "slug": "cirque-du-soleil-2027-01-09",
    "title": "Cirque du Soleil: Auana",
@@ -6165,49 +5953,17 @@
    "url": "https://alohacalendar.com/events/couplet-honey-honey-moon-moon"
   },
   {
-   "id": "330b3d06-df4d-4479-8320-f92e4b72ef1e",
-   "slug": "77th-annual-narcissus-queen-pageant-2027",
-   "title": "77th ANNUAL NARCISSUS QUEEN PAGEANT – 2027",
-   "shortDesc": "The Chinese Chamber of Commerce of Hawai‘i proudly presents the 77th Annual Narcissus Queen Pageant - an evening honoring tradition, cultural excellence,…",
-   "startDate": "2027-01-09T00:00:00.000Z",
-   "startTime": null,
-   "endDate": null,
-   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/11/NP7798rz.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000FI0P7MAL",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Hawaii Theatre Center",
-    "address": "1130 Bethel Street",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/77th-annual-narcissus-queen-pageant-2027"
-  },
-  {
-   "id": "00203dc9-fcf2-40f6-b1fc-5708146a5b27",
-   "slug": "cirque-du-soleil-2027-01-10",
+   "id": "67a8fa08-613d-4472-9b10-8bd3908cd052",
+   "slug": "cirque-du-soleil-2027-01-10-1",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
    "startDate": "2027-01-10T00:00:00.000Z",
-   "startTime": "17:30",
+   "startTime": "20:00",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee89",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8b",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -6226,7 +5982,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-10"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-10-1"
   },
   {
    "id": "7341be9f-2fcc-488c-ab2c-ae8ab5b624d0",
@@ -6261,17 +6017,17 @@
    "url": "https://alohacalendar.com/events/beethovens-ode-to-joy"
   },
   {
-   "id": "67a8fa08-613d-4472-9b10-8bd3908cd052",
-   "slug": "cirque-du-soleil-2027-01-10-1",
+   "id": "00203dc9-fcf2-40f6-b1fc-5708146a5b27",
+   "slug": "cirque-du-soleil-2027-01-10",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
    "startDate": "2027-01-10T00:00:00.000Z",
-   "startTime": "20:00",
+   "startTime": "17:30",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8b",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee89",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -6290,7 +6046,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-10-1"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-10"
   },
   {
    "id": "3c01e3f7-7a73-4e8e-9b5b-dc707352302a",
@@ -6457,38 +6213,6 @@
    "url": "https://alohacalendar.com/events/anahola-farmers-market-2027-01-11"
   },
   {
-   "id": "93dc2411-7004-4d9b-be45-62eec9ace765",
-   "slug": "cirque-du-soleil-2027-01-13-1",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-13T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8_",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-13-1"
-  },
-  {
    "id": "24ca7d6a-6599-464b-af44-3151716bf8f4",
    "slug": "cirque-du-soleil-2027-01-13",
    "title": "Cirque du Soleil: Auana",
@@ -6519,6 +6243,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-13"
+  },
+  {
+   "id": "93dc2411-7004-4d9b-be45-62eec9ace765",
+   "slug": "cirque-du-soleil-2027-01-13-1",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-13T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8_",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-13-1"
   },
   {
    "id": "e994ce5e-1189-488a-a8f9-70353f0a8dba",
@@ -6585,38 +6341,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-14-1"
   },
   {
-   "id": "ddb22144-557a-4b68-90ec-9138abad386b",
-   "slug": "john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15",
-   "title": "JOHN CAMERON MITCHELL – HEDWIG 25TH ANNIVERSARY MOVIE TOUR",
-   "shortDesc": "Celebrate the 25th anniversary of the critically acclaimed, award-winning rock movie musical Hedwig and the Angry Inch with an unforgettable evening…",
-   "startDate": "2027-01-15T00:00:00.000Z",
-   "startTime": "19:00",
-   "endDate": null,
-   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/09/Hedwig25_1080x1350_700x.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000E8TBFMA3",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Hawaii Theatre Center",
-    "address": "1130 Bethel Street",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15"
-  },
-  {
    "id": "a6df8b52-d158-4f60-8aa3-c17e28d1c352",
    "slug": "cirque-du-soleil-2027-01-15",
    "title": "Cirque du Soleil: Auana",
@@ -6649,28 +6373,28 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-15"
   },
   {
-   "id": "e8ba90fd-f8d5-4427-b105-f1b2e33cdb16",
-   "slug": "2027-annual-juried-exhibition",
-   "title": "2027 Annual Juried Exhibition",
-   "shortDesc": "This prestigious annual exhibition celebrates the diverse and dynamic talents of artists from Maui and beyond, showcasing an inspiring range of work in all…",
+   "id": "21ff7001-6b15-407b-a7d4-d42d69d6880a",
+   "slug": "cirque-du-soleil-2027-01-15-1",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
    "startDate": "2027-01-15T00:00:00.000Z",
-   "startTime": null,
-   "endDate": "2027-02-19T00:00:00.000Z",
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1790643300210-7GXG899I77DX0DMX3ARU/Hui+Noeau+Annual+Juried+1-16-2026_008_web_berkowitz.jpg",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.huinoeau.com/exhibitions/2027/annualjuried",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee80",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
    "island": {
-    "slug": "maui",
-    "name": "Maui"
+    "slug": "oahu",
+    "name": "Oahu"
    },
    "location": {
-    "name": "Hui Noʻeau Visual Arts Center",
-    "address": "2841 Baldwin Ave",
-    "city": "Makawao"
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
    },
    "categories": [
     {
@@ -6678,7 +6402,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/2027-annual-juried-exhibition"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-15-1"
   },
   {
    "id": "fcabe393-6cae-400f-89f1-9894e319743b",
@@ -6713,17 +6437,49 @@
    "url": "https://alohacalendar.com/events/club-kahilu-dance-night-afro-fusion-night-w-fara-tolno"
   },
   {
-   "id": "21ff7001-6b15-407b-a7d4-d42d69d6880a",
-   "slug": "cirque-du-soleil-2027-01-15-1",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "id": "e8ba90fd-f8d5-4427-b105-f1b2e33cdb16",
+   "slug": "2027-annual-juried-exhibition",
+   "title": "2027 Annual Juried Exhibition",
+   "shortDesc": "This prestigious annual exhibition celebrates the diverse and dynamic talents of artists from Maui and beyond, showcasing an inspiring range of work in all…",
    "startDate": "2027-01-15T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "startTime": null,
+   "endDate": "2027-02-19T00:00:00.000Z",
+   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1790643300210-7GXG899I77DX0DMX3ARU/Hui+Noeau+Annual+Juried+1-16-2026_008_web_berkowitz.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee80",
+   "ticketUrl": "https://www.huinoeau.com/exhibitions/2027/annualjuried",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "Hui Noʻeau Visual Arts Center",
+    "address": "2841 Baldwin Ave",
+    "city": "Makawao"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/2027-annual-juried-exhibition"
+  },
+  {
+   "id": "ddb22144-557a-4b68-90ec-9138abad386b",
+   "slug": "john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15",
+   "title": "JOHN CAMERON MITCHELL – HEDWIG 25TH ANNIVERSARY MOVIE TOUR",
+   "shortDesc": "Celebrate the 25th anniversary of the critically acclaimed, award-winning rock movie musical Hedwig and the Angry Inch with an unforgettable evening…",
+   "startDate": "2027-01-15T00:00:00.000Z",
+   "startTime": "19:00",
+   "endDate": null,
+   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/09/Hedwig25_1080x1350_700x.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000E8TBFMA3",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -6732,8 +6488,8 @@
     "name": "Oahu"
    },
    "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
+    "name": "Hawaii Theatre Center",
+    "address": "1130 Bethel Street",
     "city": "Honolulu"
    },
    "categories": [
@@ -6742,7 +6498,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-15-1"
+   "url": "https://alohacalendar.com/events/john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15"
   },
   {
    "id": "8d55ec9f-66a7-4148-abb2-cc9271536cd7",
@@ -6781,38 +6537,6 @@
    "url": "https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2027-01-15"
   },
   {
-   "id": "fe95bd89-4454-4dad-83ee-222a3bc63aa8",
-   "slug": "cirque-du-soleil-2027-01-16",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-16T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8P",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-16"
-  },
-  {
    "id": "5f4e916c-6afd-4806-bc1b-e8bf197f409a",
    "slug": "cirque-du-soleil-2027-01-16-1",
    "title": "Cirque du Soleil: Auana",
@@ -6845,17 +6569,17 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-16-1"
   },
   {
-   "id": "39763bdf-9a0c-4cd1-9b76-364100d35c5d",
-   "slug": "cirque-du-soleil-2027-01-17",
+   "id": "fe95bd89-4454-4dad-83ee-222a3bc63aa8",
+   "slug": "cirque-du-soleil-2027-01-16",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-17T00:00:00.000Z",
+   "startDate": "2027-01-16T00:00:00.000Z",
    "startTime": "17:30",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8E",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8P",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -6874,7 +6598,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-17"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-16"
   },
   {
    "id": "4a712efe-759d-4c16-b96c-5da9fb076cd0",
@@ -6907,6 +6631,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-17-1"
+  },
+  {
+   "id": "39763bdf-9a0c-4cd1-9b76-364100d35c5d",
+   "slug": "cirque-du-soleil-2027-01-17",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-17T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8E",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-17"
   },
   {
    "id": "7528590f-fd09-4fdc-a729-e8c916cae620",
@@ -6949,38 +6705,6 @@
    "url": "https://alohacalendar.com/events/anahola-farmers-market-2027-01-18"
   },
   {
-   "id": "b4d97666-6363-4f26-ab7b-8c20d056944a",
-   "slug": "cirque-du-soleil-2027-01-20-1",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-20T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8Y",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-20-1"
-  },
-  {
    "id": "5b80fc36-5e42-4626-a8cd-7be0d6a9b409",
    "slug": "cirque-du-soleil-2027-01-20",
    "title": "Cirque du Soleil: Auana",
@@ -7011,6 +6735,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-20"
+  },
+  {
+   "id": "b4d97666-6363-4f26-ab7b-8c20d056944a",
+   "slug": "cirque-du-soleil-2027-01-20-1",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-20T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8Y",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-20-1"
   },
   {
    "id": "66ffe735-ecda-4f73-8190-ac7b41ba86ad",
@@ -7417,6 +7173,38 @@
    "url": "https://alohacalendar.com/events/aloha-fry-day-by-hannah-ii-epstein"
   },
   {
+   "id": "2b4ffe29-0509-4220-9151-879f92ec924b",
+   "slug": "cirque-du-soleil-2027-01-24",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-24T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8z",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-24"
+  },
+  {
    "id": "2a1e6ed1-9b51-43bb-8610-c49eb0327f95",
    "slug": "rumpelstiltskin-panto-live",
    "title": "RUMPELSTILTSKIN – PANTO LIVE",
@@ -7481,38 +7269,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-24-1"
   },
   {
-   "id": "2b4ffe29-0509-4220-9151-879f92ec924b",
-   "slug": "cirque-du-soleil-2027-01-24",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-24T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8z",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-24"
-  },
-  {
    "id": "0d7773b9-9162-4092-af00-c06d9eed2ae9",
    "slug": "anahola-farmers-market-2027-01-25",
    "title": "Anahola Farmers Market",
@@ -7553,38 +7309,6 @@
    "url": "https://alohacalendar.com/events/anahola-farmers-market-2027-01-25"
   },
   {
-   "id": "0b5f9a7d-c407-4c2d-a417-1d66bb108bdc",
-   "slug": "cirque-du-soleil-2027-01-27-1",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-27T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeov",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-27-1"
-  },
-  {
    "id": "78247cd0-386f-4b0b-a870-aa4cad27f365",
    "slug": "cirque-du-soleil-2027-01-27",
    "title": "Cirque du Soleil: Auana",
@@ -7617,17 +7341,17 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-27"
   },
   {
-   "id": "c4b093d2-a429-4b22-9220-ff8b2ff13b72",
-   "slug": "cirque-du-soleil-2027-01-28-1",
+   "id": "0b5f9a7d-c407-4c2d-a417-1d66bb108bdc",
+   "slug": "cirque-du-soleil-2027-01-27-1",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-28T00:00:00.000Z",
+   "startDate": "2027-01-27T00:00:00.000Z",
    "startTime": "20:00",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeod",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeov",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -7646,7 +7370,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-28-1"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-27-1"
   },
   {
    "id": "667295ff-790f-4b3c-93d5-1fcc34ba2b01",
@@ -7681,17 +7405,17 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-28"
   },
   {
-   "id": "807e269e-666f-4100-b33e-cfe8274fb850",
-   "slug": "cirque-du-soleil-2027-01-29-1",
+   "id": "c4b093d2-a429-4b22-9220-ff8b2ff13b72",
+   "slug": "cirque-du-soleil-2027-01-28-1",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-29T00:00:00.000Z",
+   "startDate": "2027-01-28T00:00:00.000Z",
    "startTime": "20:00",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeoA",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeod",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -7710,7 +7434,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-29-1"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-28-1"
   },
   {
    "id": "1b1759c7-3e01-40c8-9e7f-83bd9701f19d",
@@ -7743,6 +7467,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-29"
+  },
+  {
+   "id": "807e269e-666f-4100-b33e-cfe8274fb850",
+   "slug": "cirque-du-soleil-2027-01-29-1",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-29T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeoA",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-29-1"
   },
   {
    "id": "3388b1ca-cb02-4645-a1fc-a5129d7a4985",
@@ -7845,38 +7601,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-30"
   },
   {
-   "id": "7b4b082b-50ca-4b6e-8dbc-26f6aa735297",
-   "slug": "cirque-du-soleil-2027-01-31",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-31T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeoF",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-31"
-  },
-  {
    "id": "f392ad48-36d5-406f-9d37-5cff4900600e",
    "slug": "cirque-du-soleil-2027-01-31-1",
    "title": "Cirque du Soleil: Auana",
@@ -7907,6 +7631,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-31-1"
+  },
+  {
+   "id": "7b4b082b-50ca-4b6e-8dbc-26f6aa735297",
+   "slug": "cirque-du-soleil-2027-01-31",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-31T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeoF",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-31"
   }
  ]
 }

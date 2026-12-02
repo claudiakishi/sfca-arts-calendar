@@ -1,486 +1,6 @@
 {
  "events": [
   {
-   "id": 269195,
-   "url": "https://www.librarieshawaii.org/event/writing-circle-6-5-7-2/",
-   "title": "Writing Circle",
-   "description": "<p>Join us for a new self-guided writing circle that will be on every other Monday from 1-2:30 PM.  This is a small circle that is a safe place to practice your writing skills, learn from others, and share your own work, thoughts, and dreams.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</p>\n<p>&nbsp;</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-11-30 13:00:00",
-   "end_date": "2026-11-30 14:30:00",
-   "utc_start_date": "2026-11-30 23:00:00",
-   "utc_end_date": "2026-12-01 00:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "writing",
-     "name": "Writing"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Waiʻanae",
-    "city": "Waiʻanae",
-    "url": "https://www.librarieshawaii.org/branch/waianae-public-library/"
-   }
-  },
-  {
-   "id": 10046148,
-   "url": "https://www.librarieshawaii.org/event/karaoke-10-17-2025-2-2-4-3-2/2026-11-30/",
-   "title": "Karaoke At The Library",
-   "description": "<p>End your work day with songs and fun! Come to the library to sing and dance your afternoon away. Microphone and other equipment provided.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-11-30 16:30:00",
-   "end_date": "2026-11-30 18:30:00",
-   "utc_start_date": "2026-12-01 02:30:00",
-   "utc_end_date": "2026-12-01 04:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; ʻEwa Beach",
-    "city": "ʻEwa Beach",
-    "url": "https://www.librarieshawaii.org/branch/ewa-beach-public-and-school-library/"
-   }
-  },
-  {
-   "id": 294241,
-   "url": "https://www.librarieshawaii.org/event/ti-leaf-wreaths/",
-   "title": "Ti Leaf Wreaths",
-   "description": "<p>Come and make ti leaf wreaths with us! We will provide the leaves and the wreath forms. If you&#8217;d like to add flowers, please bring your own.</p>\n<hr />\n<p>Program is suitable for ages 8 and up. All children must be accompanied by a parent or an adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-11-30 17:00:00",
-   "end_date": "2026-11-30 19:00:00",
-   "utc_start_date": "2026-12-01 03:00:00",
-   "utc_end_date": "2026-12-01 05:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "holiday-season-december",
-     "name": "Holiday Season"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Pāhoa",
-    "city": "Pāhoa",
-    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
-   }
-  },
-  {
-   "id": 295479,
-   "url": "https://www.librarieshawaii.org/event/talk-story-with-joni-keamoai/",
-   "title": "Talk Story with Joni Keamoai",
-   "description": "<p>Join Joni Keamoai, author of <span style=\"text-decoration: underline\">When I Was a Keiki</span>, for the launch of her new bilingual children’s book written in ʻŌlelo Ni’ihau &amp; English!</p>\n<p>Enjoy an evening of conversation and a booksigning, plus pupus by El Gato’s Street Tacos.</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-11-30 17:30:00",
-   "end_date": "2026-11-30 19:00:00",
-   "utc_start_date": "2026-12-01 03:30:00",
-   "utc_end_date": "2026-12-01 05:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "author-talk",
-     "name": "Author Talk"
-    },
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "history",
-     "name": "History"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Kaua‘i &#8211; Waimea",
-    "city": "Waimea",
-    "url": "https://www.librarieshawaii.org/branch/waimea-public-library/"
-   }
-  },
-  {
-   "id": 295125,
-   "url": "https://www.librarieshawaii.org/event/hty-move-koloa/",
-   "title": "MOVE! | A Honolulu Theatre for Youth Production",
-   "description": "<p>Wiggle, bounce, dance, squiggle, and giggle!</p>\n<p>Come explore the wonderful ways our bodies move and discover how our movement can change the world around us. From the creative team behind HTY&#8217;s “Line, Circle, Sphere” and “Under the Blue” comes a brand-new, interactive adventure made especially for our littlest movers and shakers.</p>\n<p>This free 30-minute event is suitable for ages 3+. Children must be accompanied by a parent or adult caregiver.</p>\n<p>The neighbor island performance tour is sponsored by the Friends of the Library of Hawai‘i.</p>\n<hr />\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-01 10:00:00",
-   "end_date": "2026-12-01 10:30:00",
-   "utc_start_date": "2026-12-01 20:00:00",
-   "utc_end_date": "2026-12-01 20:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Kaua‘i &#8211; Kōloa",
-    "city": "Kōloa",
-    "url": "https://www.librarieshawaii.org/branch/koloa-public-and-school-library/"
-   }
-  },
-  {
-   "id": 10035722,
-   "url": "https://www.librarieshawaii.org/event/family-story-time-pahoa/2026-12-01/",
-   "title": "Family Story Time",
-   "description": "<p>Join us for Family Story Time every Tuesday morning! Come join us for fun stories, dances, and songs.</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<p>Program is suitable for age 2 and over. All children must be accompanied by a parent or an adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedules are subject to change. Events will not be held on State holidays.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-01 10:30:00",
-   "end_date": "2026-12-01 11:00:00",
-   "utc_start_date": "2026-12-01 20:30:00",
-   "utc_end_date": "2026-12-01 21:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    },
-    {
-     "slug": "storytime-for-kids",
-     "name": "Storytime (for kids)"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Pāhoa",
-    "city": "Pāhoa",
-    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
-   }
-  },
-  {
-   "id": 296307,
-   "url": "https://www.librarieshawaii.org/event/mahjong-morning-5/",
-   "title": "Mahjong Morning",
-   "description": "<p style=\"background: white;vertical-align: baseline;margin: 0in 0in 12.0pt 0in\"><span style=\"font-size: 13.5pt;font-family: &#039;Source Sans 3&#039;,sans-serif;color: #141827\">Interested in playing basic Chinese mahjong?  Stop by the library for a chance to play!  Tables are open for teen and adult players.  All are welcome and tables are available for beginners and experienced players.</span></p>\n<p>This program is sponsored by the Friends of the Library Kapolei.</p>\n<p style=\"background: white;vertical-align: baseline;margin: 0in 0in 21.0pt 0in\"><span style=\"font-size: 13.5pt;font-family: &#039;Source Sans 3&#039;,sans-serif;color: #141827\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-01 11:00:00",
-   "end_date": "2026-12-01 13:30:00",
-   "utc_start_date": "2026-12-01 21:00:00",
-   "utc_end_date": "2026-12-01 23:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Kapolei",
-    "city": "Kapolei",
-    "url": "https://www.librarieshawaii.org/branch/kapolei-public-library/"
-   }
-  },
-  {
-   "id": 295133,
-   "url": "https://www.librarieshawaii.org/event/hty-move-lihue/",
-   "title": "MOVE! | A Honolulu Theatre for Youth Production",
-   "description": "<p>Wiggle, bounce, dance, squiggle, and giggle!</p>\n<p>Come explore the wonderful ways our bodies move and discover how our movement can change the world around us. From the creative team behind HTY&#8217;s “Line, Circle, Sphere” and “Under the Blue” comes a brand-new, interactive adventure made especially for our littlest movers and shakers.</p>\n<p>This free 30-minute event is suitable for ages 3+. Children must be accompanied by a parent or adult caregiver.</p>\n<p>The neighbor island performance tour is sponsored by the Friends of the Library of Hawai‘i.</p>\n<hr />\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-01 14:45:00",
-   "end_date": "2026-12-01 15:15:00",
-   "utc_start_date": "2026-12-02 00:45:00",
-   "utc_end_date": "2026-12-02 01:15:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Kaua‘i &#8211; Līhuʻe",
-    "city": "Līhuʻe",
-    "url": "https://www.librarieshawaii.org/branch/lihue-public-library/"
-   }
-  },
-  {
-   "id": 296284,
-   "url": "https://www.librarieshawaii.org/event/tuesday-chess-club-4/",
-   "title": "Tuesday Chess Club",
-   "description": "<p><strong><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join the fun to learn new skills and participate in friendly competition!</span></strong><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span></p>\n<p><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Chess players of all skill levels and all ages are welcome to attend. Call the library if you’re interested in volunteering to teach!</span></p>\n<p>Mahalo nui to the <em>Friends of the Libraries, Kona</em> (F.O.L.K.) for sponsoring this program!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. For a schedule of events, go to the <a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a>.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-01 15:30:00",
-   "end_date": "2026-12-01 17:30:00",
-   "utc_start_date": "2026-12-02 01:30:00",
-   "utc_end_date": "2026-12-02 03:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Kailua-Kona",
-    "city": "Kailua-Kona",
-    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
-   }
-  },
-  {
-   "id": 293371,
-   "url": "https://www.librarieshawaii.org/event/hawaii-ukulele-ensemble-concert/",
-   "title": "Hawai‘i Ukulele Ensemble Concert",
-   "description": "<p><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">A new approach to ukulele music with a rich, layered sound of familiar compositions, “From Beatles to Bossa Nova,” played with multiple parts in precise harmony.</span></p>\n<div>\n<div>\n<div>\n<p><span>Young children must be accompanied by caregiver.</span></p>\n<div>\n<div>\n<div>\n<p><span>Mahalo nui to the Friends of the Libraries, Kona (F.O.L.K.) for sponsoring this program!</span></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</em></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-01 17:00:00",
-   "end_date": "2026-12-01 18:00:00",
-   "utc_start_date": "2026-12-02 03:00:00",
-   "utc_end_date": "2026-12-02 04:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "holiday-season-december",
-     "name": "Holiday Season"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Kailua-Kona",
-    "city": "Kailua-Kona",
-    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
-   }
-  },
-  {
-   "id": 296564,
-   "url": "https://www.librarieshawaii.org/event/north-shore-singers-company-presents-gifts-of-the-season/",
-   "title": "North Shore Singer&#8217;s Company Presents &#8220;Gifts of the Season&#8221;",
-   "description": "<p>May Shumway’s North Shore Singer’s Company is back for a wonderous winter concert.</p>\n<p>This year&#8217;s theme is &#8220;Gifts of the Season&#8221;.<br />\nJoin us in ringing in the holidays with the coolest choir around!</p>\n<p><em>All ages welcome</em></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-01 17:00:00",
-   "end_date": "2026-12-01 18:00:00",
-   "utc_start_date": "2026-12-02 03:00:00",
-   "utc_end_date": "2026-12-02 04:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Kahuku",
-    "city": "Kahuku",
-    "url": "https://www.librarieshawaii.org/branch/kahuku-public-and-school-library/"
-   }
-  },
-  {
-   "id": 10049912,
-   "url": "https://www.librarieshawaii.org/event/slack-key-guitar-with-jeff-peterson/2026-12-01/",
-   "title": "Slack Key Guitar with Jeff Peterson",
-   "description": "<p>Enjoy an evening of relaxing music with <b>Jeff Peterson</b>! His focus on slack key guitar, classical, &amp; jazz music has allowed him to develop a unique and transcendent voice on the guitar while being deeply rooted in the traditions of his Hawaiian heritage.</p>\n<p>This program is suitable for all ages. Young children must be ac-companied by a parent or adult caregiver.</p>\n<p>Program is funded and sponsored by the Friends of Kailua Public Library.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.  Program schedule is subject to change.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-01 18:00:00",
-   "end_date": "2026-12-01 18:45:00",
-   "utc_start_date": "2026-12-02 04:00:00",
-   "utc_end_date": "2026-12-02 04:45:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Kailua",
-    "city": "Kailua",
-    "url": "https://www.librarieshawaii.org/branch/kailua/"
-   }
-  },
-  {
    "id": 10045524,
    "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2026-12-02/",
    "title": "Tai Chi Chuan",
@@ -1525,6 +1045,46 @@
     "venue": "O‘ahu &#8211; ʻEwa Beach",
     "city": "ʻEwa Beach",
     "url": "https://www.librarieshawaii.org/branch/ewa-beach-public-and-school-library/"
+   }
+  },
+  {
+   "id": 10051403,
+   "url": "https://www.librarieshawaii.org/event/kauai-live-poets-society-workshop-2/2026-12-07/",
+   "title": "Kaua‘i Live Poets Society Workshop",
+   "description": "<p>Join the Kaua‘i Live Poets Society for a relaxed poetry workshop at the Līhu‘e Public Library. Open to new, adult members of all skill levels!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-07 16:30:00",
+   "end_date": "2026-12-07 17:30:00",
+   "utc_start_date": "2026-12-08 02:30:00",
+   "utc_end_date": "2026-12-08 03:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "www.librarieshawaii.org",
+   "categories": [
+    {
+     "slug": "poetry",
+     "name": "Poetry"
+    },
+    {
+     "slug": "writing",
+     "name": "Writing"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "adults",
+     "name": "adults"
+    },
+    {
+     "slug": "poetry",
+     "name": "Poetry"
+    }
+   ],
+   "venue": {
+    "venue": "Kaua‘i &#8211; Līhuʻe",
+    "city": "Līhuʻe",
+    "url": "https://www.librarieshawaii.org/branch/lihue-public-library/"
    }
   },
   {
@@ -2937,6 +2497,45 @@
    }
   },
   {
+   "id": 297854,
+   "url": "https://www.librarieshawaii.org/event/teen-dance-marathon/",
+   "title": "Silent Disco: Teen Dance Marathon!",
+   "description": "<div>\n<div><span data-canva-clipboard=\"ewAiAGEAIgA6ADUALAAiAGgAIgA6ACIAdwB3AHcALgBjAGEAbgB2AGEALgBjAG8AbQAiACwAIgBjACIAOgAiAEQAQQBIAGMAUQBvAFoAMwBvAHMAYwAiACwAIgBpACIAOgAiAEEASQBEADcAVwBzAGsAZAByAGMANwBGADgAXwBUAFoAWgBJAHkATABaAEEAIgAsACIAYgAiADoAMQA3ADkANgAxADYANgA0ADgANQA3ADUANAAsACIAbgAiADoAewAiAEEAIgA6AHsAfQB9ACwAIgBwACIAOgBmAGEAbABzAGUALAAiAEEAPwAiADoAIgBCACIALAAiAEEAIgA6AFsAewAiAEEAIgA6ADYAOQA5AC4AMQAwADYANwA2ADkANQA4ADcAOAAwADIAOAAsACIAQgAiADoAOQA1AC4AOAA0ADkANgAyADQAMAAzADcANwA0ADUAOQAxACwAIgBEACIAOgA2ADIANAAuADMAMAAwADcANQAxADkAMgA0ADUAMAA4ADIALAAiAEMAIgA6ADEANgAyAC4ANgA0ADAAMAAwADYALAAiAEUAIgA6ADIALgAyADIAMAA0ADQANgAwADQAOQAyADUAMAAzADEAMwBlAC0AMQA2ACwAIgBOACIAOgAiAHAAYQByAGEAZwByAGEAcABoACIALAAiAEEAPwAiADoAIgBLACIALAAiAF8AIgA6ACIATABCADQAQgAxAEsATABtAFAASwAxAFMAbgBHAFEAOQAiACwAIgBhACIAOgB7ACIAQwAiADoAewAiAEEAIgA6AFsAIgBkAGEAbgBjAGUAIABuAG8AbgAtAHMAdABvAHAAIAB0AG8AIAB3AGkAbgAgAGEAIAByAGUAdAByAG8ALQBzAHQAeQBsAGUAXABuACIALAAiAGIAbAB1AGUAdABvAG8AdABoAC8AYwBkACAAcABsAGEAeQBlAHIAIABmAG0AIAByAGEAZABpAG8AIQBcAG4AIgAsACIAXABuACIALAAiAG8AcAB0AGkAbwBuAGEAbAAgAGQAcgBlAHMAcwBjAG8AZABlADoAIABcAG4AIgAsACIAbgBvAHcAaABlAHIAZQAgAHQAbwAgAHcAZQBhAHIAIABpAHQAIAB0AGgAZQBtAGUAXABuACIAXQAsACIAQgAiADoAWwA1ADUALAAtADEAOQAsADEAMQAsAC0AMQAsADQANwBdACwAIgBDACIAOgBbAHsAIgAwACIAOgAiAHUAcABwAGUAcgBjAGEAcwBlACIALAAiAEMAIgA6ACIAWQBBAEUASwBFAGkAMwB6AE4ASgBvACwAMAAiACwAIgBHACIAOgAiADIAOQAuADMAMwAzADQAcAB4ACIALAAiAE0AIgA6ACIAIwBmAGQAZgAwAGUAYQAiACwAIgBZACIAOgAiADEALgAxADEAZQBtACIALAAiAGMAIgA6ACIAYwBlAG4AdABlAHIAIgB9ACwAewAiAE8AIgA6ACIAdQBuAGQAZQByAGwAaQBuAGUAIgB9ACwAewAiAFAAIgA6AHQAcgB1AGUAfQAsAHsAIgA2ACIAOgAiADEAZQBtACIALAAiADgAIgA6ACIAMABlAG0AIgAsACIASQAiADoAIgBuAG8AcgBtAGEAbAAiACwAIgBLACIAOgAiAG4AbwByAG0AYQBsACIALAAiAE8AIgA6ACIAbgBvAG4AZQAiACwAIgBRACIAOgAiACIALAAiAFMAIgA6ACIAMAC8A3MAIgAsACIAVwAiADoAIgAwAGUAbQAiACwAIgBhACIAOgAiAGwAdAByACIALAAiAGUAIgA6ACIAbgBvAG4AZQAiACwAIgBnACIAOgAiADAAIgAsACIAawAiADoAIgAwAGUAbQAiACwAIgBvACIAOgAiAG4AbwBuAGUAIgAsACIAcQAiADoAIgBuAG8AbgBlACIALAAiAHMAIgA6ACIAbwBmAGYAIgAsACIAdQAiADoAIgBvAGYAZgAiACwAIgB3ACIAOgAiAG8AZgBmACIALAAiAEIAQwAiADoAIgAwAGUAbQAiACwAIgBCAEUAIgA6ACIAYgBvAGQAeQAiACwAIgBCAEkAIgA6ACIAMABlAG0AIgB9ACwAewAiADEAIgA6AHQAcgB1AGUALAAiADcAIgA6AHQAcgB1AGUALAAiADkAIgA6AHQAcgB1AGUALAAiAEQAIgA6AHQAcgB1AGUALAAiAEgAIgA6AHQAcgB1AGUALAAiAEoAIgA6AHQAcgB1AGUALAAiAEwAIgA6AHQAcgB1AGUALAAiAE4AIgA6AHQAcgB1AGUALAAiAFAAIgA6AHQAcgB1AGUALAAiAFIAIgA6AHQAcgB1AGUALAAiAFQAIgA6AHQAcgB1AGUALAAiAFgAIgA6AHQAcgB1AGUALAAiAFoAIgA6AHQAcgB1AGUALAAiAGIAIgA6AHQAcgB1AGUALAAiAGQAIgA6AHQAcgB1AGUALAAiAGYAIgA6AHQAcgB1AGUALAAiAGgAIgA6AHQAcgB1AGUALAAiAGwAIgA6AHQAcgB1AGUALAAiAHAAIgA6AHQAcgB1AGUALAAiAHIAIgA6AHQAcgB1AGUALAAiAHQAIgA6AHQAcgB1AGUALAAiAHYAIgA6AHQAcgB1AGUALAAiAHgAIgA6AHQAcgB1AGUALAAiAEIARAAiADoAdAByAHUAZQAsACIAQgBGACIAOgB0AHIAdQBlACwAIgBCAEoAIgA6AHQAcgB1AGUAfQBdACwAIgBEACIAOgBbADAALAAxADAAOAAsADEAOAAsADYALAAxAF0AfQB9ACwAIgBiACIAOgB7ACIAQQAiADoAWwAzADYALAAzADAALAAxACwAMgAxACwAMgA1AF0AfQAsACIAZAAiADoAIgBBACIALAAiAGcAIgA6AGYAYQBsAHMAZQAsACIAaAAiADoAIgBBACIAfQBdACwAIgBCACIAOgA4ADEANgAsACIAQwAiADoAMQAwADUANgB9AA==\"></span></p>\n<div>\n<div>\n<p><strong>Dance non-stop to win a retro-style Bluetooth/CD player FM radio!</strong></p>\n</div>\n<div>\n<p><strong>Optional dress code: <span style=\"text-decoration: underline\">N</span><span style=\"text-decoration: underline\">owhere to Wear It</span> theme</strong></p>\n</div>\n</div>\n</div>\n<div>\n<div><span data-canva-clipboard=\"ewAiAGEAIgA6ADUALAAiAGgAIgA6ACIAdwB3AHcALgBjAGEAbgB2AGEALgBjAG8AbQAiACwAIgBjACIAOgAiAEQAQQBIAGMAUQBvAFoAMwBvAHMAYwAiACwAIgBpACIAOgAiAEEASQBEADcAVwBzAGsAZAByAGMANwBGADgAXwBUAFoAWgBJAHkATABaAEEAIgAsACIAYgAiADoAMQA3ADkANgAxADYANgA0ADgANQA3ADUANAAsACIAbgAiADoAewAiAEEAIgA6AHsAfQB9ACwAIgBwACIAOgBmAGEAbABzAGUALAAiAEEAPwAiADoAIgBCACIALAAiAEEAIgA6AFsAewAiAEEAIgA6ADYAMAA0AC4AOQA4ADIANAA4ADcAMQAxADIAMAAzADYALAAiAEIAIgA6ADEAMgA2AC4ANwAyADIAOQA2ADYAMgAzADQANwA3ADkANwA5ACwAIgBEACIAOgA1ADUAMwAuADcAMAAxADkANgA5ADkANAAwADkAMgAyACwAIgBDACIAOgA4ADcALgA0ADcAOAA4ADAANgAsACIATgAiADoAIgBzAHUAYgB0AGkAdABsAGUAIgAsACIAQQA/ACIAOgAiAEsAIgAsACIAXwAiADoAIgBMAEIAeQBoAFAAcQBNAHoARwBIAFMASABaADIASwBEACIALAAiAGEAIgA6AHsAIgBDACIAOgB7ACIAQQAiADoAWwAiAGMAaABlAGMAawAtAGkAbgAgAGIAZQBnAGkAbgBzADoAIAA1ACAAUABNACAAXABuACIALAAiAEMAbwBuAHQAZQBzAHQAOgAgADUAOgAzADAALQA2ADoAMwAwACAAUABNAFwAbgAiAF0ALAAiAEIAIgA6AFsANAA0ACwALQAyADIALAAxAF0ALAAiAEMAIgA6AFsAewAiAEMAIgA6ACIAWQBBAEUASwBFAGkAMwB6AE4ASgBvACwAMAAiACwAIgBHACIAOgAiADMAOAAuADYANQAzADQAcAB4ACIALAAiAE0AIgA6ACIAIwBmADMAYwAzADUAYQAiACwAIgBZACIAOgAiADEALgAxADEAZQBtACIALAAiAGMAIgA6ACIAYwBlAG4AdABlAHIAIgAsACIAcQAiADoAIgBuAG8AcgBtAGEAbAAiAH0ALAB7ACIAMAAiADoAIgBuAG8AbgBlACIALAAiADYAIgA6ACIAMQBlAG0AIgAsACIAOAAiADoAIgAwAGUAbQAiACwAIgBPACIAOgAiAG4AbwBuAGUAIgAsACIAUQAiADoAIgAiACwAIgBTACIAOgAiADAAvANzACIALAAiAFcAIgA6ACIAMABlAG0AIgAsACIAYQAiADoAIgBsAHQAcgAiACwAIgBlACIAOgAiAG4AbwBuAGUAIgAsACIAZwAiADoAIgAwACIALAAiAGsAIgA6ACIAMABlAG0AIgAsACIAbwAiADoAIgBuAG8AbgBlACIALAAiAHMAIgA6ACIAbwBmAGYAIgAsACIAdQAiADoAIgBvAGYAZgAiACwAIgB3ACIAOgAiAG8AZgBmACIALAAiAEIAQwAiADoAIgAwAGUAbQAiACwAIgBCAEUAIgA6ACIAYgBvAGQAeQAiACwAIgBCAEkAIgA6ACIAMABlAG0AIgB9ACwAewAiADEAIgA6AHQAcgB1AGUALAAiADcAIgA6AHQAcgB1AGUALAAiADkAIgA6AHQAcgB1AGUALAAiAEQAIgA6AHQAcgB1AGUALAAiAEgAIgA6AHQAcgB1AGUALAAiAE4AIgA6AHQAcgB1AGUALAAiAFAAIgA6AHQAcgB1AGUALAAiAFIAIgA6AHQAcgB1AGUALAAiAFQAIgA6AHQAcgB1AGUALAAiAFgAIgA6AHQAcgB1AGUALAAiAFoAIgA6AHQAcgB1AGUALAAiAGIAIgA6AHQAcgB1AGUALAAiAGQAIgA6AHQAcgB1AGUALAAiAGYAIgA6AHQAcgB1AGUALAAiAGgAIgA6AHQAcgB1AGUALAAiAGwAIgA6AHQAcgB1AGUALAAiAHAAIgA6AHQAcgB1AGUALAAiAHIAIgA6AHQAcgB1AGUALAAiAHQAIgA6AHQAcgB1AGUALAAiAHYAIgA6AHQAcgB1AGUALAAiAHgAIgA6AHQAcgB1AGUALAAiAEIARAAiADoAdAByAHUAZQAsACIAQgBGACIAOgB0AHIAdQBlACwAIgBCAEoAIgA6AHQAcgB1AGUAfQBdACwAIgBEACIAOgBbADAALAA2ADYALAAxAF0AfQB9ACwAIgBiACIAOgB7ACIAQQAiADoAWwAyADMALAAyADIAXQB9ACwAIgBqACIAOgB7AH0ALAAiAGQAIgA6ACIAQQAiACwAIgBnACIAOgBmAGEAbABzAGUALAAiAGgAIgA6ACIAQQAiAH0AXQAsACIAQgAiADoAOAAxADYALAAiAEMAIgA6ADEAMAA1ADYAfQA=\"></span></p>\n<div>\n<div>\n<ul>\n<li><span>Check-in begins: 5 PM </span></li>\n</ul>\n</div>\n<div>\n<ul>\n<li><span>Contest: 5:30-6:30 PM</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n<p>Mahalo nui to the <strong><em>Friends of the Libraries, Kona (F.O.L.K.)</em></strong> for sponsoring this special teen event!</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. </span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-15 17:00:00",
+   "end_date": "2026-12-15 18:30:00",
+   "utc_start_date": "2026-12-16 03:00:00",
+   "utc_end_date": "2026-12-16 04:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "holiday-season-december",
+     "name": "Holiday Season"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Kailua-Kona",
+    "city": "Kailua-Kona",
+    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
+   }
+  },
+  {
    "id": 10045526,
    "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2026-12-16/",
    "title": "Tai Chi Chuan",
@@ -4113,6 +3712,49 @@
     "venue": "O‘ahu &#8211; Kapolei",
     "city": "Kapolei",
     "url": "https://www.librarieshawaii.org/branch/kapolei-public-library/"
+   }
+  },
+  {
+   "id": 296641,
+   "url": "https://www.librarieshawaii.org/event/k-pop-holiday-swap-dec-2026/",
+   "title": "K-pop Swap (Holiday Vers.)",
+   "description": "<p>NOTE: To make sure we prepare properly and have enough goodies on hand, we are asking interested participants to <strong>sign up before the swap</strong> by either calling us at <strong>808-586-3490</strong> Mon-Sat 11:00 am to 4:00 pm or emailing us at <strong>ohsya@librarieshawaii.org</strong>.</p>\n<p>Ready to trade, collect, and connect with other K-pop fans? Bring your K-pop album photocards, inclusions, and other collectibles to the Hawaii State Library&#8217;s first-ever K-Pop Swap!</p>\n<p>Our teen librarians have a collection of photocards, postcards, and other K-pop goodies to trade with you, featuring artists like <strong>BTS</strong>, <strong>Blackpink</strong>, <strong>Stray Kids</strong>, <strong>KATSEYE</strong>, <strong>ENHYPEN</strong>, <strong>TWICE</strong>, and more. Whether you&#8217;re looking to find that one missing photocard, discover something new, or share and trade your collection with fellow fans, there&#8217;s something here for every K-pop stan!</p>\n<p><strong>Don&#8217;t have anything to trade?</strong> <strong>No problem!</strong> We&#8217;ll have other activities on hand for all types of fans. Make candy bracelets, get creative with K-pop-themed coloring pages, enter our raffle, or simply hang out and enjoy the music and vibes.</p>\n<p>This event will be held in the Young Adult Section on the first floor of the Hawaii State Library.  <strong>Event is primarily intended for ages 12-18, but all ages are welcome to attend.</strong></p>\n<p>If you need an auxiliary aid/service or other accommodation due to a disability, please contact the library at least 48 hours prior to the program date. We will make every attempt to fulfill all requests for accommodations. All programs are subject to change. For a list of upcoming library events, visit the <a href=\"http://www.librarieshawaii.org/events\">HSPLS Events Calendar</a>.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-19 12:00:00",
+   "end_date": "2026-12-19 14:00:00",
+   "utc_start_date": "2026-12-19 22:00:00",
+   "utc_end_date": "2026-12-20 00:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "films-movies",
+     "name": "Films &amp; Movies"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i State Library",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
    }
   },
   {
@@ -5403,6 +5045,46 @@
     "venue": "O‘ahu &#8211; ʻEwa Beach",
     "city": "ʻEwa Beach",
     "url": "https://www.librarieshawaii.org/branch/ewa-beach-public-and-school-library/"
+   }
+  },
+  {
+   "id": 10051404,
+   "url": "https://www.librarieshawaii.org/event/kauai-live-poets-society-workshop-2/2027-01-04/",
+   "title": "Kaua‘i Live Poets Society Workshop",
+   "description": "<p>Join the Kaua‘i Live Poets Society for a relaxed poetry workshop at the Līhu‘e Public Library. Open to new, adult members of all skill levels!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-04 16:30:00",
+   "end_date": "2027-01-04 17:30:00",
+   "utc_start_date": "2027-01-05 02:30:00",
+   "utc_end_date": "2027-01-05 03:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "www.librarieshawaii.org",
+   "categories": [
+    {
+     "slug": "poetry",
+     "name": "Poetry"
+    },
+    {
+     "slug": "writing",
+     "name": "Writing"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "adults",
+     "name": "adults"
+    },
+    {
+     "slug": "poetry",
+     "name": "Poetry"
+    }
+   ],
+   "venue": {
+    "venue": "Kaua‘i &#8211; Līhuʻe",
+    "city": "Līhuʻe",
+    "url": "https://www.librarieshawaii.org/branch/lihue-public-library/"
    }
   },
   {
@@ -6787,6 +6469,903 @@
     "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
+   }
+  },
+  {
+   "id": 10046157,
+   "url": "https://www.librarieshawaii.org/event/karaoke-10-17-2025-2-2-4-3-2/2027-02-01/",
+   "title": "Karaoke At The Library",
+   "description": "<p>End your work day with songs and fun! Come to the library to sing and dance your afternoon away. Microphone and other equipment provided.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-01 16:30:00",
+   "end_date": "2027-02-01 18:30:00",
+   "utc_start_date": "2027-02-02 02:30:00",
+   "utc_end_date": "2027-02-02 04:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; ʻEwa Beach",
+    "city": "ʻEwa Beach",
+    "url": "https://www.librarieshawaii.org/branch/ewa-beach-public-and-school-library/"
+   }
+  },
+  {
+   "id": 10051405,
+   "url": "https://www.librarieshawaii.org/event/kauai-live-poets-society-workshop-2/2027-02-01/",
+   "title": "Kaua‘i Live Poets Society Workshop",
+   "description": "<p>Join the Kaua‘i Live Poets Society for a relaxed poetry workshop at the Līhu‘e Public Library. Open to new, adult members of all skill levels!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-01 16:30:00",
+   "end_date": "2027-02-01 17:30:00",
+   "utc_start_date": "2027-02-02 02:30:00",
+   "utc_end_date": "2027-02-02 03:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "www.librarieshawaii.org",
+   "categories": [
+    {
+     "slug": "poetry",
+     "name": "Poetry"
+    },
+    {
+     "slug": "writing",
+     "name": "Writing"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "adults",
+     "name": "adults"
+    },
+    {
+     "slug": "poetry",
+     "name": "Poetry"
+    }
+   ],
+   "venue": {
+    "venue": "Kaua‘i &#8211; Līhuʻe",
+    "city": "Līhuʻe",
+    "url": "https://www.librarieshawaii.org/branch/lihue-public-library/"
+   }
+  },
+  {
+   "id": 10045533,
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-02-03/",
+   "title": "Tai Chi Chuan",
+   "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-03 09:15:00",
+   "end_date": "2027-02-03 10:15:00",
+   "utc_start_date": "2027-02-03 19:15:00",
+   "utc_end_date": "2027-02-03 20:15:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "health-and-wellness",
+     "name": "Health &amp; Wellness"
+    },
+    {
+     "slug": "sports-and-fitness",
+     "name": "Sports &amp; Fitness"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "adults",
+     "name": "adults"
+    },
+    {
+     "slug": "community",
+     "name": "community"
+    },
+    {
+     "slug": "kupuna",
+     "name": "Kupuna"
+    },
+    {
+     "slug": "low-impact",
+     "name": "low impact"
+    },
+    {
+     "slug": "tai-chi",
+     "name": "tai chi"
+    },
+    {
+     "slug": "tai-chi-chuan",
+     "name": "Tai Chi Chuan"
+    },
+    {
+     "slug": "yang-108",
+     "name": "yang 108"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
+   }
+  },
+  {
+   "id": 10035267,
+   "url": "https://www.librarieshawaii.org/event/keiki-storytime-9/2027-02-03/",
+   "title": "Keiki Storytime",
+   "description": "<p><span>Join us for Keiki Storytime every Wednesday at 10am! This storytime is designed for preschool-age children and features themed stories, rhymes, and songs. Each storytime is followed by a simple craft. All children must be accompanied by a parent or caregiver.</span></p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-03 10:00:00",
+   "end_date": "2027-02-03 11:00:00",
+   "utc_start_date": "2027-02-03 20:00:00",
+   "utc_end_date": "2027-02-03 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Liliha",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
+   }
+  },
+  {
+   "id": 10034478,
+   "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-02-04/",
+   "title": "Keiki Storytime",
+   "description": "<p>Come visit <span data-olk-copy-source=\"MessageBody\">Kīhei</span> Public Library on Thursday mornings for simple stories, songs, movement, and fun!</p>\n<p>Program is best suited for children ages 3 &#8211; 5 years old and their families. Children must be accompanied by a parent or adult caregiver.</p>\n<p>Special events may be held in lieu of regularly scheduled storytimes.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-04 10:30:00",
+   "end_date": "2027-02-04 11:00:00",
+   "utc_start_date": "2027-02-04 20:30:00",
+   "utc_end_date": "2027-02-04 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "https://www.librarieshawaii.org/branch/kihei-public-library/",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Maui &#8211; Kīhei",
+    "city": "Kīhei",
+    "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
+   }
+  },
+  {
+   "id": 295910,
+   "url": "https://www.librarieshawaii.org/event/writing-circle-9/",
+   "title": "Writing Circle",
+   "description": "<p>Join us for our self-guided writing circle that will be on every other Monday from 12-1:30 PM.  This is a small circle that is a safe place to practice your writing skills, learn from others, and share your own work, thoughts, and dreams.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-08 12:00:00",
+   "end_date": "2027-02-08 13:30:00",
+   "utc_start_date": "2027-02-08 22:00:00",
+   "utc_end_date": "2027-02-08 23:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "writing",
+     "name": "Writing"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waiʻanae",
+    "city": "Waiʻanae",
+    "url": "https://www.librarieshawaii.org/branch/waianae-public-library/"
+   }
+  },
+  {
+   "id": 10046158,
+   "url": "https://www.librarieshawaii.org/event/karaoke-10-17-2025-2-2-4-3-2/2027-02-08/",
+   "title": "Karaoke At The Library",
+   "description": "<p>End your work day with songs and fun! Come to the library to sing and dance your afternoon away. Microphone and other equipment provided.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-08 16:30:00",
+   "end_date": "2027-02-08 18:30:00",
+   "utc_start_date": "2027-02-09 02:30:00",
+   "utc_end_date": "2027-02-09 04:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; ʻEwa Beach",
+    "city": "ʻEwa Beach",
+    "url": "https://www.librarieshawaii.org/branch/ewa-beach-public-and-school-library/"
+   }
+  },
+  {
+   "id": 10045534,
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-02-10/",
+   "title": "Tai Chi Chuan",
+   "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-10 09:15:00",
+   "end_date": "2027-02-10 10:15:00",
+   "utc_start_date": "2027-02-10 19:15:00",
+   "utc_end_date": "2027-02-10 20:15:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "health-and-wellness",
+     "name": "Health &amp; Wellness"
+    },
+    {
+     "slug": "sports-and-fitness",
+     "name": "Sports &amp; Fitness"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "adults",
+     "name": "adults"
+    },
+    {
+     "slug": "community",
+     "name": "community"
+    },
+    {
+     "slug": "kupuna",
+     "name": "Kupuna"
+    },
+    {
+     "slug": "low-impact",
+     "name": "low impact"
+    },
+    {
+     "slug": "tai-chi",
+     "name": "tai chi"
+    },
+    {
+     "slug": "tai-chi-chuan",
+     "name": "Tai Chi Chuan"
+    },
+    {
+     "slug": "yang-108",
+     "name": "yang 108"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
+   }
+  },
+  {
+   "id": 10035268,
+   "url": "https://www.librarieshawaii.org/event/keiki-storytime-9/2027-02-10/",
+   "title": "Keiki Storytime",
+   "description": "<p><span>Join us for Keiki Storytime every Wednesday at 10am! This storytime is designed for preschool-age children and features themed stories, rhymes, and songs. Each storytime is followed by a simple craft. All children must be accompanied by a parent or caregiver.</span></p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-10 10:00:00",
+   "end_date": "2027-02-10 11:00:00",
+   "utc_start_date": "2027-02-10 20:00:00",
+   "utc_end_date": "2027-02-10 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Liliha",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
+   }
+  },
+  {
+   "id": 10034479,
+   "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-02-11/",
+   "title": "Keiki Storytime",
+   "description": "<p>Come visit <span data-olk-copy-source=\"MessageBody\">Kīhei</span> Public Library on Thursday mornings for simple stories, songs, movement, and fun!</p>\n<p>Program is best suited for children ages 3 &#8211; 5 years old and their families. Children must be accompanied by a parent or adult caregiver.</p>\n<p>Special events may be held in lieu of regularly scheduled storytimes.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-11 10:30:00",
+   "end_date": "2027-02-11 11:00:00",
+   "utc_start_date": "2027-02-11 20:30:00",
+   "utc_end_date": "2027-02-11 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "https://www.librarieshawaii.org/branch/kihei-public-library/",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Maui &#8211; Kīhei",
+    "city": "Kīhei",
+    "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
+   }
+  },
+  {
+   "id": 10046159,
+   "url": "https://www.librarieshawaii.org/event/karaoke-10-17-2025-2-2-4-3-2/2027-02-15/",
+   "title": "Karaoke At The Library",
+   "description": "<p>End your work day with songs and fun! Come to the library to sing and dance your afternoon away. Microphone and other equipment provided.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-15 16:30:00",
+   "end_date": "2027-02-15 18:30:00",
+   "utc_start_date": "2027-02-16 02:30:00",
+   "utc_end_date": "2027-02-16 04:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; ʻEwa Beach",
+    "city": "ʻEwa Beach",
+    "url": "https://www.librarieshawaii.org/branch/ewa-beach-public-and-school-library/"
+   }
+  },
+  {
+   "id": 10045535,
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-02-17/",
+   "title": "Tai Chi Chuan",
+   "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-17 09:15:00",
+   "end_date": "2027-02-17 10:15:00",
+   "utc_start_date": "2027-02-17 19:15:00",
+   "utc_end_date": "2027-02-17 20:15:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "health-and-wellness",
+     "name": "Health &amp; Wellness"
+    },
+    {
+     "slug": "sports-and-fitness",
+     "name": "Sports &amp; Fitness"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "adults",
+     "name": "adults"
+    },
+    {
+     "slug": "community",
+     "name": "community"
+    },
+    {
+     "slug": "kupuna",
+     "name": "Kupuna"
+    },
+    {
+     "slug": "low-impact",
+     "name": "low impact"
+    },
+    {
+     "slug": "tai-chi",
+     "name": "tai chi"
+    },
+    {
+     "slug": "tai-chi-chuan",
+     "name": "Tai Chi Chuan"
+    },
+    {
+     "slug": "yang-108",
+     "name": "yang 108"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
+   }
+  },
+  {
+   "id": 10035269,
+   "url": "https://www.librarieshawaii.org/event/keiki-storytime-9/2027-02-17/",
+   "title": "Keiki Storytime",
+   "description": "<p><span>Join us for Keiki Storytime every Wednesday at 10am! This storytime is designed for preschool-age children and features themed stories, rhymes, and songs. Each storytime is followed by a simple craft. All children must be accompanied by a parent or caregiver.</span></p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-17 10:00:00",
+   "end_date": "2027-02-17 11:00:00",
+   "utc_start_date": "2027-02-17 20:00:00",
+   "utc_end_date": "2027-02-17 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Liliha",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
+   }
+  },
+  {
+   "id": 10034480,
+   "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-02-18/",
+   "title": "Keiki Storytime",
+   "description": "<p>Come visit <span data-olk-copy-source=\"MessageBody\">Kīhei</span> Public Library on Thursday mornings for simple stories, songs, movement, and fun!</p>\n<p>Program is best suited for children ages 3 &#8211; 5 years old and their families. Children must be accompanied by a parent or adult caregiver.</p>\n<p>Special events may be held in lieu of regularly scheduled storytimes.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-18 10:30:00",
+   "end_date": "2027-02-18 11:00:00",
+   "utc_start_date": "2027-02-18 20:30:00",
+   "utc_end_date": "2027-02-18 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "https://www.librarieshawaii.org/branch/kihei-public-library/",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Maui &#8211; Kīhei",
+    "city": "Kīhei",
+    "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
+   }
+  },
+  {
+   "id": 10041073,
+   "url": "https://www.librarieshawaii.org/event/pokemon-club-4-2/2027-02-18/",
+   "title": "Pokémon Club",
+   "description": "<p>Calling all Pok<span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">émon trainers! </span></p>\n<p>Learn to play the Pok<span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">émon Trading Card Game (TCG), <em>catch</em> up on the latest news, and enjoy various Pokémon-related activities in our new monthly Pokémon Club!</span></p>\n<p>This program is suitable for children and teens ages 5-14. All children must be accompanied by an adult. Trainers are welcome to bring their Pok<span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">é</span>mon cards but are responsible for keeping their cards in their possession at all times.</p>\n<p>This monthly program is offered thanks to a partnership between the American Library Association and The Pok<span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">émon Company International.</span></p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-18 17:00:00",
+   "end_date": "2027-02-18 18:30:00",
+   "utc_start_date": "2027-02-19 03:00:00",
+   "utc_end_date": "2027-02-19 04:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "films-movies",
+     "name": "Films &amp; Movies"
+    },
+    {
+     "slug": "games",
+     "name": "Games"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Liliha",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
+   }
+  },
+  {
+   "id": 295914,
+   "url": "https://www.librarieshawaii.org/event/writing-circle-10/",
+   "title": "Writing Circle",
+   "description": "<p>Join us for our self-guided writing circle that will be on every other Monday from 12-1:30 PM.  This is a small circle that is a safe place to practice your writing skills, learn from others, and share your own work, thoughts, and dreams.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-22 12:00:00",
+   "end_date": "2027-02-22 13:30:00",
+   "utc_start_date": "2027-02-22 22:00:00",
+   "utc_end_date": "2027-02-22 23:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "writing",
+     "name": "Writing"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waiʻanae",
+    "city": "Waiʻanae",
+    "url": "https://www.librarieshawaii.org/branch/waianae-public-library/"
+   }
+  },
+  {
+   "id": 10046160,
+   "url": "https://www.librarieshawaii.org/event/karaoke-10-17-2025-2-2-4-3-2/2027-02-22/",
+   "title": "Karaoke At The Library",
+   "description": "<p>End your work day with songs and fun! Come to the library to sing and dance your afternoon away. Microphone and other equipment provided.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-22 16:30:00",
+   "end_date": "2027-02-22 18:30:00",
+   "utc_start_date": "2027-02-23 02:30:00",
+   "utc_end_date": "2027-02-23 04:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; ʻEwa Beach",
+    "city": "ʻEwa Beach",
+    "url": "https://www.librarieshawaii.org/branch/ewa-beach-public-and-school-library/"
+   }
+  },
+  {
+   "id": 10045536,
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-02-24/",
+   "title": "Tai Chi Chuan",
+   "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-24 09:15:00",
+   "end_date": "2027-02-24 10:15:00",
+   "utc_start_date": "2027-02-24 19:15:00",
+   "utc_end_date": "2027-02-24 20:15:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "health-and-wellness",
+     "name": "Health &amp; Wellness"
+    },
+    {
+     "slug": "sports-and-fitness",
+     "name": "Sports &amp; Fitness"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "adults",
+     "name": "adults"
+    },
+    {
+     "slug": "community",
+     "name": "community"
+    },
+    {
+     "slug": "kupuna",
+     "name": "Kupuna"
+    },
+    {
+     "slug": "low-impact",
+     "name": "low impact"
+    },
+    {
+     "slug": "tai-chi",
+     "name": "tai chi"
+    },
+    {
+     "slug": "tai-chi-chuan",
+     "name": "Tai Chi Chuan"
+    },
+    {
+     "slug": "yang-108",
+     "name": "yang 108"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
+   }
+  },
+  {
+   "id": 10035270,
+   "url": "https://www.librarieshawaii.org/event/keiki-storytime-9/2027-02-24/",
+   "title": "Keiki Storytime",
+   "description": "<p><span>Join us for Keiki Storytime every Wednesday at 10am! This storytime is designed for preschool-age children and features themed stories, rhymes, and songs. Each storytime is followed by a simple craft. All children must be accompanied by a parent or caregiver.</span></p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-24 10:00:00",
+   "end_date": "2027-02-24 11:00:00",
+   "utc_start_date": "2027-02-24 20:00:00",
+   "utc_end_date": "2027-02-24 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Liliha",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
+   }
+  },
+  {
+   "id": 10034481,
+   "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-02-25/",
+   "title": "Keiki Storytime",
+   "description": "<p>Come visit <span data-olk-copy-source=\"MessageBody\">Kīhei</span> Public Library on Thursday mornings for simple stories, songs, movement, and fun!</p>\n<p>Program is best suited for children ages 3 &#8211; 5 years old and their families. Children must be accompanied by a parent or adult caregiver.</p>\n<p>Special events may be held in lieu of regularly scheduled storytimes.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-25 10:30:00",
+   "end_date": "2027-02-25 11:00:00",
+   "utc_start_date": "2027-02-25 20:30:00",
+   "utc_end_date": "2027-02-25 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "https://www.librarieshawaii.org/branch/kihei-public-library/",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Maui &#8211; Kīhei",
+    "city": "Kīhei",
+    "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
    }
   }
  ]

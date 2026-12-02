@@ -15,60 +15,56 @@ TZNAME:HST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:593df7f86be8c7ee899d@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
-DTSTART;TZID=Pacific/Honolulu:20261130T173000
-DTEND;TZID=Pacific/Honolulu:20261130T190000
-SUMMARY:Talk Story with Joni Keamoai
-DESCRIPTION:Join Joni Keamoai\, author of When I Was a Keiki \, for the l
- aunch of her new bilingual children’s book written in ʻŌlelo Ni’ih
- au & English! Enjoy an evening of conversation and a booksigning\, plus 
- pupus by El Gato’s Street Tacos.  https://www.librarieshawaii.org/even
- t/talk-story-with-joni-keamoai/  Sources: Libraries https://www.librarie
- shawaii.org/event/talk-story-with-joni-keamoai/
-LOCATION:Waimea Public Library (Kaua‘i)
-URL:https://www.librarieshawaii.org/event/talk-story-with-joni-keamoai/
-CATEGORIES:Library programs
-END:VEVENT
-BEGIN:VEVENT
-UID:3830bbf8894dc605c53e@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
-DTSTART;TZID=Pacific/Honolulu:20261201T100000
-DTEND;TZID=Pacific/Honolulu:20261201T103000
-SUMMARY:MOVE! | A Honolulu Theatre for Youth Production
-DESCRIPTION:Wiggle\, bounce\, dance\, squiggle\, and giggle! Come explore
-  the wonderful ways our bodies move and discover how our movement can ch
- ange the world around us. From the creative team behind HTY’s “Line\
- , Circle\, Sphere” and “Under the Blue” comes a brand-new\, intera
- ctive adventure made especially for our littlest movers and shakers. Thi
- s free 30-minute event is suitable for ages 3+. Children must be…  htt
- ps://www.librarieshawaii.org/event/hty-move-koloa/  Sources: Libraries h
- ttps://www.librarieshawaii.org/event/hty-move-koloa/
-LOCATION:Kōloa Public Library (Kaua‘i)
-URL:https://www.librarieshawaii.org/event/hty-move-koloa/
-CATEGORIES:Library programs
-END:VEVENT
-BEGIN:VEVENT
-UID:ab4bb8b462bf89eff7c1@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
-DTSTART;TZID=Pacific/Honolulu:20261201T144500
-DTEND;TZID=Pacific/Honolulu:20261201T151500
-SUMMARY:MOVE! | A Honolulu Theatre for Youth Production
-DESCRIPTION:Wiggle\, bounce\, dance\, squiggle\, and giggle! Come explore
-  the wonderful ways our bodies move and discover how our movement can ch
- ange the world around us. From the creative team behind HTY’s “Line\
- , Circle\, Sphere” and “Under the Blue” comes a brand-new\, intera
- ctive adventure made especially for our littlest movers and shakers. Thi
- s free 30-minute event is suitable for ages 3+. Children must be…  htt
- ps://www.librarieshawaii.org/event/hty-move-lihue/  Sources: Libraries h
- ttps://www.librarieshawaii.org/event/hty-move-lihue/
+UID:1d7106ad8fde79f243ae@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20261207T163000
+DTEND;TZID=Pacific/Honolulu:20261207T173000
+SUMMARY:Kaua‘i Live Poets Society Workshop
+DESCRIPTION:Join the Kaua‘i Live Poets Society for a relaxed poetry wor
+ kshop at the Līhu‘e Public Library. Open to new\, adult members of al
+ l skill levels!  https://www.librarieshawaii.org/event/kauai-live-poets-
+ society-workshop-2/2026-12-07/  Sources: Libraries https://www.libraries
+ hawaii.org/event/kauai-live-poets-society-workshop-2/2026-12-07/
 LOCATION:Līhuʻe Public Library (Kaua‘i)
-URL:https://www.librarieshawaii.org/event/hty-move-lihue/
+URL:https://www.librarieshawaii.org/event/kauai-live-poets-society-worksh
+ op-2/2026-12-07/
+CATEGORIES:Library programs
+END:VEVENT
+BEGIN:VEVENT
+UID:205c3d6495025c3983b8@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270104T163000
+DTEND;TZID=Pacific/Honolulu:20270104T173000
+SUMMARY:Kaua‘i Live Poets Society Workshop
+DESCRIPTION:Join the Kaua‘i Live Poets Society for a relaxed poetry wor
+ kshop at the Līhu‘e Public Library. Open to new\, adult members of al
+ l skill levels!  https://www.librarieshawaii.org/event/kauai-live-poets-
+ society-workshop-2/2027-01-04/  Sources: Libraries https://www.libraries
+ hawaii.org/event/kauai-live-poets-society-workshop-2/2027-01-04/
+LOCATION:Līhuʻe Public Library (Kaua‘i)
+URL:https://www.librarieshawaii.org/event/kauai-live-poets-society-worksh
+ op-2/2027-01-04/
+CATEGORIES:Library programs
+END:VEVENT
+BEGIN:VEVENT
+UID:78155fd051538c4687f6@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270201T163000
+DTEND;TZID=Pacific/Honolulu:20270201T173000
+SUMMARY:Kaua‘i Live Poets Society Workshop
+DESCRIPTION:Join the Kaua‘i Live Poets Society for a relaxed poetry wor
+ kshop at the Līhu‘e Public Library. Open to new\, adult members of al
+ l skill levels!  https://www.librarieshawaii.org/event/kauai-live-poets-
+ society-workshop-2/2027-02-01/  Sources: Libraries https://www.libraries
+ hawaii.org/event/kauai-live-poets-society-workshop-2/2027-02-01/
+LOCATION:Līhuʻe Public Library (Kaua‘i)
+URL:https://www.librarieshawaii.org/event/kauai-live-poets-society-worksh
+ op-2/2027-02-01/
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:f4875f19fe440c5cdd98-opens@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Makai Music & Art Festival Kauai — opens
@@ -84,7 +80,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:f4875f19fe440c5cdd98-closes@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Makai Music & Art Festival Kauai — closes (last day)
@@ -100,16 +96,16 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:44bdcd41408555b9b108-opens@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Kauai Museum 1st Thursday Courtyard Market — opens
-DESCRIPTION:Runs 2 dates\, December 3\, 2026 – January 7\, 2027. Join u
- s every 1st Thursday in the Museum Courtyard from 10am to 3pm. Support l
- ocal art\, fashion\, cultural practitioners\,  https://alohacalendar.com
- /events/kauai-museum-1st-thursday-courtyard-market-2026-12-03  Sources: 
- AlohaCalendar https://alohacalendar.com/events/kauai-museum-1st-thursday
- -courtyard-market-2026-12-03
+DESCRIPTION:Runs 3 dates\, December 3\, 2026 – February 4\, 2027. Join 
+ us every 1st Thursday in the Museum Courtyard from 10am to 3pm. Support 
+ local art\, fashion\, cultural practitioners\,  https://alohacalendar.co
+ m/events/kauai-museum-1st-thursday-courtyard-market-2026-12-03  Sources:
+  AlohaCalendar https://alohacalendar.com/events/kauai-museum-1st-thursda
+ y-courtyard-market-2026-12-03
 LOCATION:Kauai Museum (Kauai)
 URL:https://alohacalendar.com/events/kauai-museum-1st-thursday-courtyard-
  market-2026-12-03
@@ -117,16 +113,16 @@ CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:44bdcd41408555b9b108-closes@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTAMP:20261202T065545Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
 SUMMARY:Kauai Museum 1st Thursday Courtyard Market — closes (last day)
-DESCRIPTION:Runs 2 dates\, December 3\, 2026 – January 7\, 2027. Join u
- s every 1st Thursday in the Museum Courtyard from 10am to 3pm. Support l
- ocal art\, fashion\, cultural practitioners\,  https://alohacalendar.com
- /events/kauai-museum-1st-thursday-courtyard-market-2026-12-03  Sources: 
- AlohaCalendar https://alohacalendar.com/events/kauai-museum-1st-thursday
- -courtyard-market-2026-12-03
+DESCRIPTION:Runs 3 dates\, December 3\, 2026 – February 4\, 2027. Join 
+ us every 1st Thursday in the Museum Courtyard from 10am to 3pm. Support 
+ local art\, fashion\, cultural practitioners\,  https://alohacalendar.co
+ m/events/kauai-museum-1st-thursday-courtyard-market-2026-12-03  Sources:
+  AlohaCalendar https://alohacalendar.com/events/kauai-museum-1st-thursda
+ y-courtyard-market-2026-12-03
 LOCATION:Kauai Museum (Kauai)
 URL:https://alohacalendar.com/events/kauai-museum-1st-thursday-courtyard-
  market-2026-12-03
@@ -134,16 +130,16 @@ CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:8481603cfecabe38ce03-opens@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — opens
-DESCRIPTION:Runs 9 dates\, December 4\, 2026 – January 29\, 2027. 🌺 
- Kaua‘i Beach Resort Craft Fair Join us every Friday at the beautiful K
- aua‘i Beach Resort for our weekly Craft Fair. D  https://alohacalendar
- .com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-12-04 
-  Sources: AlohaCalendar https://alohacalendar.com/events/kauai-beach-res
- ort-kauai-made-craft-fair-fridays-2026-12-04
+DESCRIPTION:Runs 11 dates\, December 4\, 2026 – February 12\, 2027. 
+ 🌺 Kaua‘i Beach Resort Craft Fair Join us every Friday at the beauti
+ ful Kaua‘i Beach Resort for our weekly Craft Fair. D  https://alohacal
+ endar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-1
+ 2-04  Sources: AlohaCalendar https://alohacalendar.com/events/kauai-beac
+ h-resort-kauai-made-craft-fair-fridays-2026-12-04
 LOCATION:Outrigger Kaua’i Beach Resort & Spa (Kauai)
 URL:https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-
  fair-fridays-2026-12-04
@@ -151,17 +147,17 @@ CATEGORIES:Farmers Markets
 END:VEVENT
 BEGIN:VEVENT
 UID:8481603cfecabe38ce03-closes@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
+DTSTAMP:20261202T065545Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
 SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — closes (last
   day)
-DESCRIPTION:Runs 9 dates\, December 4\, 2026 – January 29\, 2027. 🌺 
- Kaua‘i Beach Resort Craft Fair Join us every Friday at the beautiful K
- aua‘i Beach Resort for our weekly Craft Fair. D  https://alohacalendar
- .com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-12-04 
-  Sources: AlohaCalendar https://alohacalendar.com/events/kauai-beach-res
- ort-kauai-made-craft-fair-fridays-2026-12-04
+DESCRIPTION:Runs 11 dates\, December 4\, 2026 – February 12\, 2027. 
+ 🌺 Kaua‘i Beach Resort Craft Fair Join us every Friday at the beauti
+ ful Kaua‘i Beach Resort for our weekly Craft Fair. D  https://alohacal
+ endar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-1
+ 2-04  Sources: AlohaCalendar https://alohacalendar.com/events/kauai-beac
+ h-resort-kauai-made-craft-fair-fridays-2026-12-04
 LOCATION:Outrigger Kaua’i Beach Resort & Spa (Kauai)
 URL:https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-
  fair-fridays-2026-12-04
@@ -169,7 +165,7 @@ CATEGORIES:Farmers Markets
 END:VEVENT
 BEGIN:VEVENT
 UID:2ffb8a30dc66add89379@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261204T170000
 DTEND;TZID=Pacific/Honolulu:20261204T200000
 SUMMARY:Lights On Rice Parade
@@ -180,5 +176,49 @@ DESCRIPTION:LĪHU‘E – The highly anticipated Lights on Rice Parade wi
 LOCATION:Downtown Lihue (Kauai)
 URL:https://alohacalendar.com/events/lights-on-rice-parade
 CATEGORIES:Farmers Markets
+END:VEVENT
+BEGIN:VEVENT
+UID:4ebf693afb5f7b94c9a9@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270206T190000
+DTEND;TZID=Pacific/Honolulu:20270206T210000
+SUMMARY:American String Quartet & Clarinetist Stefan Schilling
+DESCRIPTION:Internationally recognized as one of the world’s finest qua
+ rtets\, the American String Quartet has spent decades ho  https://alohac
+ alendar.com/events/american-string-quartet-clarinetist-stefan-schilling 
+  Sources: AlohaCalendar https://alohacalendar.com/events/american-string
+ -quartet-clarinetist-stefan-schilling
+LOCATION:KCC Performing Arts Center (Kauai)
+URL:https://alohacalendar.com/events/american-string-quartet-clarinetist-
+ stefan-schilling
+CATEGORIES:Concerts & Live Music
+END:VEVENT
+BEGIN:VEVENT
+UID:95314b4b45c05e0956fd@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270212T190000
+SUMMARY:An Evening With David Sedaris
+DESCRIPTION:David Sedaris\, America?s best-selling humorist and social sa
+ tirist\, returns following publication of his most recent...  https://al
+ ohacalendar.com/events/an-evening-with-david-sedaris  https://www.ticket
+ master.com/an-evening-with-david-sedaris-lihue-hawaii-02-12-2027/event/0
+ A0064949E9C5BA0  Sources: AlohaCalendar https://alohacalendar.com/events
+ /an-evening-with-david-sedaris
+LOCATION:Kauai Community College (Kauai)
+URL:https://alohacalendar.com/events/an-evening-with-david-sedaris
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:9bc2a21b577a226c4f49@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270212T100000
+SUMMARY:KAUA’I QUILT SHOW 2027
+DESCRIPTION:Our 22nd Annual Kaua’i Quilt Show is FEBRUARY 12-24 2027. H
+ eld at the KSA Gallery in the Kukui Grove Center\, Lihu  https://alohaca
+ lendar.com/events/kauai-quilt-show-2027  Sources: AlohaCalendar https://
+ alohacalendar.com/events/kauai-quilt-show-2027
+LOCATION:KSA Gallery\, Kukui Grove Shopping Center (Kauai)
+URL:https://alohacalendar.com/events/kauai-quilt-show-2027
+CATEGORIES:Family & Keiki
 END:VEVENT
 END:VCALENDAR

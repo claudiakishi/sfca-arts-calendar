@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f58c08c066a156194d32@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261202T170000
 DTEND;TZID=Pacific/Honolulu:20261202T190000
 SUMMARY:Legacy of the Landscape – West
@@ -33,7 +33,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:2eaee0dd91dd288208b5@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261209T170000
 DTEND;TZID=Pacific/Honolulu:20261209T190000
 SUMMARY:Legacy of the Landscape – East
@@ -50,7 +50,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:05cf12f67bdcc5ae7b07@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261209T170000
 DTEND;TZID=Pacific/Honolulu:20261209T180000
 SUMMARY:Read To Me International Family Literacy Night
@@ -69,21 +69,8 @@ URL:https://www.librarieshawaii.org/event/read-to-me-international-family
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
-UID:d237334a0e314a651386@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
-DTSTART;TZID=Pacific/Honolulu:20261201T140000
-SUMMARY:World AIDS Day
-DESCRIPTION:Join us as we come together to reflect on the progress made a
- nd the work still ahead in the fight!  https://alohacalendar.com/events/
- world-aids-day  https://proartsmaui.org/event/world-aids-day-dec-1-2026/
-   Sources: AlohaCalendar https://alohacalendar.com/events/world-aids-day
-LOCATION:ProArts Playhouse (Maui)
-URL:https://alohacalendar.com/events/world-aids-day
-CATEGORIES:Arts & Gallery
-END:VEVENT
-BEGIN:VEVENT
 UID:70470723d8aa71b64e29-opens@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Keiki Craft & Storytime — opens
@@ -100,7 +87,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:70470723d8aa71b64e29-closes@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Keiki Craft & Storytime — closes (last day)
@@ -117,7 +104,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:3fe412ba6dc56fcadbed-opens@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Makali’i Rising — opens
@@ -133,7 +120,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:3fe412ba6dc56fcadbed-closes@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Makali’i Rising — closes (last day)
@@ -149,7 +136,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:a7fde5debf21f48034b2@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:IRATION
@@ -162,7 +149,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:94cb2a364663ac9908e8@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:MAUI POPS ORCHESTRA - Holiday Pops
@@ -176,7 +163,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:a6d64956aa99243e9590-opens@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Magic in Paradise — opens
@@ -191,7 +178,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:a6d64956aa99243e9590-closes@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Magic in Paradise — closes (last day)
@@ -206,7 +193,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:120dcccc7daea32789a7@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:The BLIND BOYS of ALABAMA
@@ -219,8 +206,21 @@ URL:https://alohacalendar.com/events/the-blind-boys-of-alabama
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
+UID:b8851ef472f2887bec80@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:WHOSE LIVE ANYWAY?
+DESCRIPTION:WHOSE LIVE ANYWAY?  https://alohacalendar.com/events/whose-li
+ ve-anyway  https://mauiarts.org/show-details/whose-live-anyway2026  Sour
+ ces: AlohaCalendar https://alohacalendar.com/events/whose-live-anyway
+LOCATION:Maui Arts & Cultural Center (Maui)
+URL:https://alohacalendar.com/events/whose-live-anyway
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:ed231640c73e24c43006@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:A Roots School Production: Superheroes
@@ -236,21 +236,8 @@ URL:https://alohacalendar.com/events/a-roots-school-production-superheroe
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
-UID:b8851ef472f2887bec80@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:WHOSE LIVE ANYWAY?
-DESCRIPTION:WHOSE LIVE ANYWAY?  https://alohacalendar.com/events/whose-li
- ve-anyway  https://mauiarts.org/show-details/whose-live-anyway2026  Sour
- ces: AlohaCalendar https://alohacalendar.com/events/whose-live-anyway
-LOCATION:Maui Arts & Cultural Center (Maui)
-URL:https://alohacalendar.com/events/whose-live-anyway
-CATEGORIES:Arts & Gallery
-END:VEVENT
-BEGIN:VEVENT
 UID:cd0eab1dda78d9a697fb@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261212T110000
 SUMMARY:Hui Holidays 2026: Santa's Workshop
 DESCRIPTION:Bring the whole family to the Hui for a festive day of holida
@@ -265,7 +252,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:b9cb488cb6aecfe3e833@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:JIAOYING SUMMERS
@@ -279,7 +266,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:f4a07395c33eb3e4685f@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:JAKE SHIMABUKURO'S Holidays in Hawaiʻi
@@ -295,7 +282,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:07e32f7f3a3045a6d6e0@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20270109T193000
 SUMMARY:Couplet: Honey Honey Moon Moon
 DESCRIPTION:A hilarious musical comedy telling of a honeymoon fighting of
@@ -309,7 +296,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:79cf6854b81d8978bc76@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20270111T180000
 SUMMARY:Scriptless in Seattle
 DESCRIPTION:Scriptless in Seattle is a fast-paced comedy improv show wher
@@ -324,7 +311,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:2883c5ad8102af1b73f2@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:2027 Annual Juried Exhibition
@@ -337,5 +324,34 @@ DESCRIPTION:This prestigious annual exhibition celebrates the diverse and
 LOCATION:Hui Noʻeau Visual Arts Center (Maui)
 URL:https://alohacalendar.com/events/2027-annual-juried-exhibition
 CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:3d4c03fd11089a25e885@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270205T190000
+SUMMARY:Jimmy O. Yang: Has No Friends Tour - Ages 18+
+DESCRIPTION:  https://alohacalendar.com/events/jimmy-o-yang-has-no-friend
+ s-tour-ages-18  https://www.ticketmaster.com/event/Z7r9jZ1AAA3q6  Source
+ s: AlohaCalendar https://alohacalendar.com/events/jimmy-o-yang-has-no-fr
+ iends-tour-ages-18
+LOCATION:Castle Theater - HI (Maui)
+URL:https://alohacalendar.com/events/jimmy-o-yang-has-no-friends-tour-age
+ s-18
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:257097e940e3d84274b5@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270227T163000
+SUMMARY:Art Affair 2027: Curious & Extraordinary\; Wonder Awaits
+DESCRIPTION:Inspire creativity. Support the Hui & the Arts in Maui County
+ !  https://alohacalendar.com/events/art-affair-2027-curious-extraordinar
+ y-wonder-awaits  https://www.huinoeau.com/art-events/2026/art-affair-202
+ 7  Sources: AlohaCalendar https://alohacalendar.com/events/art-affair-20
+ 27-curious-extraordinary-wonder-awaits
+LOCATION:Hui Noʻeau Visual Arts Center (Maui)
+URL:https://alohacalendar.com/events/art-affair-2027-curious-extraordinar
+ y-wonder-awaits
+CATEGORIES:Food & Drink
 END:VEVENT
 END:VCALENDAR

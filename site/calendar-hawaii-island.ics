@@ -15,42 +15,8 @@ TZNAME:HST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7c14a8a526bd3233eefd@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
-DTSTART;TZID=Pacific/Honolulu:20261130T170000
-DTEND;TZID=Pacific/Honolulu:20261130T190000
-SUMMARY:Ti Leaf Wreaths
-DESCRIPTION:Come and make ti leaf wreaths with us! We will provide the le
- aves and the wreath forms. If you’d like to add flowers\, please bring
-  your own. Program is suitable for ages 8 and up. All children must be a
- ccompanied by a parent or an adult caregiver.  https://www.librarieshawa
- ii.org/event/ti-leaf-wreaths/  Sources: Libraries https://www.librariesh
- awaii.org/event/ti-leaf-wreaths/
-LOCATION:Pāhoa Public Library (Hawai‘i)
-URL:https://www.librarieshawaii.org/event/ti-leaf-wreaths/
-CATEGORIES:Library programs
-END:VEVENT
-BEGIN:VEVENT
-UID:0b05c9731759bd49cbb4@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
-DTSTART;TZID=Pacific/Honolulu:20261201T170000
-DTEND;TZID=Pacific/Honolulu:20261201T180000
-SUMMARY:Hawai‘i Ukulele Ensemble Concert
-DESCRIPTION:A new approach to ukulele music with a rich\, layered sound o
- f familiar compositions\, “From Beatles to Bossa Nova\,” played with
-  multiple parts in precise harmony. Young children must be accompanied b
- y caregiver. Mahalo nui to the Friends of the Libraries\, Kona (F.O.L.K.
- ) for sponsoring this program!  https://www.librarieshawaii.org/event/ha
- waii-ukulele-ensemble-concert/  Sources: Libraries https://www.libraries
- hawaii.org/event/hawaii-ukulele-ensemble-concert/
-LOCATION:Kailua-Kona Public Library (Hawai‘i)
-URL:https://www.librarieshawaii.org/event/hawaii-ukulele-ensemble-concert
- /
-CATEGORIES:Library programs
-END:VEVENT
-BEGIN:VEVENT
 UID:c96f73646a5807443c22@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261203T130000
 DTEND;TZID=Pacific/Honolulu:20261203T150000
 SUMMARY:Paper Garland Holiday Decor Craft
@@ -68,7 +34,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:d3b24683f0d066919b26@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261203T150000
 DTEND;TZID=Pacific/Honolulu:20261203T160000
 SUMMARY:Kohala Kendama Club
@@ -83,7 +49,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:f6b25d415132d8e9ec64@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261207T150000
 DTEND;TZID=Pacific/Honolulu:20261207T163000
 SUMMARY:Ila Jhaveri: Talk- Chinese Medicine Tools for Cough Remedies
@@ -103,7 +69,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:686e12bdb8a4f4f71b8c@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261207T173000
 DTEND;TZID=Pacific/Honolulu:20261207T183000
 SUMMARY:Carla “Aleili” Orellana – Book Reading and Meet and Greet
@@ -123,7 +89,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:78485f18f858ea1ae0df@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261208T170000
 DTEND;TZID=Pacific/Honolulu:20261208T183000
 SUMMARY:Author Visit: Tom Peek
@@ -141,7 +107,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:b3c6d34989022aa684b6@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261209T153000
 DTEND;TZID=Pacific/Honolulu:20261209T170000
 SUMMARY:Merry Movie Night & Cookie Swap
@@ -158,7 +124,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:d813f0c978c239e0dd8c@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261209T173000
 DTEND;TZID=Pacific/Honolulu:20261209T183000
 SUMMARY:Writer’s Night
@@ -175,7 +141,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:531c0b5b7501606359d2@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261215T170000
 DTEND;TZID=Pacific/Honolulu:20261215T190000
 SUMMARY:Silent Disco at the Library!
@@ -192,8 +158,24 @@ URL:https://www.librarieshawaii.org/event/silent-disco-at-the-library/
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
+UID:3c450de857d643627b61@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20261215T170000
+DTEND;TZID=Pacific/Honolulu:20261215T183000
+SUMMARY:Silent Disco: Teen Dance Marathon!
+DESCRIPTION:Dance non-stop to win a retro-style Bluetooth/CD player FM ra
+ dio! Optional dress code: N owhere to Wear It theme Mahalo nui to the Fr
+ iends of the Libraries\, Kona (F.O.L.K.) for sponsoring this special tee
+ n event!  https://www.librarieshawaii.org/event/teen-dance-marathon/  So
+ urces: Libraries https://www.librarieshawaii.org/event/teen-dance-marath
+ on/
+LOCATION:Kailua-Kona Public Library (Hawai‘i)
+URL:https://www.librarieshawaii.org/event/teen-dance-marathon/
+CATEGORIES:Library programs
+END:VEVENT
+BEGIN:VEVENT
 UID:d6044a77f047c0322089@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261216T170000
 DTEND;TZID=Pacific/Honolulu:20261216T190000
 SUMMARY:Silent Disco
@@ -211,7 +193,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:331a23cbd35b00a0d3de@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261219T100000
 DTEND;TZID=Pacific/Honolulu:20261219T120000
 SUMMARY:Needlework Social Circle
@@ -227,7 +209,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:bf13b7c3e8be796476c5@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261219T100000
 DTEND;TZID=Pacific/Honolulu:20261219T113000
 SUMMARY:Teen Reading Feast featuring ‘A Forgery of Fate’ (Part 1)
@@ -247,7 +229,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:eeaeac2e333ac008cc06@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261221T170000
 DTEND;TZID=Pacific/Honolulu:20261221T190000
 SUMMARY:Pahoa Library Winter Teen Social
@@ -267,7 +249,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:88030bbe1552ded1d7d0@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261222T160000
 DTEND;TZID=Pacific/Honolulu:20261222T170000
 SUMMARY:Winter Wonderland Ornament Workshop
@@ -287,7 +269,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:876ecfadb69d7a1a65c1@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261222T170000
 DTEND;TZID=Pacific/Honolulu:20261222T180000
 SUMMARY:Kamuela Philharmonic Leeward Trio
@@ -306,7 +288,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:3253ee009e5e16b66d26@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20270121T170000
 DTEND;TZID=Pacific/Honolulu:20270121T190000
 SUMMARY:Zine Club
@@ -323,11 +305,33 @@ URL:https://www.librarieshawaii.org/event/zine-club-honokaa/
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
+UID:56819a90c8c474ec796f@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Thursday Night at the Center: with author Kimberly Dark – Decem
+ ber 3rd at 6P.M.
+DESCRIPTION:Volcano Art Center welcomes author Kimberly Dark on Thursday\
+ , December 3\, at 6pm\, at Volcano Art Center Niaulani Campus in Volcano
+  Village\, for a reading from her new poetry collection\, Motherlode. Mo
+ therlode is Kimberly’s fifth book and second poetry collection. She wa
+ s a resident of East Hawaii for twenty-five years until moving to the ma
+ inland last …  https://volcanoartcenter.org/thursday-night-at-the-cent
+ er-with-author-kimberly-dark-december-3rd-at-6p-m/  Sources: Volcano Art
+  Center https://volcanoartcenter.org/thursday-night-at-the-center-with-a
+ uthor-kimberly-dark-december-3rd-at-6p-m/
+LOCATION:Volcano Art Center Niaulani Campus\, Volcano Village
+URL:https://volcanoartcenter.org/thursday-night-at-the-center-with-author
+ -kimberly-dark-december-3rd-at-6p-m/
+CATEGORIES:Volcano Art Center
+END:VEVENT
+BEGIN:VEVENT
 UID:f678c5514b94bf57114a@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Jazz in the Forest with JP Thoma & the Jazztones
+SUMMARY:Jazz in the Forest with JP Thoma & the Jazztones –  December 12
+ th – Get Your Tickets Today!
 DESCRIPTION:Come celebrate the spirit of the holidays with JP Thoma and t
  he Jazztones. Join us on Saturday\, December 12th\, at VAC Niaulani Camp
  us\, from 5:30pm – 7:30pm. Doors open at 5pm. Jean Pierre Thoma on sax
@@ -343,7 +347,7 @@ CATEGORIES:Volcano Art Center
 END:VEVENT
 BEGIN:VEVENT
 UID:3c78f20c87b5b7484959-opens@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Stained Glass Workshop with Linda Brooks _ Saturdays\, January 23
@@ -365,7 +369,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:3c78f20c87b5b7484959-closes@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Stained Glass Workshop with Linda Brooks _ Saturdays\, January 23
@@ -387,7 +391,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:ed7aa832a8b1b86510ed@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Food From Wood: Mushroom Cultivation – February 27th
@@ -405,7 +409,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:c9338daf1a011bac0f90@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261205T130000
 SUMMARY:HAWAIIAN NUTCRACKER – CLARAʻS HOMECOMING
 DESCRIPTION:Hālau Hula Ka Noʻeau celebrates its 40th Anniversary with t
@@ -420,7 +424,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:feb01ea03218a6b8d2b2@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261205T100000
 SUMMARY:The 20th Annual Paradise Studio Tour
 DESCRIPTION:  https://alohacalendar.com/events/the-20th-annual-paradise-s
@@ -434,7 +438,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:5818de65e6e361b39c38@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261207T160000
 SUMMARY:Ka Pi'‘ina o Hōkūlei: A Merry Member Holiday
 DESCRIPTION:Ka Pi‘ina o Hōkūlei: A Merry Member Holiday Monday\, Dece
@@ -450,7 +454,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:5174646053956ee2f6e6@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261212T170000
 SUMMARY:HOME — Kona Dance & Performing Arts
 DESCRIPTION:Kona Dance and Performing Arts presents “HOME.” on Decemb
@@ -465,7 +469,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:011a42ee9eb27b92ce84@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261214T090000
 SUMMARY:Hālau ʻŌkupu Paniolo!
 DESCRIPTION:Read The parent handbook Register Now MONDAY: Dec 14th\, 2026
@@ -480,7 +484,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:65cc213e74de0823daf6@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261218T180000
 SUMMARY:Elf The Musical JR.
 DESCRIPTION:The best way to spread Christmas cheer is singing loud for al
@@ -493,7 +497,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:c2f7c9b4cb75521c87a2@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20261223T140000
 SUMMARY:The Nutcracker Ballet
 DESCRIPTION:West Hawai’i Dance Theatre lights up the holidays with a pr
@@ -507,7 +511,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:8fb33fe8fc4010c53c23@hawaii-arts-calendar
-DTSTAMP:20261130T223542Z
+DTSTAMP:20261202T065545Z
 DTSTART;TZID=Pacific/Honolulu:20270115T190000
 SUMMARY:Club Kahilu Dance Night: Afro Fusion Night w/ Fara Tolno
 DESCRIPTION:Feel the beat and move your soul with Fara Tolno\, master per
@@ -519,6 +523,53 @@ DESCRIPTION:Feel the beat and move your soul with Fara Tolno\, master per
 LOCATION:Kahilu Theatre (Big Island)
 URL:https://alohacalendar.com/events/club-kahilu-dance-night-afro-fusion-
  night-w-fara-tolno
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:707b8f46e91448066c41@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270213T200000
+SUMMARY:An Evening With David Sedaris
+DESCRIPTION:David Sedaris\, America?s best-selling humorist and social sa
+ tirist\, returns following publication of his most recent...  https://al
+ ohacalendar.com/events/an-evening-with-david-sedaris-1  https://www.tick
+ etmaster.com/an-evening-with-david-sedaris-hilo-hawaii-02-13-2027/event/
+ 0A0064967D7E543E  Sources: AlohaCalendar https://alohacalendar.com/event
+ s/an-evening-with-david-sedaris-1
+LOCATION:Hilo Palace Theater (Big Island)
+URL:https://alohacalendar.com/events/an-evening-with-david-sedaris-1
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:198fa19620c80a2cec5e@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270214T190000
+SUMMARY:Valentine's Dinner & Dancing w/ Jesse Snyder
+DESCRIPTION:Celebrate Valentine’s Day with an intimate evening of dinne
+ r\, dancing\, and live jazz at Club Kahilu\, featuring Nā Hōkū Hanoha
+ no Jazz Album of the Year…  https://alohacalendar.com/events/valentine
+ s-dinner-dancing-w-jesse-snyder  https://events.kahilu.org/ChooseSeats/6
+ 1801  Sources: AlohaCalendar https://alohacalendar.com/events/valentines
+ -dinner-dancing-w-jesse-snyder
+LOCATION:Kahilu Theatre (Big Island)
+URL:https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-sn
+ yder
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:470bca0c445eae5626d1@hawaii-arts-calendar
+DTSTAMP:20261202T065545Z
+DTSTART;TZID=Pacific/Honolulu:20270228T140000
+SUMMARY:Cristina Cazorla Dance Company: Danzas Solemnes
+DESCRIPTION:Experience the Hawai‘i debut of Cristina Cazorla Dance Comp
+ any (Spain) in their production of Danzas Solemnes (Solemn Dances).  htt
+ ps://alohacalendar.com/events/cristina-cazorla-dance-company-danzas-sole
+ mnes  https://events.kahilu.org/ChooseSeats/55201  Sources: AlohaCalenda
+ r https://alohacalendar.com/events/cristina-cazorla-dance-company-danzas
+ -solemnes
+LOCATION:Kahilu Theatre (Big Island)
+URL:https://alohacalendar.com/events/cristina-cazorla-dance-company-danza
+ s-solemnes
 CATEGORIES:Arts & Gallery
 END:VEVENT
 END:VCALENDAR

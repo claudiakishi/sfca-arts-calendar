@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2eaee0dd91dd288208b5@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20261209T170000
 DTEND;TZID=Pacific/Honolulu:20261209T190000
 SUMMARY:Legacy of the Landscape – East
@@ -33,7 +33,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:05cf12f67bdcc5ae7b07@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20261209T170000
 DTEND;TZID=Pacific/Honolulu:20261209T180000
 SUMMARY:Read To Me International Family Literacy Night
@@ -52,53 +52,8 @@ URL:https://www.librarieshawaii.org/event/read-to-me-international-family
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
-UID:9972d3e2eb5aeafd36c5-opens@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Makali’i Rising — opens
-DESCRIPTION:Runs 7 dates\, December 5 – 13\, 2026. Featuring shadow pup
- petry and original music\, this first moʻolelo of The Makahiki Trilogy 
- weaves together humor\, tenderness\, and a little bit of stardust\,…  
- https://alohacalendar.com/events/makalii-rising-2026-12-05  https://proa
- rtsmaui.org/event/makahiki-dec-5-2026-4pm/  Sources: AlohaCalendar https
- ://alohacalendar.com/events/makalii-rising-2026-12-05
-LOCATION:ProArts Playhouse (Maui)
-URL:https://alohacalendar.com/events/makalii-rising-2026-12-05
-CATEGORIES:Family & Keiki
-END:VEVENT
-BEGIN:VEVENT
-UID:9972d3e2eb5aeafd36c5-closes@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Makali’i Rising — closes (last day)
-DESCRIPTION:Runs 7 dates\, December 5 – 13\, 2026. Featuring shadow pup
- petry and original music\, this first moʻolelo of The Makahiki Trilogy 
- weaves together humor\, tenderness\, and a little bit of stardust\,…  
- https://alohacalendar.com/events/makalii-rising-2026-12-05  https://proa
- rtsmaui.org/event/makahiki-dec-5-2026-4pm/  Sources: AlohaCalendar https
- ://alohacalendar.com/events/makalii-rising-2026-12-05
-LOCATION:ProArts Playhouse (Maui)
-URL:https://alohacalendar.com/events/makalii-rising-2026-12-05
-CATEGORIES:Family & Keiki
-END:VEVENT
-BEGIN:VEVENT
-UID:a7fde5debf21f48034b2@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:IRATION
-DESCRIPTION:IRATION  https://alohacalendar.com/events/iration-2026-12-05 
-  https://mauiarts.org/show-details/iration2026  Sources: AlohaCalendar h
- ttps://alohacalendar.com/events/iration-2026-12-05
-LOCATION:Maui Arts & Cultural Center (Maui)
-URL:https://alohacalendar.com/events/iration-2026-12-05
-CATEGORIES:Arts & Gallery
-END:VEVENT
-BEGIN:VEVENT
 UID:94cb2a364663ac9908e8@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:MAUI POPS ORCHESTRA - Holiday Pops
@@ -111,8 +66,40 @@ URL:https://alohacalendar.com/events/maui-pops-orchestra-holiday-pops
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
+UID:5adff5f9810052ccbce9-opens@hawaii-arts-calendar
+DTSTAMP:20261206T175228Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Makali’i Rising — opens
+DESCRIPTION:Runs 5 dates\, December 6 – 13\, 2026. Featuring shadow pup
+ petry and original music\, this first moʻolelo of The Makahiki Trilogy 
+ weaves together humor\, tenderness\, and a little bit of stardust\,…  
+ https://alohacalendar.com/events/makalii-rising-2026-12-06  https://proa
+ rtsmaui.org/event/makahiki-dec-6-2026/  Sources: AlohaCalendar https://a
+ lohacalendar.com/events/makalii-rising-2026-12-06
+LOCATION:ProArts Playhouse (Maui)
+URL:https://alohacalendar.com/events/makalii-rising-2026-12-06
+CATEGORIES:Family & Keiki
+END:VEVENT
+BEGIN:VEVENT
+UID:5adff5f9810052ccbce9-closes@hawaii-arts-calendar
+DTSTAMP:20261206T175228Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Makali’i Rising — closes (last day)
+DESCRIPTION:Runs 5 dates\, December 6 – 13\, 2026. Featuring shadow pup
+ petry and original music\, this first moʻolelo of The Makahiki Trilogy 
+ weaves together humor\, tenderness\, and a little bit of stardust\,…  
+ https://alohacalendar.com/events/makalii-rising-2026-12-06  https://proa
+ rtsmaui.org/event/makahiki-dec-6-2026/  Sources: AlohaCalendar https://a
+ lohacalendar.com/events/makalii-rising-2026-12-06
+LOCATION:ProArts Playhouse (Maui)
+URL:https://alohacalendar.com/events/makalii-rising-2026-12-06
+CATEGORIES:Family & Keiki
+END:VEVENT
+BEGIN:VEVENT
 UID:a6d64956aa99243e9590-opens@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Magic in Paradise — opens
@@ -127,7 +114,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:a6d64956aa99243e9590-closes@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Magic in Paradise — closes (last day)
@@ -141,8 +128,22 @@ URL:https://alohacalendar.com/events/magic-in-paradise
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
+UID:120dcccc7daea32789a7@hawaii-arts-calendar
+DTSTAMP:20261206T175228Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:The BLIND BOYS of ALABAMA
+DESCRIPTION:The BLIND BOYS of ALABAMA  https://alohacalendar.com/events/t
+ he-blind-boys-of-alabama  https://mauiarts.org/show-details/the-blind-bo
+ ys-of-alabama  Sources: AlohaCalendar https://alohacalendar.com/events/t
+ he-blind-boys-of-alabama
+LOCATION:Maui Arts & Cultural Center (Maui)
+URL:https://alohacalendar.com/events/the-blind-boys-of-alabama
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:11a9b070555b3fbf9519-opens@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Keiki Craft & Storytime — opens
@@ -159,7 +160,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:11a9b070555b3fbf9519-closes@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Keiki Craft & Storytime — closes (last day)
@@ -175,22 +176,8 @@ URL:https://alohacalendar.com/events/keiki-craft-storytime-2026-12-10
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
-UID:120dcccc7daea32789a7@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:The BLIND BOYS of ALABAMA
-DESCRIPTION:The BLIND BOYS of ALABAMA  https://alohacalendar.com/events/t
- he-blind-boys-of-alabama  https://mauiarts.org/show-details/the-blind-bo
- ys-of-alabama  Sources: AlohaCalendar https://alohacalendar.com/events/t
- he-blind-boys-of-alabama
-LOCATION:Maui Arts & Cultural Center (Maui)
-URL:https://alohacalendar.com/events/the-blind-boys-of-alabama
-CATEGORIES:Arts & Gallery
-END:VEVENT
-BEGIN:VEVENT
 UID:b8851ef472f2887bec80@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:WHOSE LIVE ANYWAY?
@@ -203,7 +190,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:ed231640c73e24c43006@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:A Roots School Production: Superheroes
@@ -219,8 +206,22 @@ URL:https://alohacalendar.com/events/a-roots-school-production-superheroe
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
+UID:b9cb488cb6aecfe3e833@hawaii-arts-calendar
+DTSTAMP:20261206T175228Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:JIAOYING SUMMERS
+DESCRIPTION:JIAOYING SUMMERS  https://alohacalendar.com/events/jiaoying-s
+ ummers-2026-12-12  https://mauiarts.org/show-details/jiaoying-summers  S
+ ources: AlohaCalendar https://alohacalendar.com/events/jiaoying-summers-
+ 2026-12-12
+LOCATION:Maui Arts & Cultural Center (Maui)
+URL:https://alohacalendar.com/events/jiaoying-summers-2026-12-12
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:cd0eab1dda78d9a697fb@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20261212T110000
 SUMMARY:Hui Holidays 2026: Santa's Workshop
 DESCRIPTION:Bring the whole family to the Hui for a festive day of holida
@@ -234,22 +235,8 @@ URL:https://alohacalendar.com/events/hui-holidays-2026-santas-workshop
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
-UID:b9cb488cb6aecfe3e833@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:JIAOYING SUMMERS
-DESCRIPTION:JIAOYING SUMMERS  https://alohacalendar.com/events/jiaoying-s
- ummers-2026-12-12  https://mauiarts.org/show-details/jiaoying-summers  S
- ources: AlohaCalendar https://alohacalendar.com/events/jiaoying-summers-
- 2026-12-12
-LOCATION:Maui Arts & Cultural Center (Maui)
-URL:https://alohacalendar.com/events/jiaoying-summers-2026-12-12
-CATEGORIES:Arts & Gallery
-END:VEVENT
-BEGIN:VEVENT
 UID:75b42edf712ff62a9ee3@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Art Maui 2026 Juried Exhibition
@@ -263,7 +250,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:f4a07395c33eb3e4685f@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:JAKE SHIMABUKURO'S Holidays in Hawaiʻi
@@ -279,7 +266,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:8c24b62a05b86fbec9c0@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:ANTHONY PFLUKE
@@ -292,8 +279,26 @@ URL:https://alohacalendar.com/events/anthony-pfluke-2026-12-18
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
+UID:b449f930c2bc5263b84b@hawaii-arts-calendar
+DTSTAMP:20261206T175228Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Hālau Nā Lei Kaumaka o Uka presents HĀNAU KE ALIʻI\, A King i
+ s Born
+DESCRIPTION:Hālau Nā Lei Kaumaka o Uka presents HĀNAU KE ALIʻI\, A Ki
+ ng is Born  https://alohacalendar.com/events/halau-na-lei-kaumaka-o-uka-
+ presents-hanau-ke-alii-a-king-is-born  https://mauiarts.org/show-details
+ /halau-na-lei-kaumaka-o-uka-presents-hanau-ke-alii-a-king-is-born-2026  
+ Sources: AlohaCalendar https://alohacalendar.com/events/halau-na-lei-kau
+ maka-o-uka-presents-hanau-ke-alii-a-king-is-born
+LOCATION:Maui Arts & Cultural Center (Maui)
+URL:https://alohacalendar.com/events/halau-na-lei-kaumaka-o-uka-presents-
+ hanau-ke-alii-a-king-is-born
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:07e32f7f3a3045a6d6e0@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20270109T193000
 SUMMARY:Couplet: Honey Honey Moon Moon
 DESCRIPTION:A hilarious musical comedy telling of a honeymoon fighting of
@@ -307,7 +312,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:79cf6854b81d8978bc76@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20270111T180000
 SUMMARY:Scriptless in Seattle
 DESCRIPTION:Scriptless in Seattle is a fast-paced comedy improv show wher
@@ -322,7 +327,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:2883c5ad8102af1b73f2@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:2027 Annual Juried Exhibition
@@ -338,7 +343,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:3d4c03fd11089a25e885@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20270205T190000
 SUMMARY:Jimmy O. Yang: Has No Friends Tour - Ages 18+
 DESCRIPTION:  https://alohacalendar.com/events/jimmy-o-yang-has-no-friend
@@ -352,7 +357,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:257097e940e3d84274b5@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20270227T163000
 SUMMARY:Art Affair 2027: Curious & Extraordinary\; Wonder Awaits
 DESCRIPTION:Inspire creativity. Support the Hui & the Arts in Maui County

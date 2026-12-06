@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1d7106ad8fde79f243ae@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20261207T163000
 DTEND;TZID=Pacific/Honolulu:20261207T173000
 SUMMARY:Kaua‘i Live Poets Society Workshop
@@ -32,7 +32,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:205c3d6495025c3983b8@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20270104T163000
 DTEND;TZID=Pacific/Honolulu:20270104T173000
 SUMMARY:Kaua‘i Live Poets Society Workshop
@@ -48,7 +48,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:78155fd051538c4687f6@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20270201T163000
 DTEND;TZID=Pacific/Honolulu:20270201T173000
 SUMMARY:Kaua‘i Live Poets Society Workshop
@@ -63,26 +63,8 @@ URL:https://www.librarieshawaii.org/event/kauai-live-poets-society-worksh
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
-UID:436db15c5b18ce6bd5b8@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
-DTSTART;TZID=Pacific/Honolulu:20261205T180000
-DTEND;TZID=Pacific/Honolulu:20261205T203000
-SUMMARY:Dance to Live Oldies Rock and Roll This Saturday Night with Dirk 
- Debonaire & the Golden Nuggets Band at Mariachi’s Kapa’a
-DESCRIPTION:Let it all hang loose! Dancing encouraged. The best in Oldies
-  Rock and Roll this Saturday\, December 5th\, with Dirk Debon  https://a
- lohacalendar.com/events/free-oldies-rock-and-roll-with-dirk-debonaire-th
- e-golden-nuggets-band-at-mariach  Sources: AlohaCalendar https://alohaca
- lendar.com/events/free-oldies-rock-and-roll-with-dirk-debonaire-the-gold
- en-nuggets-band-at-mariach
-LOCATION:Mariachi’s Authentic Mexican Restaurant (Kauai)
-URL:https://alohacalendar.com/events/free-oldies-rock-and-roll-with-dirk-
- debonaire-the-golden-nuggets-band-at-mariach
-CATEGORIES:Concerts & Live Music
-END:VEVENT
-BEGIN:VEVENT
 UID:6d0cd32aa0522447d84b-opens@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Makai Music & Art Festival Kauai — opens
@@ -98,7 +80,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:6d0cd32aa0522447d84b-closes@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Makai Music & Art Festival Kauai — closes (last day)
@@ -114,11 +96,11 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:7fcd69b266f561541345-opens@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — opens
-DESCRIPTION:Runs 10 dates\, December 11\, 2026 – February 12\, 2027. 
+DESCRIPTION:Runs 11 dates\, December 11\, 2026 – February 19\, 2027. 
  🌺 Kaua‘i Beach Resort Craft Fair Join us every Friday at the beauti
  ful Kaua‘i Beach Resort for our weekly Craft Fair. D  https://alohacal
  endar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-1
@@ -131,12 +113,12 @@ CATEGORIES:Farmers Markets
 END:VEVENT
 BEGIN:VEVENT
 UID:7fcd69b266f561541345-closes@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
+DTSTAMP:20261206T175228Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
 SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — closes (last
   day)
-DESCRIPTION:Runs 10 dates\, December 11\, 2026 – February 12\, 2027. 
+DESCRIPTION:Runs 11 dates\, December 11\, 2026 – February 19\, 2027. 
  🌺 Kaua‘i Beach Resort Craft Fair Join us every Friday at the beauti
  ful Kaua‘i Beach Resort for our weekly Craft Fair. D  https://alohacal
  endar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-1
@@ -149,7 +131,7 @@ CATEGORIES:Farmers Markets
 END:VEVENT
 BEGIN:VEVENT
 UID:303b38c383d17c16e714-opens@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Kauai Museum 1st Thursday Courtyard Market — opens
@@ -166,7 +148,7 @@ CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:303b38c383d17c16e714-closes@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Kauai Museum 1st Thursday Courtyard Market — closes (last day)
@@ -183,7 +165,7 @@ CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:4ebf693afb5f7b94c9a9@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20270206T190000
 DTEND;TZID=Pacific/Honolulu:20270206T210000
 SUMMARY:American String Quartet & Clarinetist Stefan Schilling
@@ -199,7 +181,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:95314b4b45c05e0956fd@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20270212T190000
 SUMMARY:An Evening With David Sedaris
 DESCRIPTION:David Sedaris\, America?s best-selling humorist and social sa
@@ -214,7 +196,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:9bc2a21b577a226c4f49@hawaii-arts-calendar
-DTSTAMP:20261205T175926Z
+DTSTAMP:20261206T175228Z
 DTSTART;TZID=Pacific/Honolulu:20270212T100000
 SUMMARY:KAUA’I QUILT SHOW 2027
 DESCRIPTION:Our 22nd Annual Kaua’i Quilt Show is FEBRUARY 12-24 2027. H

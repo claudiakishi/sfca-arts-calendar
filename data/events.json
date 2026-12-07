@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06 17:52 UTC",
+  "generated": "2026-12-07 22:51 UTC",
   "sources": [
     {
       "name": "SFCA",
@@ -19,7 +19,7 @@
     {
       "name": "Libraries",
       "status": "ok",
-      "detail": "57 arts/culture programs"
+      "detail": "56 arts/culture programs"
     },
     {
       "name": "Volcano Art Center",
@@ -29,12 +29,12 @@
     {
       "name": "The Creative City",
       "status": "ok",
-      "detail": "50 upcoming events"
+      "detail": "45 upcoming events"
     },
     {
       "name": "AlohaCalendar",
       "status": "ok",
-      "detail": "75 upcoming events"
+      "detail": "73 upcoming events"
     }
   ],
   "attribution": "Event information aggregated from the Hawaiʻi State Foundation on Culture and the Arts (SFCA), Capitol Modern: the Hawaiʻi State Art Museum, Hawaiʻi State Public Libraries, Volcano Art Center, The Creative City, and AlohaCalendar. Unofficial mirror; confirm details at the source.",
@@ -614,399 +614,6 @@
           "island": "oahu"
         },
         {
-          "title": "Pearl Harbor Remembrance Day Movie: Tora! Tora! Tora!",
-          "description": "Location: Meeting Room December 7, 2026 marks the 85th anniversary of the Imperial Japanese naval attack on Pearl Harbor. To commemorate this historic event, Kaimuki Public Library will be having a free screening of the World War II classic movie Tora! Tora! Tora! , a dramatization which chronicles the bombing of Pearl Harbor from both the Japanese and American points of view. This movie is rated…",
-          "category": "Library programs",
-          "provider": "Libraries",
-          "sources": [
-            {
-              "name": "Libraries",
-              "url": "https://www.librarieshawaii.org/event/pearl-harbor-remembrance-movie-tora-tora-tora/",
-              "label": "librarieshawaii.org"
-            }
-          ],
-          "venue": "Kaimukī Public Library (O‘ahu)",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-06",
-          "date_display": "December 6, 2026",
-          "time_display": "1:00 PM - 3:30 PM HST",
-          "dt_start_utc": "2026-12-06T23:00:00Z",
-          "dt_end_utc": "2026-12-07T01:30:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (Hawaiʻi State Public Libraries)",
-              "href": "https://www.librarieshawaii.org/event/pearl-harbor-remembrance-movie-tora-tora-tora/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "hspl|275546|2026-12-06",
-          "island": "oahu"
-        },
-        {
-          "title": "Hawaii Youth Symphony Academy Strings Winter Concert (Free Admission)",
-          "description": "The Hawaii Youth Symphony is among the largest youth symphony programs in the country, serving 700 students annually from more than 100 schools across the state. Incorporated in 1964 with a single 80-member orchestra, HYS has grown nearly 8-fold in the past half century with 13 different programs. We offer a complete spectrum of out-of-school music programs organized under the following sections:…",
-          "category": "Music",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/y3sy3jz75fl75ef-y4d6e-scz7b-99ymr-c5zln-f2rwn-7hl5a-ejgkk-brymz-cgckn-yhx64-8fw8s-55ddd-2yd7r-axt2p-pry8l-485mf-mxwjz-gdl9f-my7ja-8g99y-8ary9-jf4jp-6ydyr-83tal-twb4f-5krag-383l2",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Moanalua High School Performing Arts Center",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-06",
-          "date_display": "December 6, 2026",
-          "time_display": "10:30 AM - 12:00 PM HST",
-          "dt_start_utc": "2026-12-06T20:30:00Z",
-          "dt_end_utc": "2026-12-06T22:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/y3sy3jz75fl75ef-y4d6e-scz7b-99ymr-c5zln-f2rwn-7hl5a-ejgkk-brymz-cgckn-yhx64-8fw8s-55ddd-2yd7r-axt2p-pry8l-485mf-mxwjz-gdl9f-my7ja-8g99y-8ary9-jf4jp-6ydyr-83tal-twb4f-5krag-383l2"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|691fca5a07302b1afc57a045",
-          "island": "oahu"
-        },
-        {
-          "title": "Street Bikers United-Toys for Tots Caravan Honolulu",
-          "description": "Vroom, Vroom for Toys! MORE INFO",
-          "category": "Holidays",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-9tmf4-d42wf",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Ala Moana Beach Park, thru Kalakaua Ave, to Waikiki Shell",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-06",
-          "date_display": "December 6, 2026",
-          "time_display": "11:00 AM - 12:30 PM HST",
-          "dt_start_utc": "2026-12-06T21:00:00Z",
-          "dt_end_utc": "2026-12-06T22:30:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-9tmf4-d42wf"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|68db2375b1f76b3e859abb0b",
-          "island": "oahu"
-        },
-        {
-          "title": "Make-A-Wish Jingle Rock Run & Festivities",
-          "description": "3:00 p.m. – Festivities begin Enjoy entertainment, keiki activities, keiki crafts, and food trucks on the event lawn. 4:00 p.m. – Keiki Sprint presented by United Airlines A fun-filled dash for children ages 12 and younger. Everyone is a winner! 5:00 p.m. – Jingle Rock Run A cheerful sunset stroll through beautiful Kaka‘ako Waterfront Park MORE INFO",
-          "category": "Holidays",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Kakaako Waterfront Park",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-06",
-          "date_display": "December 6, 2026",
-          "time_display": "3:00 PM - 6:00 PM HST",
-          "dt_start_utc": "2026-12-07T01:00:00Z",
-          "dt_end_utc": "2026-12-07T04:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|68db1421b1f76b3e8597702d",
-          "island": "oahu"
-        },
-        {
-          "title": "Pearl City Christmas Parade",
-          "description": "Holiday cheer will once again grace the neighboring community, bringing joy to its residents! Sponsored by the Pearl City Shopping Center Merchants Association and partners with Pearl City High School Project Grad, who volunteer to coordinate the festive parade. After the parade, check out the BLEIZN FX Cruz Night Car Show featuring by invitation only… dozens of Hawaii's top Hot Rods & Classic…",
-          "category": "Holidays",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-43grm-8xs8l",
-              "label": "thecreativecity.org"
-            },
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-43grm",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Momilani Elementary to Pearl City Shopping Center",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-06",
-          "date_display": "December 6, 2026",
-          "time_display": "4:00 PM - 5:00 PM HST",
-          "dt_start_utc": "2026-12-07T02:00:00Z",
-          "dt_end_utc": "2026-12-07T03:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-43grm-8xs8l"
-            },
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-43grm"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|68db28f1ac10285a5abd54b8",
-          "island": "oahu"
-        },
-        {
-          "title": "Cirque du Soleil: Auana",
-          "description": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-350",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Outrigger Waikiki Beachcomber Hotel (Oahu)",
-          "date_start": "2026-12-06",
-          "date_end": "2027-02-28",
-          "date_display": "112 dates, December 6, 2026 – February 28, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/cirque-du-soleil-auana-350"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbF4"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|cirque-du-soleil-auana-350",
-          "island": "oahu"
-        },
-        {
-          "title": "MAUI POPS ORCHESTRA - Holiday Pops",
-          "description": "MAUI POPS ORCHESTRA - Holiday Pops",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/maui-pops-orchestra-holiday-pops",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Maui Arts & Cultural Center (Maui)",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-06",
-          "date_display": "December 6, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/maui-pops-orchestra-holiday-pops"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://mauiarts.org/show-details/maui-pops-orchestra-holiday-pops-2026"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|maui-pops-orchestra-holiday-pops",
-          "island": "maui-county"
-        },
-        {
-          "title": "MASTERS OF ILLUSION – UP CLOSE & PERSONAL",
-          "description": "Featuring some of the world's best close-up and comedy magicians in an entertaining show for the entire family. It's lively, spontaneous, interactive and,…",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/masters-of-illusion-up-close-personal",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Hawaii Theatre Center (Oahu)",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-06",
-          "date_display": "December 6, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/masters-of-illusion-up-close-personal"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000EUXRVMA5"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|masters-of-illusion-up-close-personal",
-          "island": "oahu"
-        },
-        {
-          "title": "The Book of Mormon (Touring)",
-          "description": "All who enter must have a ticket. Ages under 4 will not be admitted. There is no elevator access to the balcony seati...",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/the-book-of-mormon-touring-14",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Neal S Blaisdell Concert Hall (Oahu)",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-06",
-          "date_display": "2 dates, December 6, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/the-book-of-mormon-touring-14"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-06-2026/event/0A00648EB7F882DD"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|the-book-of-mormon-touring-14",
-          "island": "oahu"
-        },
-        {
-          "title": "Makali’i Rising",
-          "description": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
-          "category": "Family & Keiki",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/makalii-rising-2026-12-06",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "ProArts Playhouse (Maui)",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-13",
-          "date_display": "5 dates, December 6 – 13, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/makalii-rising-2026-12-06"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://proartsmaui.org/event/makahiki-dec-6-2026/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|makalii-rising-2026-12-06",
-          "island": "maui-county"
-        },
-        {
-          "title": "Magic in Paradise",
-          "description": "Prepare to be dazzled by world-class entertainer and expert in sleight-of-hand magic, Maui’s own David Kuraya.",
-          "category": "Family & Keiki",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/magic-in-paradise",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "ProArts Playhouse (Maui)",
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-20",
-          "date_display": "2 dates, December 6 – 20, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/magic-in-paradise"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://proartsmaui.org/event/magic-in-paradise-dec-6-2026/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|magic-in-paradise",
-          "island": "maui-county"
-        },
-        {
-          "title": "Mochi & Mistletoe Christmas Brunch",
-          "description": "Get into the holiday spirit with Mochi & Mistletoe Christmas Brunch at Romer House Waikiki. Enjoy a festive Sunday brunc",
-          "category": "Concerts & Live Music",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/mochi-mistletoe-christmas-brunch",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": null,
-          "date_start": "2026-12-06",
-          "date_end": "2026-12-06",
-          "date_display": "December 6, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/mochi-mistletoe-christmas-brunch"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|mochi-mistletoe-christmas-brunch",
-          "island": "oahu"
-        },
-        {
           "title": "Ila Jhaveri: Talk- Chinese Medicine Tools for Cough Remedies",
           "description": "All participants will walk away with useful and highly effective tips on using food-as-therapy, acupressure, and other lifestyle tools as well as info on acupuncture and Chinese herbal medicine. This month’s topic focuses on tools for cough rememdies. Ila Jhaveri is a licensed acupuncturist and Chinese medicine herbalist who has been practicing for 29 years on Oahu and the Big Island.",
           "category": "Library programs",
@@ -1127,21 +734,21 @@
           "island": "oahu"
         },
         {
-          "title": "HUKI: Canoe Show at Polynesian Cultural Center",
-          "description": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
-          "category": "Family & Keiki",
+          "title": "HA: Breath of Life Evening Show",
+          "description": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+          "category": "Cultural & Heritage",
           "provider": "AlohaCalendar",
           "sources": [
             {
               "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-07",
+              "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-07",
               "label": "alohacalendar.com"
             }
           ],
           "venue": "Polynesian Cultural Center (Oahu)",
           "date_start": "2026-12-07",
-          "date_end": "2026-12-19",
-          "date_display": "10 dates, December 7 – 19, 2026",
+          "date_end": "2026-12-21",
+          "date_display": "11 dates, December 7 – 21, 2026",
           "time_display": null,
           "dt_start_utc": null,
           "dt_end_utc": null,
@@ -1149,7 +756,7 @@
           "links": [
             {
               "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-07"
+              "href": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-07"
             },
             {
               "text": "Tickets",
@@ -1157,7 +764,7 @@
             }
           ],
           "fallback_month": null,
-          "uid_seed": "aloha|huki-canoe-show-at-polynesian-cultural-center-2026-12-07",
+          "uid_seed": "aloha|ha-breath-of-life-evening-show-2026-12-07",
           "island": "oahu"
         },
         {
@@ -1195,21 +802,21 @@
           "island": "hawaii-island"
         },
         {
-          "title": "HA: Breath of Life Evening Show",
-          "description": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-          "category": "Cultural & Heritage",
+          "title": "HUKI: Canoe Show at Polynesian Cultural Center",
+          "description": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
+          "category": "Family & Keiki",
           "provider": "AlohaCalendar",
           "sources": [
             {
               "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-07",
+              "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-07",
               "label": "alohacalendar.com"
             }
           ],
           "venue": "Polynesian Cultural Center (Oahu)",
           "date_start": "2026-12-07",
-          "date_end": "2026-12-19",
-          "date_display": "10 dates, December 7 – 19, 2026",
+          "date_end": "2026-12-21",
+          "date_display": "11 dates, December 7 – 21, 2026",
           "time_display": null,
           "dt_start_utc": null,
           "dt_end_utc": null,
@@ -1217,7 +824,7 @@
           "links": [
             {
               "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-07"
+              "href": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-07"
             },
             {
               "text": "Tickets",
@@ -1225,7 +832,7 @@
             }
           ],
           "fallback_month": null,
-          "uid_seed": "aloha|ha-breath-of-life-evening-show-2026-12-07",
+          "uid_seed": "aloha|huki-canoe-show-at-polynesian-cultural-center-2026-12-07",
           "island": "oahu"
         },
         {
@@ -1349,7 +956,7 @@
             },
             {
               "text": "Tickets",
-              "href": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Fqq3WMAR"
+              "href": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000EUXRVMA5"
             }
           ],
           "fallback_month": null,
@@ -1534,6 +1141,40 @@
           ],
           "fallback_month": null,
           "uid_seed": "hspl|291960|2026-12-09",
+          "island": "oahu"
+        },
+        {
+          "title": "Cirque du Soleil: Auana",
+          "description": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-352",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Outrigger Waikiki Beachcomber Hotel (Oahu)",
+          "date_start": "2026-12-09",
+          "date_end": "2027-02-28",
+          "date_display": "110 dates, December 9, 2026 – February 28, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/cirque-du-soleil-auana-352"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbaa"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|cirque-du-soleil-auana-352",
           "island": "oahu"
         },
         {
@@ -1753,6 +1394,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|debbie-gibsons-winterlicious",
           "island": "oahu"
+        },
+        {
+          "title": "Makali’i Rising",
+          "description": "Featuring shadow puppetry and original music, this first moʻolelo of The Makahiki Trilogy weaves together humor, tenderness, and a little bit of stardust,…",
+          "category": "Family & Keiki",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/makalii-rising-2026-12-10",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "ProArts Playhouse (Maui)",
+          "date_start": "2026-12-10",
+          "date_end": "2026-12-13",
+          "date_display": "4 dates, December 10 – 13, 2026",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/makalii-rising-2026-12-10"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://proartsmaui.org/event/makahiki-dec-10-2026/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|makalii-rising-2026-12-10",
+          "island": "maui-county"
         },
         {
           "title": "Keiki Craft & Storytime",
@@ -2144,7 +1819,7 @@
             },
             {
               "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/sacred-hearts-academy-the-nutcracker-2026",
+              "url": "https://alohacalendar.com/events/ballet-hawaiis-the-nutcracker",
               "label": "alohacalendar.com"
             }
           ],
@@ -2155,7 +1830,7 @@
           "time_display": "6:30 PM - 9:30 PM HST",
           "dt_start_utc": "2026-12-13T04:30:00Z",
           "dt_end_utc": "2026-12-13T07:30:00Z",
-          "recurring": false,
+          "recurring": true,
           "links": [
             {
               "text": "Event details (The Creative City)",
@@ -2163,11 +1838,11 @@
             },
             {
               "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/sacred-hearts-academy-the-nutcracker-2026"
+              "href": "https://alohacalendar.com/events/ballet-hawaiis-the-nutcracker"
             },
             {
               "text": "Tickets",
-              "href": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000FtSuHMAV"
+              "href": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-12-2026/event/0A00653DB0B2EB51"
             }
           ],
           "fallback_month": null,
@@ -2205,40 +1880,6 @@
           "island": "oahu"
         },
         {
-          "title": "JIAOYING SUMMERS",
-          "description": "JIAOYING SUMMERS",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/jiaoying-summers-2026-12-12",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Maui Arts & Cultural Center (Maui)",
-          "date_start": "2026-12-12",
-          "date_end": "2026-12-12",
-          "date_display": "December 12, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/jiaoying-summers-2026-12-12"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://mauiarts.org/show-details/jiaoying-summers"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|jiaoying-summers-2026-12-12",
-          "island": "maui-county"
-        },
-        {
           "title": "HOME — Kona Dance & Performing Arts",
           "description": "Kona Dance and Performing Arts presents “HOME.” on December 12th at 5pm. Let us take you on a journey deep into the heart of the human experience, as our youth…",
           "category": "Family & Keiki",
@@ -2271,6 +1912,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|home-kona-dance-performing-arts",
           "island": "hawaii-island"
+        },
+        {
+          "title": "JIAOYING SUMMERS",
+          "description": "JIAOYING SUMMERS",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/jiaoying-summers-2026-12-12",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Maui Arts & Cultural Center (Maui)",
+          "date_start": "2026-12-12",
+          "date_end": "2026-12-12",
+          "date_display": "December 12, 2026",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/jiaoying-summers-2026-12-12"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://mauiarts.org/show-details/jiaoying-summers"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|jiaoying-summers-2026-12-12",
+          "island": "maui-county"
         },
         {
           "title": "Hui Holidays 2026: Santa's Workshop",
@@ -2341,37 +2016,37 @@
           "island": "oahu"
         },
         {
-          "title": "Ballet Hawaii's The Nutcracker",
-          "description": "Ballet Hawaii's holiday production of Tchaikovsky's The Nutcracker, a Honolulu family tradition, at the Blaisdell Concert Hall.",
+          "title": "SACRED HEARTS ACADEMY – THE NUTCRACKER 2026",
+          "description": "Sacred Hearts invites you to experience the magic of the holiday season with our presentation of The Nutcracker at the historic Hawaii Theatre! Let yourself…",
           "category": "Arts & Gallery",
           "provider": "AlohaCalendar",
           "sources": [
             {
               "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/ballet-hawaiis-the-nutcracker",
+              "url": "https://alohacalendar.com/events/sacred-hearts-academy-the-nutcracker-2026",
               "label": "alohacalendar.com"
             }
           ],
-          "venue": "Neal S Blaisdell Concert Hall (Oahu)",
+          "venue": "Hawaii Theatre Center (Oahu)",
           "date_start": "2026-12-12",
-          "date_end": "2026-12-13",
-          "date_display": "2 dates, December 12 – 13, 2026",
+          "date_end": "2026-12-12",
+          "date_display": "December 12, 2026",
           "time_display": null,
           "dt_start_utc": null,
           "dt_end_utc": null,
-          "recurring": true,
+          "recurring": false,
           "links": [
             {
               "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/ballet-hawaiis-the-nutcracker"
+              "href": "https://alohacalendar.com/events/sacred-hearts-academy-the-nutcracker-2026"
             },
             {
               "text": "Tickets",
-              "href": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-12-2026/event/0A00653DB0B2EB51"
+              "href": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000FtSuHMAV"
             }
           ],
           "fallback_month": null,
-          "uid_seed": "aloha|ballet-hawaiis-the-nutcracker",
+          "uid_seed": "aloha|sacred-hearts-academy-the-nutcracker-2026",
           "island": "oahu"
         },
         {
@@ -2422,12 +2097,12 @@
           ],
           "venue": "Embassy Suites by Hilton Waikiki Beach Walk (Oahu)",
           "date_start": "2026-12-12",
-          "date_end": "2026-12-12",
-          "date_display": "December 12, 2026",
-          "time_display": "6:00 PM - 9:00 PM HST",
-          "dt_start_utc": "2026-12-13T04:00:00Z",
-          "dt_end_utc": "2026-12-13T07:00:00Z",
-          "recurring": false,
+          "date_end": "2027-01-23",
+          "date_display": "2 dates, December 12, 2026 – January 23, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
           "links": [
             {
               "text": "Event details (AlohaCalendar)",
@@ -2813,6 +2488,40 @@
           "fallback_month": null,
           "uid_seed": "tcc|6a95d1b8dc124f3e55fe3f56",
           "island": "oahu"
+        },
+        {
+          "title": "Script & Sip",
+          "description": "Kahilu Script & Sip is a monthly play reading night where theatre lovers gather to read great plays, share a favorite beverage, and enjoy an evening of…",
+          "category": "Nightlife",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/script-sip",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Kahilu Theatre (Big Island)",
+          "date_start": "2026-12-16",
+          "date_end": "2026-12-16",
+          "date_display": "December 16, 2026",
+          "time_display": "6:30 PM HST",
+          "dt_start_utc": "2026-12-17T04:30:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/script-sip"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://events.kahilu.org/EventAvailability?WebEventId=ScriptSip"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|script-sip",
+          "island": "hawaii-island"
         },
         {
           "title": "Lei making-Wili style",
@@ -3536,6 +3245,40 @@
           "fallback_month": null,
           "uid_seed": "tcc|68ddce8009942577ce06c9af",
           "island": "oahu"
+        },
+        {
+          "title": "Magic in Paradise",
+          "description": "Prepare to be dazzled by world-class entertainer and expert in sleight-of-hand magic, Maui’s own David Kuraya.",
+          "category": "Family & Keiki",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/magic-in-paradise-2026-12-20",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "ProArts Playhouse (Maui)",
+          "date_start": "2026-12-20",
+          "date_end": "2026-12-20",
+          "date_display": "December 20, 2026",
+          "time_display": "7:00 PM HST",
+          "dt_start_utc": "2026-12-21T05:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/magic-in-paradise-2026-12-20"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://proartsmaui.org/event/magic-in-paradise-dec-20-2026/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|magic-in-paradise-2026-12-20",
+          "island": "maui-county"
         },
         {
           "title": "Pahoa Library Winter Teen Social",
@@ -5173,6 +4916,40 @@
           "island": "kauai"
         },
         {
+          "title": "Ka Makou Kōnane Invitational Tournament",
+          "description": "Saturday, February 6, 2027 10 a.m. to 5 p.m. Championship Match: 6 p.m. to 8 p.m. Hawaiian Hall Complex | Gallery Law",
+          "category": "Nightlife",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/ka-makou-konane-invitational-tournament",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Bishop Museum (Oahu)",
+          "date_start": "2027-02-06",
+          "date_end": "2027-02-06",
+          "date_display": "February 6, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/ka-makou-konane-invitational-tournament"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.bishopmuseum.org/calendar/ka-makou-konane-invitational-tournament-2026/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|ka-makou-konane-invitational-tournament",
+          "island": "oahu"
+        },
+        {
           "title": "Writing Circle",
           "description": "Join us for our self-guided writing circle that will be on every other Monday from 12-1:30 PM. This is a small circle that is a safe place to practice your writing skills, learn from others, and share your own work, thoughts, and dreams.",
           "category": "Library programs",
@@ -5399,40 +5176,6 @@
           "island": "hawaii-island"
         },
         {
-          "title": "Valentine's Dinner & Dancing w/ Jesse Snyder",
-          "description": "Celebrate Valentine’s Day with an intimate evening of dinner, dancing, and live jazz at Club Kahilu, featuring Nā Hōkū Hanohano Jazz Album of the Year…",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-snyder",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Kahilu Theatre (Big Island)",
-          "date_start": "2027-02-14",
-          "date_end": "2027-02-14",
-          "date_display": "February 14, 2027",
-          "time_display": "7:00 PM HST",
-          "dt_start_utc": "2027-02-15T05:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-snyder"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://events.kahilu.org/ChooseSeats/61801"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|valentines-dinner-dancing-w-jesse-snyder",
-          "island": "hawaii-island"
-        },
-        {
           "title": "An Afternoon with David Sedaris",
           "description": "David Sedaris, America's best-selling humorist and social satirist, returns following publication of his most recent...",
           "category": "Arts & Gallery",
@@ -5465,6 +5208,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|an-afternoon-with-david-sedaris",
           "island": "oahu"
+        },
+        {
+          "title": "Valentine's Dinner & Dancing w/ Jesse Snyder",
+          "description": "Celebrate Valentine’s Day with an intimate evening of dinner, dancing, and live jazz at Club Kahilu, featuring Nā Hōkū Hanohano Jazz Album of the Year…",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-snyder",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Kahilu Theatre (Big Island)",
+          "date_start": "2027-02-14",
+          "date_end": "2027-02-14",
+          "date_display": "February 14, 2027",
+          "time_display": "7:00 PM HST",
+          "dt_start_utc": "2027-02-15T05:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-snyder"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://events.kahilu.org/ChooseSeats/61801"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|valentines-dinner-dancing-w-jesse-snyder",
+          "island": "hawaii-island"
         },
         {
           "title": "Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library",
@@ -5651,40 +5428,6 @@
           "island": "hawaii-island"
         },
         {
-          "title": "Beyond the Music: Beloved Brahms",
-          "description": "The Hawaiʻi Symphony Orchestra performs Beloved Brahms at the Blaisdell Concert Hall, part of its Beyond the Music series.",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/beyond-the-music-beloved-brahms",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Neal S Blaisdell Concert Hall (Oahu)",
-          "date_start": "2027-02-27",
-          "date_end": "2027-02-27",
-          "date_display": "February 27, 2027",
-          "time_display": "11:00 AM HST",
-          "dt_start_utc": "2027-02-27T21:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/beyond-the-music-beloved-brahms"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.ticketmaster.com/beyond-the-music-beloved-brahms-honolulu-hawaii-02-27-2027/event/0A0065060D6C7DE3"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|beyond-the-music-beloved-brahms",
-          "island": "oahu"
-        },
-        {
           "title": "Art Affair 2027: Curious & Extraordinary; Wonder Awaits",
           "description": "Inspire creativity. Support the Hui & the Arts in Maui County!",
           "category": "Food & Drink",
@@ -5717,6 +5460,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|art-affair-2027-curious-extraordinary-wonder-awaits",
           "island": "maui-county"
+        },
+        {
+          "title": "Beyond the Music: Beloved Brahms",
+          "description": "The Hawaiʻi Symphony Orchestra performs Beloved Brahms at the Blaisdell Concert Hall, part of its Beyond the Music series.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/beyond-the-music-beloved-brahms",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Neal S Blaisdell Concert Hall (Oahu)",
+          "date_start": "2027-02-27",
+          "date_end": "2027-02-27",
+          "date_display": "February 27, 2027",
+          "time_display": "11:00 AM HST",
+          "dt_start_utc": "2027-02-27T21:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/beyond-the-music-beloved-brahms"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.ticketmaster.com/beyond-the-music-beloved-brahms-honolulu-hawaii-02-27-2027/event/0A0065060D6C7DE3"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|beyond-the-music-beloved-brahms",
+          "island": "oahu"
         },
         {
           "title": "Brahms & Destiny",

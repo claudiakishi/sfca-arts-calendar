@@ -1,49 +1,6 @@
 {
  "events": [
   {
-   "id": 275546,
-   "url": "https://www.librarieshawaii.org/event/pearl-harbor-remembrance-movie-tora-tora-tora/",
-   "title": "Pearl Harbor Remembrance Day Movie: Tora! Tora! Tora!",
-   "description": "<p>Location: Meeting Room</p>\n<p>December 7, 2026 marks the 85th anniversary of the Imperial Japanese naval attack on Pearl Harbor.  To commemorate this historic event, Kaimuki Public Library will be having a free screening of the World War II classic movie Tora! Tora! Tora! , a dramatization which chronicles the bombing of Pearl Harbor from both the Japanese and American points of view.</p>\n<p>This movie is rated G (General Audiences) by the Motion Picture Association of America (MPAA).  Despite featuring intense historical battle sequences depicting the bombing of Pearl Harbor, the movie contains no profanity, graphic gore, or sexual content, making it appropriate for all ages under the standard 1970 G-rating guidelines.<span> </span></p>\n<p>Mahalo to the Friends of Kaimuki Public Library for sponsoring this event.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events on the </span><a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a><span>.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-06 13:00:00",
-   "end_date": "2026-12-06 15:30:00",
-   "utc_start_date": "2026-12-06 23:00:00",
-   "utc_end_date": "2026-12-07 01:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "films-movies",
-     "name": "Films &amp; Movies"
-    },
-    {
-     "slug": "history",
-     "name": "History"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "research",
-     "name": "Research"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Kaimukī",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
-   }
-  },
-  {
    "id": 297527,
    "url": "https://www.librarieshawaii.org/event/ila-jhaveri-talk-chinese-medicine-tools-for-cough-remedies-12-07/",
    "title": "Ila Jhaveri: Talk- Chinese Medicine Tools for Cough Remedies",

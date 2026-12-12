@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:205c3d6495025c3983b8@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;TZID=Pacific/Honolulu:20270104T163000
 DTEND;TZID=Pacific/Honolulu:20270104T173000
 SUMMARY:Kaua‘i Live Poets Society Workshop
@@ -32,7 +32,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:bd7bee6c1d3f0caec4b5@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;TZID=Pacific/Honolulu:20270115T120000
 DTEND;TZID=Pacific/Honolulu:20270115T124500
 SUMMARY:Hawaiʻi Symphony Orchestra – Small Ensemble Community Concerts
@@ -51,8 +51,28 @@ URL:https://www.librarieshawaii.org/event/hawai%ca%bbi-symphony-orchestra
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
+UID:fdbbbc404745f069cf53@hawaii-arts-calendar
+DTSTAMP:20261212T022845Z
+DTSTART;TZID=Pacific/Honolulu:20270115T143000
+DTEND;TZID=Pacific/Honolulu:20270115T153000
+SUMMARY:Hawaiʻi Symphony Orchestra – Small Ensemble Community Concerts
+DESCRIPTION:We are pleased to present a classical-music stringed ensemble
+  thanks to Community Outreach Programs from the Hawaiʻi Symphony Orches
+ tra. 10:30 a.m. Koloa Public Library 12:00 p.m. Hanapēpē Public Librar
+ y 2:30 p.m. Waimea Public Library Featured ensemble: Ignace Jang – Vio
+ lin Concertmaster Morgan Chan – Violin Yuri Hughes – Viola Shawn Con
+ ley – Cello  https://www.librarieshawaii.org/event/hawai%ca%bbi-sympho
+ ny-orchestra-small-ensemble-community-concerts-2/  Sources: Libraries ht
+ tps://www.librarieshawaii.org/event/hawai%ca%bbi-symphony-orchestra-smal
+ l-ensemble-community-concerts-2/
+LOCATION:Waimea Public Library (Kaua‘i)
+URL:https://www.librarieshawaii.org/event/hawai%ca%bbi-symphony-orchestra
+ -small-ensemble-community-concerts-2/
+CATEGORIES:Library programs
+END:VEVENT
+BEGIN:VEVENT
 UID:78155fd051538c4687f6@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;TZID=Pacific/Honolulu:20270201T163000
 DTEND;TZID=Pacific/Honolulu:20270201T173000
 SUMMARY:Kaua‘i Live Poets Society Workshop
@@ -67,43 +87,8 @@ URL:https://www.librarieshawaii.org/event/kauai-live-poets-society-worksh
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
-UID:7fcd69b266f561541345-opens@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — opens
-DESCRIPTION:Runs 11 dates\, December 11\, 2026 – February 19\, 2027. 
- 🌺 Kaua‘i Beach Resort Craft Fair Join us every Friday at the beauti
- ful Kaua‘i Beach Resort for our weekly Craft Fair. D  https://alohacal
- endar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-1
- 2-11  Sources: AlohaCalendar https://alohacalendar.com/events/kauai-beac
- h-resort-kauai-made-craft-fair-fridays-2026-12-11
-LOCATION:Outrigger Kaua’i Beach Resort & Spa (Kauai)
-URL:https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-
- fair-fridays-2026-12-11
-CATEGORIES:Farmers Markets
-END:VEVENT
-BEGIN:VEVENT
-UID:7fcd69b266f561541345-closes@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — closes (last
-  day)
-DESCRIPTION:Runs 11 dates\, December 11\, 2026 – February 19\, 2027. 
- 🌺 Kaua‘i Beach Resort Craft Fair Join us every Friday at the beauti
- ful Kaua‘i Beach Resort for our weekly Craft Fair. D  https://alohacal
- endar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-1
- 2-11  Sources: AlohaCalendar https://alohacalendar.com/events/kauai-beac
- h-resort-kauai-made-craft-fair-fridays-2026-12-11
-LOCATION:Outrigger Kaua’i Beach Resort & Spa (Kauai)
-URL:https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-
- fair-fridays-2026-12-11
-CATEGORIES:Farmers Markets
-END:VEVENT
-BEGIN:VEVENT
 UID:d1f3bab4c8bee31b6577-opens@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Makai Music & Art Festival Kauai — opens
@@ -119,7 +104,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:d1f3bab4c8bee31b6577-closes@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Makai Music & Art Festival Kauai — closes (last day)
@@ -134,8 +119,43 @@ URL:https://alohacalendar.com/events/makai-music-art-festival-kauai-2026-
 CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
+UID:69107173ff00e42febdd-opens@hawaii-arts-calendar
+DTSTAMP:20261212T022845Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — opens
+DESCRIPTION:Runs 11 dates\, December 18\, 2026 – February 26\, 2027. 
+ 🌺 Kaua‘i Beach Resort Craft Fair Join us every Friday at the beauti
+ ful Kaua‘i Beach Resort for our weekly Craft Fair. D  https://alohacal
+ endar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-1
+ 2-18  Sources: AlohaCalendar https://alohacalendar.com/events/kauai-beac
+ h-resort-kauai-made-craft-fair-fridays-2026-12-18
+LOCATION:Outrigger Kaua’i Beach Resort & Spa (Kauai)
+URL:https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-
+ fair-fridays-2026-12-18
+CATEGORIES:Farmers Markets
+END:VEVENT
+BEGIN:VEVENT
+UID:69107173ff00e42febdd-closes@hawaii-arts-calendar
+DTSTAMP:20261212T022845Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — closes (last
+  day)
+DESCRIPTION:Runs 11 dates\, December 18\, 2026 – February 26\, 2027. 
+ 🌺 Kaua‘i Beach Resort Craft Fair Join us every Friday at the beauti
+ ful Kaua‘i Beach Resort for our weekly Craft Fair. D  https://alohacal
+ endar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2026-1
+ 2-18  Sources: AlohaCalendar https://alohacalendar.com/events/kauai-beac
+ h-resort-kauai-made-craft-fair-fridays-2026-12-18
+LOCATION:Outrigger Kaua’i Beach Resort & Spa (Kauai)
+URL:https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-
+ fair-fridays-2026-12-18
+CATEGORIES:Farmers Markets
+END:VEVENT
+BEGIN:VEVENT
 UID:303b38c383d17c16e714-opens@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Kauai Museum 1st Thursday Courtyard Market — opens
@@ -152,7 +172,7 @@ CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:303b38c383d17c16e714-closes@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Kauai Museum 1st Thursday Courtyard Market — closes (last day)
@@ -169,7 +189,7 @@ CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:4ebf693afb5f7b94c9a9@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;TZID=Pacific/Honolulu:20270206T190000
 DTEND;TZID=Pacific/Honolulu:20270206T210000
 SUMMARY:American String Quartet & Clarinetist Stefan Schilling
@@ -185,7 +205,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:95314b4b45c05e0956fd@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;TZID=Pacific/Honolulu:20270212T190000
 SUMMARY:An Evening With David Sedaris
 DESCRIPTION:David Sedaris\, America’s best-selling humorist and social 
@@ -200,7 +220,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:9bc2a21b577a226c4f49@hawaii-arts-calendar
-DTSTAMP:20261211T023803Z
+DTSTAMP:20261212T022845Z
 DTSTART;TZID=Pacific/Honolulu:20270212T100000
 SUMMARY:Kaua’i Quilt Show 2027
 DESCRIPTION:Our 22nd Annual Kaua’i Quilt Show is FEBRUARY 12-24 2027. H

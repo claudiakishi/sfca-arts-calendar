@@ -1,119 +1,6 @@
 {
  "events": [
   {
-   "id": 296129,
-   "url": "https://www.librarieshawaii.org/event/mahjong-for-everyone-4/",
-   "title": "Mahjong for Everyone!",
-   "description": "<p>Interested in learning the basics of Chinese Mahjong or looking for a friendly group of competitors? Join us in our meeting room for a fun event that teaches you the fundamentals of this centuries-old game.  Reservations can be made online or by calling 808-233-5674 one week in advance as players will be limited to twenty a day.</p>\n<p><span class=\"WdYUQQ\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>Program schedule is subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-11 11:00:00",
-   "end_date": "2026-12-11 13:00:00",
-   "utc_start_date": "2026-12-11 21:00:00",
-   "utc_end_date": "2026-12-11 23:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "Free",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Kāneʻohe",
-    "city": "Kāneʻohe",
-    "url": "https://www.librarieshawaii.org/branch/kaneohe-public-library/"
-   }
-  },
-  {
-   "id": 10050594,
-   "url": "https://www.librarieshawaii.org/event/karaoke-at-the-library-3/2026-12-11/",
-   "title": "Karaoke At The Library",
-   "description": "<p><span>End your work day with songs and fun! Come to the library to sing and dance your afternoon away. Microphone and other equipment provided.</span> <strong>Ages 14 and up.</strong></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-11 12:00:00",
-   "end_date": "2026-12-11 14:00:00",
-   "utc_start_date": "2026-12-11 22:00:00",
-   "utc_end_date": "2026-12-12 00:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; ʻEwa Beach",
-    "city": "ʻEwa Beach",
-    "url": "https://www.librarieshawaii.org/branch/ewa-beach-public-and-school-library/"
-   }
-  },
-  {
-   "id": 10037365,
-   "url": "https://www.librarieshawaii.org/event/mahjong_players_club_2025-2025-08-22/2026-12-11/",
-   "title": "Mahjong Players Club",
-   "description": "<p>Join the &#8220;club&#8221; and learn how to play this game from 19th century China. Players of all skill levels are welcome!</p>\n<p>Event will not be held on State holidays.</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>\n<p>&nbsp;</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-11 14:30:00",
-   "end_date": "2026-12-11 16:00:00",
-   "utc_start_date": "2026-12-12 00:30:00",
-   "utc_end_date": "2026-12-12 02:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Mountain View",
-    "city": "Mountain View",
-    "url": "https://www.librarieshawaii.org/branch/mountain-view-public-and-school-library/"
-   }
-  },
-  {
    "id": 295690,
    "url": "https://www.librarieshawaii.org/event/preschool-story-time-12-12-26/",
    "title": "Preschool Story Time",
@@ -3828,6 +3715,37 @@
     "venue": "Kaua‘i &#8211; Hanapēpē",
     "city": "Hanapēpē",
     "url": "https://www.librarieshawaii.org/branch/hanapepe-public-library/"
+   }
+  },
+  {
+   "id": 298695,
+   "url": "https://www.librarieshawaii.org/event/hawai%ca%bbi-symphony-orchestra-small-ensemble-community-concerts-2/",
+   "title": "Hawaiʻi Symphony Orchestra – Small Ensemble Community Concerts",
+   "description": "<p>We are pleased to present a classical-music stringed ensemble thanks to Community Outreach Programs from the Hawaiʻi Symphony Orchestra.</p>\n<p>10:30 a.m. Koloa Public Library</p>\n<p>12:00 p.m. Hanapēpē Public Library</p>\n<p>2:30 p.m. Waimea Public Library</p>\n<p>Featured ensemble:</p>\n<p>Ignace Jang – Violin Concertmaster<br />\nMorgan Chan – Violin<br />\nYuri Hughes – Viola<br />\nShawn Conley – Cello</p>\n<hr />\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events at </span><a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a><span>.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-15 14:30:00",
+   "end_date": "2027-01-15 15:30:00",
+   "utc_start_date": "2027-01-16 00:30:00",
+   "utc_end_date": "2027-01-16 01:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Kaua‘i &#8211; Waimea",
+    "city": "Waimea",
+    "url": "https://www.librarieshawaii.org/branch/waimea-public-library/"
    }
   },
   {

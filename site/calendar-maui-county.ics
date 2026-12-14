@@ -15,39 +15,8 @@ TZNAME:HST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b3d96c8663a5dbdb935f@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
-DTSTART;TZID=Pacific/Honolulu:20261213T140000
-SUMMARY:Makali’i Rising
-DESCRIPTION:Featuring shadow puppetry and original music\, this first mo
- ʻolelo of The Makahiki Trilogy weaves together humor\, tenderness\, and
-  a little bit of stardust\,…  https://alohacalendar.com/events/makalii
- -rising-2026-12-13  https://proartsmaui.org/event/makahiki-dec-13-2026/ 
-  Sources: AlohaCalendar https://alohacalendar.com/events/makalii-rising-
- 2026-12-13
-LOCATION:ProArts Playhouse (Maui)
-URL:https://alohacalendar.com/events/makalii-rising-2026-12-13
-CATEGORIES:Family & Keiki
-END:VEVENT
-BEGIN:VEVENT
-UID:667c5374394bfa861fe2@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
-DTSTART;TZID=Pacific/Honolulu:20261213T190000
-SUMMARY:Gathering of the Eagles (Esqalph etse Kwelengsen)
-DESCRIPTION:A sharing of cultures\, languages\, and voyages through song\
- , dance\, talking story\, and traditional protocols.  https://alohacalen
- dar.com/events/gathering-of-the-eagles-esqalph-etse-kwelengsen  https://
- proartsmaui.org/event/gathering-of-the-eagles-esqalph-etse-kwelengsen/  
- Sources: AlohaCalendar https://alohacalendar.com/events/gathering-of-the
- -eagles-esqalph-etse-kwelengsen
-LOCATION:ProArts Playhouse (Maui)
-URL:https://alohacalendar.com/events/gathering-of-the-eagles-esqalph-etse
- -kwelengsen
-CATEGORIES:Arts & Gallery
-END:VEVENT
-BEGIN:VEVENT
 UID:75b42edf712ff62a9ee3@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Art Maui 2026 Juried Exhibition
@@ -61,7 +30,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:f4a07395c33eb3e4685f@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20261215T193000
 SUMMARY:JAKE SHIMABUKURO'S Holidays in Hawaiʻi
 DESCRIPTION:JAKE SHIMABUKURO'S Holidays in Hawaiʻi  https://alohacalenda
@@ -76,7 +45,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:d43778f84b8194b2dd89-opens@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Keiki Craft & Storytime — opens
@@ -93,7 +62,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:d43778f84b8194b2dd89-closes@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Keiki Craft & Storytime — closes (last day)
@@ -110,7 +79,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:8c24b62a05b86fbec9c0@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20261218T193000
 SUMMARY:Anthony Pfluke
 DESCRIPTION:ANTHONY PFLUKE  https://alohacalendar.com/events/anthony-pflu
@@ -123,7 +92,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:b449f930c2bc5263b84b@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20261219T190000
 SUMMARY:Hālau Nā Lei Kaumaka o Uka presents HĀNAU KE ALIʻI\, A King i
  s Born
@@ -140,7 +109,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:0a2a83ea6ddc5fa5556a@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20261220T190000
 SUMMARY:Magic in Paradise
 DESCRIPTION:Prepare to be dazzled by world-class entertainer and expert i
@@ -154,7 +123,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:07e32f7f3a3045a6d6e0@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20270109T193000
 SUMMARY:Couplet: Honey Honey Moon Moon
 DESCRIPTION:A hilarious musical comedy telling of a honeymoon fighting of
@@ -168,7 +137,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:0f3146381401c704f102@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20270110T150000
 SUMMARY:MAUI POPS ORCHESTRA - Modern Broadway
 DESCRIPTION:MAUI POPS ORCHESTRA - Modern Broadway  https://alohacalendar.
@@ -181,7 +150,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:79cf6854b81d8978bc76@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20270111T180000
 SUMMARY:Scriptless in Seattle
 DESCRIPTION:Scriptless in Seattle is a fast-paced comedy improv show wher
@@ -196,7 +165,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:2883c5ad8102af1b73f2@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:2027 Annual Juried Exhibition
@@ -212,7 +181,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:41453a17bd73c364f686@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20270122T193000
 SUMMARY:Big Bad Voodoo Daddy
 DESCRIPTION:BIG BAD VOODOO DADDY  https://alohacalendar.com/events/big-ba
@@ -224,8 +193,20 @@ URL:https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
+UID:a6073bb19da202297718@hawaii-arts-calendar
+DTSTAMP:20261214T005431Z
+DTSTART;TZID=Pacific/Honolulu:20270205T190000
+SUMMARY:Jimmy O. Yang
+DESCRIPTION:JIMMY O. YANG  https://alohacalendar.com/events/jimmy-o-yang 
+  https://mauiarts.org/show-details/jimmy-o-yang  Sources: AlohaCalendar 
+ https://alohacalendar.com/events/jimmy-o-yang
+LOCATION:Maui Arts & Cultural Center (Maui)
+URL:https://alohacalendar.com/events/jimmy-o-yang
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:3d4c03fd11089a25e885@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20270205T190000
 SUMMARY:Jimmy O. Yang: Has No Friends Tour - Ages 18+
 DESCRIPTION:  https://alohacalendar.com/events/jimmy-o-yang-has-no-friend
@@ -239,7 +220,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:257097e940e3d84274b5@hawaii-arts-calendar
-DTSTAMP:20261213T011101Z
+DTSTAMP:20261214T005431Z
 DTSTART;TZID=Pacific/Honolulu:20270227T163000
 SUMMARY:Art Affair 2027: Curious & Extraordinary\; Wonder Awaits
 DESCRIPTION:Inspire creativity. Support the Hui & the Arts in Maui County

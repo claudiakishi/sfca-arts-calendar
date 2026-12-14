@@ -1547,6 +1547,41 @@
    }
   },
   {
+   "id": 298793,
+   "url": "https://www.librarieshawaii.org/event/na-leo-lani-presents-a-christmas-show/",
+   "title": "Na Leo Lani Presents a Christmas Show",
+   "description": "<p><b>Please join us for an entertaining holiday performance by the ladies of the Na Leo Lani choir as they sing holiday favorites and fun family tunes</b>.</p>\n<p><i>Sponsored by the Friends of Hawaii Kai Library</i></p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible.  Advance requests 48 hours or more before the event are encouraged, but not required.  All programs are subject to change.  See a schedule of upcoming events on the </span><a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a><span>..</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-22 14:00:00",
+   "end_date": "2026-12-22 15:00:00",
+   "utc_start_date": "2026-12-23 00:00:00",
+   "utc_end_date": "2026-12-23 01:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i Kai",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-kai-public-library/"
+   }
+  },
+  {
    "id": 296288,
    "url": "https://www.librarieshawaii.org/event/tuesday-chess-club-6/",
    "title": "Tuesday Chess Club",

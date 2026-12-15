@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2b3d9f0a05ca4ba17511@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261218T173000
 DTEND;TZID=Pacific/Honolulu:20261218T213000
 SUMMARY:Island Pulse
@@ -31,7 +31,7 @@ CATEGORIES:Capitol Modern
 END:VEVENT
 BEGIN:VEVENT
 UID:614f796fa8502027ea68@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261219T100000
 DTEND;TZID=Pacific/Honolulu:20261219T153000
 SUMMARY:Forces of Resilience
@@ -45,24 +45,8 @@ URL:https://www.capitolmodern.org/events/forces-of-resilience
 CATEGORIES:Capitol Modern
 END:VEVENT
 BEGIN:VEVENT
-UID:45fd4dfdf8156fd9a9b2@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
-DTSTART;TZID=Pacific/Honolulu:20261214T130000
-DTEND;TZID=Pacific/Honolulu:20261214T143000
-SUMMARY:Writing Circle
-DESCRIPTION:Join us for a new self-guided writing circle that will be on 
- every other Monday from 1-2:30 PM. This is a small circle that is a safe
-  place to practice your writing skills\, learn from others\, and share y
- our own work\, thoughts\, and dreams.  https://www.librarieshawaii.org/e
- vent/writing-circle-6-5-8/  Sources: Libraries https://www.librarieshawa
- ii.org/event/writing-circle-6-5-8/
-LOCATION:Waiʻanae Public Library (O‘ahu)
-URL:https://www.librarieshawaii.org/event/writing-circle-6-5-8/
-CATEGORIES:Library programs
-END:VEVENT
-BEGIN:VEVENT
 UID:af6ebc1cf660107458c9@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261216T110000
 DTEND;TZID=Pacific/Honolulu:20261216T113000
 SUMMARY:Christmas Sing-Along
@@ -77,7 +61,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:488c06ea77ba8ffd9a2a@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261217T100000
 DTEND;TZID=Pacific/Honolulu:20261217T120000
 SUMMARY:Lei making-Wili style
@@ -94,29 +78,8 @@ URL:https://www.librarieshawaii.org/event/lei-making-wili-style/
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
-UID:1ad0b9b3fe068b501077@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
-DTSTART;TZID=Pacific/Honolulu:20261217T100000
-DTEND;TZID=Pacific/Honolulu:20261217T110000
-SUMMARY:ʻŌlelo Hawaiʻi for Kūpuna with Kumu Gigi and La’a of Ke Ola
-  Mamo
-DESCRIPTION:Join us on the FIRST and THIRD Thursdays for Kūpuna Hour as 
- we partner with Ke Ola Mamo to provide ʻŌlelo Hawaiʻi: Hawaiian Langu
- age lessons and other Hawaiian cultural activities led by Kumu Gigi “V
- irginia” Takaki and her daughter La’amea. ————————
- — “Aloha Mai Kakou O ʻAnakē Gigi keia\, Hula\, ‘Ōlelo\, ‘Oli\
- , Himeni (Mele)” Aunty Gigi is a musical force to be reckoned with\, s
- pecializing in…  https://www.librarieshawaii.org/event/ke-ola-mamo-kah
- uku-2026-2026-07-02-2/2026-12-17/  Sources: Libraries https://www.librar
- ieshawaii.org/event/ke-ola-mamo-kahuku-2026-2026-07-02-2/2026-12-17/
-LOCATION:Kahuku Public Library (O‘ahu)
-URL:https://www.librarieshawaii.org/event/ke-ola-mamo-kahuku-2026-2026-07
- -02-2/2026-12-17/
-CATEGORIES:Library programs
-END:VEVENT
-BEGIN:VEVENT
 UID:9c306bd4109939380928@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261217T163000
 DTEND;TZID=Pacific/Honolulu:20261217T183000
 SUMMARY:Hawaiian Steel Guitar – Demonstrations and Lessons
@@ -134,7 +97,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:aaebf481ece653d8a334@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261217T180000
 DTEND;TZID=Pacific/Honolulu:20261217T190000
 SUMMARY:Mele Mai Paki Lima Community Handbell Ensemble
@@ -152,7 +115,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:c76bc866763f03dccde6@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261219T120000
 DTEND;TZID=Pacific/Honolulu:20261219T140000
 SUMMARY:K-pop Swap (Holiday Vers.)
@@ -170,7 +133,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:36bd8461c7656d835200@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261219T120000
 DTEND;TZID=Pacific/Honolulu:20261219T133000
 SUMMARY:Love Came Down At Christmas Featuring Voices of Aloha Community C
@@ -190,7 +153,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:a2c6e749b4719a74ee4e@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261220T140000
 DTEND;TZID=Pacific/Honolulu:20261220T144500
 SUMMARY:The Magic of Christmas Concert with the Ladies of Na Leo Lani Cho
@@ -211,7 +174,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:8d58635908b412630088@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261222T140000
 DTEND;TZID=Pacific/Honolulu:20261222T150000
 SUMMARY:Na Leo Lani Presents a Christmas Show
@@ -228,7 +191,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:ae1a7b6f1e1a28323dae@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261223T103000
 DTEND;TZID=Pacific/Honolulu:20261223T110000
 SUMMARY:Holiday Sing-Along
@@ -246,7 +209,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:0a75c3d2935d749803d2@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261223T130000
 DTEND;TZID=Pacific/Honolulu:20261223T150000
 SUMMARY:Holiday Magic & Melodies
@@ -264,7 +227,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:2a7cea7883dfc969e92c@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261228T130000
 DTEND;TZID=Pacific/Honolulu:20261228T143000
 SUMMARY:Writing Circle
@@ -280,7 +243,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:be341d65a86dce88a674@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261231T163000
 DTEND;TZID=Pacific/Honolulu:20261231T183000
 SUMMARY:Hawaiian Steel Guitar – Demonstrations and Lessons
@@ -298,7 +261,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:6bc79b23a5dec9c37209@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270104T150000
 DTEND;TZID=Pacific/Honolulu:20270104T160000
 SUMMARY:Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library
@@ -319,7 +282,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:848a26bb318b748eaa38@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270107T163000
 DTEND;TZID=Pacific/Honolulu:20270107T183000
 SUMMARY:Hawaiian Steel Guitar – Demonstrations and Lessons
@@ -337,7 +300,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:1f13c76de7c7ccc8355f@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270108T133000
 DTEND;TZID=Pacific/Honolulu:20270108T143000
 SUMMARY:Book Club – Wayfinder by Adam Johnson
@@ -357,7 +320,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:32cd3a878089b952c579@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270109T093000
 DTEND;TZID=Pacific/Honolulu:20270109T123000
 SUMMARY:Chinese Folk Dance Class 中國民族舞蹈
@@ -377,7 +340,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:6873d0d081233f6c9150@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270111T120000
 DTEND;TZID=Pacific/Honolulu:20270111T133000
 SUMMARY:Writing Circle
@@ -393,7 +356,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:4eb7a3b9c26f63cdc15b@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270111T150000
 DTEND;TZID=Pacific/Honolulu:20270111T160000
 SUMMARY:Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library
@@ -414,7 +377,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:61274d4b5de3b08e8c6a@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270114T163000
 DTEND;TZID=Pacific/Honolulu:20270114T183000
 SUMMARY:Hawaiian Steel Guitar – Demonstrations and Lessons
@@ -432,7 +395,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:7b613b66a96f353b8919@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270118T150000
 DTEND;TZID=Pacific/Honolulu:20270118T160000
 SUMMARY:Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library
@@ -453,7 +416,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:a92450ef23d7ff0e6d15@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270121T163000
 DTEND;TZID=Pacific/Honolulu:20270121T183000
 SUMMARY:Hawaiian Steel Guitar – Demonstrations and Lessons
@@ -471,7 +434,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:010bbb8f735bef5afd92@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270125T120000
 DTEND;TZID=Pacific/Honolulu:20270125T133000
 SUMMARY:Writing Circle
@@ -487,7 +450,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:b4b6f5625d5d90f5fd1a@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270125T150000
 DTEND;TZID=Pacific/Honolulu:20270125T160000
 SUMMARY:Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library
@@ -508,7 +471,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:4e2f085c435232342ad5@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270128T163000
 DTEND;TZID=Pacific/Honolulu:20270128T183000
 SUMMARY:Hawaiian Steel Guitar – Demonstrations and Lessons
@@ -526,7 +489,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:1044fba577de19c601ec@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270201T150000
 DTEND;TZID=Pacific/Honolulu:20270201T160000
 SUMMARY:Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library
@@ -547,7 +510,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:9639e0763824784c28b1@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270208T120000
 DTEND;TZID=Pacific/Honolulu:20270208T133000
 SUMMARY:Writing Circle
@@ -563,7 +526,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:2517b27e39a7afb2bc74@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270208T150000
 DTEND;TZID=Pacific/Honolulu:20270208T160000
 SUMMARY:Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library
@@ -584,7 +547,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:374474c1d3f8afa49507@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270215T150000
 DTEND;TZID=Pacific/Honolulu:20270215T160000
 SUMMARY:Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library
@@ -605,7 +568,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:648a7eae54503a3c6cbe@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270222T120000
 DTEND;TZID=Pacific/Honolulu:20270222T133000
 SUMMARY:Writing Circle
@@ -621,7 +584,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:07e6592871380d683011@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270222T150000
 DTEND;TZID=Pacific/Honolulu:20270222T160000
 SUMMARY:Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library
@@ -642,7 +605,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:dd8871aba5c19a5dbe1f-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20250314
 DTEND;VALUE=DATE:20250315
 SUMMARY:Wayfinders — opens
@@ -661,7 +624,7 @@ CATEGORIES:Exhibit
 END:VEVENT
 BEGIN:VEVENT
 UID:dd8871aba5c19a5dbe1f-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Wayfinders — closes (last day)
@@ -680,7 +643,7 @@ CATEGORIES:Exhibit
 END:VEVENT
 BEGIN:VEVENT
 UID:9e92cf9103151098e462-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
 SUMMARY:Divine Disruption: The Art of Tsherin Sherpa — opens
@@ -700,7 +663,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:9e92cf9103151098e462-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Divine Disruption: The Art of Tsherin Sherpa — closes (last day
@@ -721,7 +684,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:a226bdbeb0c016b22e00-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:E Mālama i ke Kai: Hawaiʻi Sea Grant's Youth Ocean Art Exhibit 
@@ -749,7 +712,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:a226bdbeb0c016b22e00-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:E Mālama i ke Kai: Hawaiʻi Sea Grant's Youth Ocean Art Exhibit 
@@ -777,7 +740,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:3f07d635101c36d8add7-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:Island Pulse at Capitol Modern (Every 3rd Friday of the month) 
@@ -801,7 +764,7 @@ CATEGORIES:Music
 END:VEVENT
 BEGIN:VEVENT
 UID:3f07d635101c36d8add7-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Island Pulse at Capitol Modern (Every 3rd Friday of the month) 
@@ -825,7 +788,7 @@ CATEGORIES:Music
 END:VEVENT
 BEGIN:VEVENT
 UID:c0ead1574dc70d64048a-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Imagined Flora: Ralph Iwamoto’s Surrealist Beginnings — opens
@@ -846,7 +809,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:c0ead1574dc70d64048a-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Imagined Flora: Ralph Iwamoto’s Surrealist Beginnings — close
@@ -868,7 +831,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:6f66f4173e2b1993ba98-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Honor Thy Mother and Father: Depictions of Filial Piety in Japan 
@@ -890,7 +853,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:6f66f4173e2b1993ba98-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Honor Thy Mother and Father: Depictions of Filial Piety in Japan 
@@ -912,7 +875,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:a11a813a22a493921d67-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Vital Connections: Art & the Brain — opens
@@ -936,7 +899,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:a11a813a22a493921d67-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Vital Connections: Art & the Brain — closes (last day)
@@ -960,7 +923,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:f8f2e49619c1459900ad-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Ocean of Peace Exhibition — opens
@@ -982,7 +945,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:f8f2e49619c1459900ad-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Ocean of Peace Exhibition — closes (last day)
@@ -1004,7 +967,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:dd05617a212143f4b5f6-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:Fellow Travelers: Joseph E. Yoakum & Ray Yoshida — opens
@@ -1028,7 +991,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:dd05617a212143f4b5f6-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Fellow Travelers: Joseph E. Yoakum & Ray Yoshida — closes (last
@@ -1053,7 +1016,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:92aa7e0ae2c79656b071-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Holiday Happenings 2026 on Oahu — opens
@@ -1077,7 +1040,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:92aa7e0ae2c79656b071-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Holiday Happenings 2026 on Oahu — closes (last day)
@@ -1101,7 +1064,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:4d9e0fb175b5b3adab71-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Artists of Hawaiʻi Biennial 2026 — opens
@@ -1119,7 +1082,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:4d9e0fb175b5b3adab71-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Artists of Hawaiʻi Biennial 2026 — closes (last day)
@@ -1137,7 +1100,7 @@ CATEGORIES:Art Exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:3993bae7e00d889f951e-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Kapolei City Lights 2026 - Paniolo Nights & Holiday Lights — op
@@ -1159,7 +1122,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:3993bae7e00d889f951e-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Kapolei City Lights 2026 - Paniolo Nights & Holiday Lights — cl
@@ -1181,7 +1144,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fb1221a6d6bb5f6e0e-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Moolelo Christmas Spectacular 2026 — opens
@@ -1202,7 +1165,7 @@ CATEGORIES:Theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fb1221a6d6bb5f6e0e-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Moolelo Christmas Spectacular 2026 — closes (last day)
@@ -1223,7 +1186,7 @@ CATEGORIES:Theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:ce7b3ae439b85860345f-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Honolulu City Lights 2026 Christmas Trees & Wreaths Display “Ch
@@ -1243,7 +1206,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:ce7b3ae439b85860345f-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Honolulu City Lights 2026 Christmas Trees & Wreaths Display “Ch
@@ -1263,7 +1226,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:802f9cc2a72217914905@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261215T133000
 DTEND;TZID=Pacific/Honolulu:20261215T140000
 SUMMARY:Santa Claus Story Time at Waimanalo Public Library
@@ -1281,7 +1244,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:61a379a6f460af221f88@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261216T193000
 DTEND;TZID=Pacific/Honolulu:20261216T213000
 SUMMARY:HSO presents Hapa Holiday Extravaganza
@@ -1302,7 +1265,7 @@ CATEGORIES:Music
 END:VEVENT
 BEGIN:VEVENT
 UID:ed7bbf338525e56ce79b@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261219T160000
 DTEND;TZID=Pacific/Honolulu:20261219T190000
 SUMMARY:Hawaii Kai Festival of Lights Christmas Boat Parade 2026
@@ -1322,7 +1285,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:2f37d4110745d976b7a2@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261219T170000
 DTEND;TZID=Pacific/Honolulu:20261219T210000
 SUMMARY:Whitmore Christmas Village & Christmas Convey
@@ -1343,7 +1306,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:b19fedbd5029b4eda686@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261219T183000
 DTEND;TZID=Pacific/Honolulu:20261219T200000
 SUMMARY:Salt Lake Moanalua Christmas Parade
@@ -1360,7 +1323,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:1e08dd663e7aa75c3876@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261219T190000
 DTEND;TZID=Pacific/Honolulu:20261219T210000
 SUMMARY:HSO presents Elf in Concert
@@ -1383,7 +1346,7 @@ CATEGORIES:Music
 END:VEVENT
 BEGIN:VEVENT
 UID:fd133f5f553e35581bbb@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261219T190000
 DTEND;TZID=Pacific/Honolulu:20261219T210000
 SUMMARY:Kalani Peʻa’s 5th Annual Hawaiian Christmas Show
@@ -1405,7 +1368,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:e19481111ba42d17d6b5@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261220T140000
 DTEND;TZID=Pacific/Honolulu:20261220T160000
 SUMMARY:HSO presents Elf in Concert
@@ -1425,7 +1388,7 @@ CATEGORIES:Music
 END:VEVENT
 BEGIN:VEVENT
 UID:7ad3870b9fa84833a8e0@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261220T140000
 DTEND;TZID=Pacific/Honolulu:20261220T150000
 SUMMARY:Olomana Christmas Parade
@@ -1442,7 +1405,7 @@ CATEGORIES:Holidays
 END:VEVENT
 BEGIN:VEVENT
 UID:9978649cc63c8bf862d8@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270110T140000
 DTEND;TZID=Pacific/Honolulu:20270110T153000
 SUMMARY:Honolulu Theatre for Youth presents Tales of the Sun & Moon
@@ -1462,7 +1425,7 @@ CATEGORIES:Theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:63e51268d2114c5f58d5-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:All Buss Up in a HI State: A Trilogy of Hawaiʻi Plays — opens
@@ -1487,7 +1450,7 @@ CATEGORIES:Theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:63e51268d2114c5f58d5-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:All Buss Up in a HI State: A Trilogy of Hawaiʻi Plays — closes
@@ -1513,7 +1476,7 @@ CATEGORIES:Theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:ef0f74bc25cfb8aa9e7e-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Purpose — opens
@@ -1535,7 +1498,7 @@ CATEGORIES:Theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:ef0f74bc25cfb8aa9e7e-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Purpose — closes (last day)
@@ -1557,7 +1520,7 @@ CATEGORIES:Theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:1cd571f82973fb826984@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270123T103000
 DTEND;TZID=Pacific/Honolulu:20270123T120000
 SUMMARY:Honolulu Theatre for Youth presents Listen
@@ -1579,7 +1542,7 @@ CATEGORIES:Theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:3726bff669c90a8802a1@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270220T190000
 DTEND;TZID=Pacific/Honolulu:20270220T203000
 SUMMARY:Honolulu Theatre for Youth presents Heart Strings
@@ -1598,77 +1561,77 @@ URL:https://www.thecreativecity.org/events/3cnn42tkmx3t7ar-cjdg2-zblyy-x6
 CATEGORIES:Theatre
 END:VEVENT
 BEGIN:VEVENT
-UID:5e506c73957211a829a3-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:54f7731c959e43e878cc-opens@hawaii-arts-calendar
+DTSTAMP:20261215T063844Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:HUKI: Canoe Show at Polynesian Cultural Center — opens
-DESCRIPTION:Runs 10 dates\, December 14 – 26\, 2026. One-of-a-kind cano
+DESCRIPTION:Runs 10 dates\, December 15 – 28\, 2026. One-of-a-kind cano
  e performance on the lagoon featuring live musicians and native performe
  rs telling stories from Pacifi  https://alohacalendar.com/events/huki-ca
- noe-show-at-polynesian-cultural-center-2026-12-14  https://www.polynesia
+ noe-show-at-polynesian-cultural-center-2026-12-15  https://www.polynesia
  .com/packages  Sources: AlohaCalendar https://alohacalendar.com/events/h
- uki-canoe-show-at-polynesian-cultural-center-2026-12-14
+ uki-canoe-show-at-polynesian-cultural-center-2026-12-15
 LOCATION:Polynesian Cultural Center (Oahu)
 URL:https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultur
- al-center-2026-12-14
+ al-center-2026-12-15
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
-UID:5e506c73957211a829a3-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+UID:54f7731c959e43e878cc-closes@hawaii-arts-calendar
+DTSTAMP:20261215T063844Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 SUMMARY:HUKI: Canoe Show at Polynesian Cultural Center — closes (last d
  ay)
-DESCRIPTION:Runs 10 dates\, December 14 – 26\, 2026. One-of-a-kind cano
+DESCRIPTION:Runs 10 dates\, December 15 – 28\, 2026. One-of-a-kind cano
  e performance on the lagoon featuring live musicians and native performe
  rs telling stories from Pacifi  https://alohacalendar.com/events/huki-ca
- noe-show-at-polynesian-cultural-center-2026-12-14  https://www.polynesia
+ noe-show-at-polynesian-cultural-center-2026-12-15  https://www.polynesia
  .com/packages  Sources: AlohaCalendar https://alohacalendar.com/events/h
- uki-canoe-show-at-polynesian-cultural-center-2026-12-14
+ uki-canoe-show-at-polynesian-cultural-center-2026-12-15
 LOCATION:Polynesian Cultural Center (Oahu)
 URL:https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultur
- al-center-2026-12-14
+ al-center-2026-12-15
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
-UID:a61273a6477118b03f2e-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:55d1aa7679be220cf8f8-opens@hawaii-arts-calendar
+DTSTAMP:20261215T063844Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:HA: Breath of Life Evening Show — opens
-DESCRIPTION:Runs 10 dates\, December 14 – 26\, 2026. Action-packed even
+DESCRIPTION:Runs 10 dates\, December 15 – 28\, 2026. Action-packed even
  ing show featuring over 100 Polynesian performers in a story of passion 
  ignited by fire\, song\, and dan  https://alohacalendar.com/events/ha-br
- eath-of-life-evening-show-2026-12-14  https://www.polynesia.com/packages
+ eath-of-life-evening-show-2026-12-15  https://www.polynesia.com/packages
    Sources: AlohaCalendar https://alohacalendar.com/events/ha-breath-of-l
- ife-evening-show-2026-12-14
+ ife-evening-show-2026-12-15
 LOCATION:Polynesian Cultural Center (Oahu)
 URL:https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-
- 12-14
+ 12-15
 CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
-UID:a61273a6477118b03f2e-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+UID:55d1aa7679be220cf8f8-closes@hawaii-arts-calendar
+DTSTAMP:20261215T063844Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 SUMMARY:HA: Breath of Life Evening Show — closes (last day)
-DESCRIPTION:Runs 10 dates\, December 14 – 26\, 2026. Action-packed even
+DESCRIPTION:Runs 10 dates\, December 15 – 28\, 2026. Action-packed even
  ing show featuring over 100 Polynesian performers in a story of passion 
  ignited by fire\, song\, and dan  https://alohacalendar.com/events/ha-br
- eath-of-life-evening-show-2026-12-14  https://www.polynesia.com/packages
+ eath-of-life-evening-show-2026-12-15  https://www.polynesia.com/packages
    Sources: AlohaCalendar https://alohacalendar.com/events/ha-breath-of-l
- ife-evening-show-2026-12-14
+ ife-evening-show-2026-12-15
 LOCATION:Polynesian Cultural Center (Oahu)
 URL:https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-
- 12-14
+ 12-15
 CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:051817f42d6ab156cdc2-opens@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Cirque du Soleil: Auana — opens
@@ -1684,7 +1647,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:051817f42d6ab156cdc2-closes@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Cirque du Soleil: Auana — closes (last day)
@@ -1700,7 +1663,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:9dff10db5c6337ec6799@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261218T181500
 DTEND;TZID=Pacific/Honolulu:20261218T191500
 SUMMARY:The Stars Tonight: Trivia Dome
@@ -1715,7 +1678,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:d43f08c1a2bb76c5892c@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261218T190000
 DTEND;TZID=Pacific/Honolulu:20261218T210000
 SUMMARY:Friday Night Funny - Tipsy Pig II - DEC 18th
@@ -1732,7 +1695,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:42580b84c42d36847029@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261219T100000
 DTEND;TZID=Pacific/Honolulu:20261219T110000
 SUMMARY:E Ō\, E Ka Wahine
@@ -1747,7 +1710,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:135e25aa02f677c1586a@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261227T140000
 SUMMARY:Rocky Mountain High Experience® — A John Denver Christmas
 DESCRIPTION:Step into the spirit of the season with Rocky Mountain High E
@@ -1764,7 +1727,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:c21cca363d327159c092@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261229T173000
 DTEND;TZID=Pacific/Honolulu:20261229T183000
 SUMMARY:T. REX: Extended Cut Screenings
@@ -1780,8 +1743,21 @@ URL:https://alohacalendar.com/events/t-rex-extended-cut-screenings-2026-1
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
+UID:e37e81e31844911cd048@hawaii-arts-calendar
+DTSTAMP:20261215T063844Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Buy
+DESCRIPTION:  https://alohacalendar.com/events/buy  https://hawaiitheatre
+ .my.salesforce-sites.com/ticket/#/instances/a0FUl00000CtiMTMAZ  Sources:
+  AlohaCalendar https://alohacalendar.com/events/buy
+LOCATION:Hawaii Theatre Center (Oahu)
+URL:https://alohacalendar.com/events/buy
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:2f70ca9aefae9e786055@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20261231T190000
 SUMMARY:Dark Side of the Beach Nye
 DESCRIPTION:Dark side of the Beach brings together some of Hawaii’s mos
@@ -1796,7 +1772,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:cb93840563cac2189e3d@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270103
 SUMMARY:Hasan Hates Ronny | Ronny Hates Hasan
@@ -1812,7 +1788,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:0a08d0962c238d9f7f0e@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270101T190000
 DTEND;TZID=Pacific/Honolulu:20270101T213000
 SUMMARY:Friday Night Funny - Tipsy Pig II - JAN 1st
@@ -1829,7 +1805,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:dced7de5b40e22775939@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270105T113000
 SUMMARY:Kupuna Movie Mornings – “BREAKFAST AT TIFFANY’S” (1961)
 DESCRIPTION:Film Screening: Breakfast at Tiffany’s (1961) Step into the
@@ -1846,7 +1822,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:6d31c9db1dbdc09e6b99@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270109T193000
 SUMMARY:77th ANNUAL NARCISSUS QUEEN PAGEANT – 2027
 DESCRIPTION:The Chinese Chamber of Commerce of Hawai‘i proudly presents
@@ -1862,7 +1838,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:90252a73dce06ce22b04@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270110T160000
 SUMMARY:Beethoven's Ode to Joy
 DESCRIPTION:The Hawaiʻi Symphony Orchestra performs Beethoven's Ninth Sy
@@ -1877,7 +1853,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:3a7db4aee4635bcfa078@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270110T140000
 DTEND;TZID=Pacific/Honolulu:20270110T150000
 SUMMARY:Tales of the Sun and Moon
@@ -1892,7 +1868,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:5544175cbd32084201c2@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270115T190000
 SUMMARY:John Cameron Mitchell – Hedwig 25th Anniversary Movie Tour
 DESCRIPTION:Celebrate the 25th anniversary of the critically acclaimed\, 
@@ -1909,7 +1885,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:ac2f49444498298aa04f@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270121T190000
 DTEND;TZID=Pacific/Honolulu:20270121T203000
 SUMMARY:Not One Batu by Hannah Ii-Epstein
@@ -1925,7 +1901,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:6b660f04cbf82ada4e27@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Into the Woods
@@ -1941,7 +1917,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:cfcf2ac200ebb1a42ccd@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270122T190000
 DTEND;TZID=Pacific/Honolulu:20270122T210000
 SUMMARY:Pakalōlō Sweet by Hannah Ii-Epstein
@@ -1956,7 +1932,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:f7da770d4a53c97bd0eb@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270123T200000
 SUMMARY:Big Bad Voodoo Daddy
 DESCRIPTION:April\, 2026\, marks the 33 year anniversary of Big Bad Voodo
@@ -1971,7 +1947,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:fa93e3bd5e43a85a69d6@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270123T180000
 DTEND;TZID=Pacific/Honolulu:20270123T210000
 SUMMARY:The Dinner Detective Interactive Murder Mystery Show
@@ -1989,7 +1965,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:8d2a084c5601fdc3ac89@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270123T190000
 DTEND;TZID=Pacific/Honolulu:20270123T210000
 SUMMARY:Aloha Fry-Day by Hannah Ii-Epstein
@@ -2004,7 +1980,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:2112c4775bdb76b27a5c@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270124T150000
 SUMMARY:Rumpelstiltskin – Panto Live
 DESCRIPTION:Bring the whole family to experience the magic of a tradition
@@ -2019,7 +1995,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:cfe543d2010ae47d5c55@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270206T100000
 DTEND;TZID=Pacific/Honolulu:20270206T170000
 SUMMARY:Ka Makou Kōnane Invitational Tournament
@@ -2036,7 +2012,7 @@ CATEGORIES:Nightlife
 END:VEVENT
 BEGIN:VEVENT
 UID:f490e8f610427f6d9ead@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270211T193000
 SUMMARY:An Evening with David Sedaris
 DESCRIPTION:Presenting An Evening with David Sedaris\, author of the prev
@@ -2051,7 +2027,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:d8e2942fcfe5586f2dba@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270212T193000
 DTEND;TZID=Pacific/Honolulu:20270212T210000
 SUMMARY:Steve Hofstetter in Honolulu\, HI! (7:30 PM)
@@ -2067,7 +2043,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:3e970e2706a78fc1d4d8@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270214T150000
 SUMMARY:An Afternoon with David Sedaris
 DESCRIPTION:David Sedaris\, America's best-selling humorist and social sa
@@ -2082,7 +2058,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:760d548b7ec2738254c3@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:HOT - Tea
@@ -2096,7 +2072,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:cadf0ea56da12e2e020b@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270227T110000
 SUMMARY:Beyond the Music: Beloved Brahms
 DESCRIPTION:The Hawaiʻi Symphony Orchestra performs Beloved Brahms at th
@@ -2111,7 +2087,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:b04539a73e473d981d06@hawaii-arts-calendar
-DTSTAMP:20261214T005431Z
+DTSTAMP:20261215T063844Z
 DTSTART;TZID=Pacific/Honolulu:20270228T160000
 SUMMARY:Brahms & Destiny
 DESCRIPTION:The Hawaiʻi Symphony Orchestra performs Brahms & Destiny at 

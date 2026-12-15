@@ -1,37 +1,6 @@
 {
  "events": [
   {
-   "id": 267144,
-   "url": "https://www.librarieshawaii.org/event/writing-circle-6-5-8/",
-   "title": "Writing Circle",
-   "description": "<p>Join us for a new self-guided writing circle that will be on every other Monday from 1-2:30 PM.  This is a small circle that is a safe place to practice your writing skills, learn from others, and share your own work, thoughts, and dreams.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</p>\n<p>&nbsp;</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-14 13:00:00",
-   "end_date": "2026-12-14 14:30:00",
-   "utc_start_date": "2026-12-14 23:00:00",
-   "utc_end_date": "2026-12-15 00:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "writing",
-     "name": "Writing"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Waiʻanae",
-    "city": "Waiʻanae",
-    "url": "https://www.librarieshawaii.org/branch/waianae-public-library/"
-   }
-  },
-  {
    "id": 10035724,
    "url": "https://www.librarieshawaii.org/event/family-story-time-pahoa/2026-12-15/",
    "title": "Family Story Time",
@@ -688,62 +657,6 @@
     "venue": "Hawai‘i &#8211; Kealakekua",
     "city": "Kealakekua",
     "url": "https://www.librarieshawaii.org/branch/kealakekua-public-library/"
-   }
-  },
-  {
-   "id": 10046582,
-   "url": "https://www.librarieshawaii.org/event/ke-ola-mamo-kahuku-2026-2026-07-02-2/2026-12-17/",
-   "title": "ʻŌlelo Hawaiʻi for Kūpuna with Kumu Gigi and La&#8217;a of Ke Ola Mamo",
-   "description": "<p>Join us on the<strong> FIRST and THIRD Thursdays for</strong> Kūpuna Hour as we partner with Ke Ola Mamo to provide ʻŌlelo Hawaiʻi: Hawaiian Language lessons and other Hawaiian cultural activities led by <span>Kumu</span> Gigi &#8220;Virginia&#8221; Takaki and her daughter La&#8217;amea.</p>\n<p>&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;</p>\n<p><span>&#8220;Aloha Mai Kakou O ʻAnakē Gigi keia, Hula, ‘Ōlelo, ‘Oli, Himeni (Mele)&#8221;</span></p>\n<p><span>Aunty Gigi is a musical force to be reckoned with, specializing in Traditional Hawaiian, Polynesian and island contemporary music. When she’s not strumming her &#8216;ukulele, guitar, upright bass or electric bass, you’ll find her as a Traditional Hawaiian Cultural Practitioner for Ke Ola Mamo, a Non-Profit Health and Wellness Organization. Aunty Gigi has traveled the world sharing her music and makes it her mission to mentor the next generation in the music industry while sharing the Aloha Spirit wherever she goes.</span></p>\n<p>We look forward to seeing you there!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-17 10:00:00",
-   "end_date": "2026-12-17 11:00:00",
-   "utc_start_date": "2026-12-17 20:00:00",
-   "utc_end_date": "2026-12-17 21:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [
-    {
-     "slug": "olelo-hawaii",
-     "name": "'Olelo Hawai'i"
-    },
-    {
-     "slug": "ke-ola-mamo",
-     "name": "Ke Ola Mamo"
-    },
-    {
-     "slug": "kupuna",
-     "name": "Kupuna"
-    },
-    {
-     "slug": "mele",
-     "name": "Mele"
-    }
-   ],
-   "venue": {
-    "venue": "O‘ahu &#8211; Kahuku",
-    "city": "Kahuku",
-    "url": "https://www.librarieshawaii.org/branch/kahuku-public-and-school-library/"
    }
   },
   {

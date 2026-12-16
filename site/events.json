@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15 06:38 UTC",
+  "generated": "2026-12-16 04:18 UTC",
   "sources": [
     {
       "name": "SFCA",
@@ -19,22 +19,22 @@
     {
       "name": "Libraries",
       "status": "ok",
-      "detail": "43 arts/culture programs"
+      "detail": "41 arts/culture programs"
     },
     {
       "name": "Volcano Art Center",
       "status": "ok",
-      "detail": "2 upcoming events"
+      "detail": "4 upcoming events"
     },
     {
       "name": "The Creative City",
       "status": "ok",
-      "detail": "28 upcoming events"
+      "detail": "27 upcoming events"
     },
     {
       "name": "AlohaCalendar",
       "status": "ok",
-      "detail": "61 upcoming events"
+      "detail": "58 upcoming events"
     }
   ],
   "attribution": "Event information aggregated from the Hawaiʻi State Foundation on Culture and the Arts (SFCA), Capitol Modern: the Hawaiʻi State Art Museum, Hawaiʻi State Public Libraries, Volcano Art Center, The Creative City, and AlohaCalendar. Unofficial mirror; confirm details at the source.",
@@ -464,198 +464,6 @@
           "island": "oahu"
         },
         {
-          "title": "Silent Disco at the Library!",
-          "description": "Get ready to dance the night away with your friends in a unique and fun way! Featuring the sounds of local DJs , put on your headphones, tune in to the music, and groove to the beats in the stacks. This free in-person event is an inclusive, sensory-friendly experience. Join us for a silent dance party like no other! To participate you will need to provide a State ID that we will hold in exchange…",
-          "category": "Library programs",
-          "provider": "Libraries",
-          "sources": [
-            {
-              "name": "Libraries",
-              "url": "https://www.librarieshawaii.org/event/silent-disco-at-the-library/",
-              "label": "librarieshawaii.org"
-            }
-          ],
-          "venue": "Kailua-Kona Public Library (Hawai‘i)",
-          "date_start": "2026-12-15",
-          "date_end": "2026-12-15",
-          "date_display": "December 15, 2026",
-          "time_display": "5:00 PM - 7:00 PM HST",
-          "dt_start_utc": "2026-12-16T03:00:00Z",
-          "dt_end_utc": "2026-12-16T05:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (Hawaiʻi State Public Libraries)",
-              "href": "https://www.librarieshawaii.org/event/silent-disco-at-the-library/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "hspl|293382|2026-12-15",
-          "island": "hawaii-island"
-        },
-        {
-          "title": "Silent Disco: Teen Dance Marathon!",
-          "description": "Dance non-stop to win a retro-style Bluetooth/CD player FM radio! Optional dress code: N owhere to Wear It theme Mahalo nui to the Friends of the Libraries, Kona (F.O.L.K.) for sponsoring this special teen event!",
-          "category": "Library programs",
-          "provider": "Libraries",
-          "sources": [
-            {
-              "name": "Libraries",
-              "url": "https://www.librarieshawaii.org/event/teen-dance-marathon/",
-              "label": "librarieshawaii.org"
-            }
-          ],
-          "venue": "Kailua-Kona Public Library (Hawai‘i)",
-          "date_start": "2026-12-15",
-          "date_end": "2026-12-15",
-          "date_display": "December 15, 2026",
-          "time_display": "5:00 PM - 6:30 PM HST",
-          "dt_start_utc": "2026-12-16T03:00:00Z",
-          "dt_end_utc": "2026-12-16T04:30:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (Hawaiʻi State Public Libraries)",
-              "href": "https://www.librarieshawaii.org/event/teen-dance-marathon/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "hspl|297854|2026-12-15",
-          "island": "hawaii-island"
-        },
-        {
-          "title": "Santa Claus Story Time at Waimanalo Public Library",
-          "description": "Santa Claus is traveling throughout the islands and making special visits to several libraries! Join us for a cheerful 30-minute story time featuring festive holiday tales. Afterward, keiki and their families can meet Santa and take their own photos, so be sure to bring a camera to capture the moment. Each keiki will receive a fun holiday gift from Santa. This free program is recommended for…",
-          "category": "Holidays",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/k454t9ma7byzpg4",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Waimanalo Public & School Library",
-          "date_start": "2026-12-15",
-          "date_end": "2026-12-15",
-          "date_display": "December 15, 2026",
-          "time_display": "1:30 PM - 2:00 PM HST",
-          "dt_start_utc": "2026-12-15T23:30:00Z",
-          "dt_end_utc": "2026-12-16T00:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/k454t9ma7byzpg4"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|6931f048f5bb244c1e6c1069",
-          "island": "oahu"
-        },
-        {
-          "title": "HUKI: Canoe Show at Polynesian Cultural Center",
-          "description": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
-          "category": "Family & Keiki",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-15",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Polynesian Cultural Center (Oahu)",
-          "date_start": "2026-12-15",
-          "date_end": "2026-12-28",
-          "date_display": "10 dates, December 15 – 28, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-15"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.polynesia.com/packages"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|huki-canoe-show-at-polynesian-cultural-center-2026-12-15",
-          "island": "oahu"
-        },
-        {
-          "title": "HA: Breath of Life Evening Show",
-          "description": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-          "category": "Cultural & Heritage",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-15",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Polynesian Cultural Center (Oahu)",
-          "date_start": "2026-12-15",
-          "date_end": "2026-12-28",
-          "date_display": "10 dates, December 15 – 28, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-15"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.polynesia.com/packages"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|ha-breath-of-life-evening-show-2026-12-15",
-          "island": "oahu"
-        },
-        {
-          "title": "JAKE SHIMABUKURO'S Holidays in Hawaiʻi",
-          "description": "JAKE SHIMABUKURO'S Holidays in Hawaiʻi",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/jake-shimabukuros-holidays-in-hawaii-2026-12-15",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Maui Arts & Cultural Center (Maui)",
-          "date_start": "2026-12-15",
-          "date_end": "2026-12-15",
-          "date_display": "December 15, 2026",
-          "time_display": "7:30 PM HST",
-          "dt_start_utc": "2026-12-16T05:30:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/jake-shimabukuros-holidays-in-hawaii-2026-12-15"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://mauiarts.org/show-details/jake-shimabukuros-holidays-in-hawaii_2026"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|jake-shimabukuros-holidays-in-hawaii-2026-12-15",
-          "island": "maui-county"
-        },
-        {
           "title": "Christmas Sing-Along",
           "description": "Celebrate the holidays with songs featuring Sing for Your Life volunteers . ​ ​ This program is open everyone. ​ Come out and sing! ​",
           "category": "Library programs",
@@ -934,6 +742,40 @@
           "island": "oahu"
         },
         {
+          "title": "HA: Breath of Life Evening Show",
+          "description": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+          "category": "Cultural & Heritage",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-17",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Polynesian Cultural Center (Oahu)",
+          "date_start": "2026-12-17",
+          "date_end": "2026-12-29",
+          "date_display": "10 dates, December 17 – 29, 2026",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-17"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.polynesia.com/packages"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|ha-breath-of-life-evening-show-2026-12-17",
+          "island": "oahu"
+        },
+        {
           "title": "Keiki Craft & Storytime",
           "description": "Join us at Hui No‘eau for a sweet morning of stories, creativity, and connection! Keiki Craft & Storytime invites our littlest artists and their grown-ups to…",
           "category": "Family & Keiki",
@@ -968,6 +810,40 @@
           "island": "maui-county"
         },
         {
+          "title": "HUKI: Canoe Show at Polynesian Cultural Center",
+          "description": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
+          "category": "Family & Keiki",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-17",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Polynesian Cultural Center (Oahu)",
+          "date_start": "2026-12-17",
+          "date_end": "2026-12-29",
+          "date_display": "10 dates, December 17 – 29, 2026",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-17"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.polynesia.com/packages"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|huki-canoe-show-at-polynesian-cultural-center-2026-12-17",
+          "island": "oahu"
+        },
+        {
           "title": "Island Pulse",
           "description": "Free, all-ages evening of island roots and reggae music. Museum galleries are open and the Art + Flea urban market will include local artists and food/beverage vendors.",
           "category": "Capitol Modern",
@@ -999,7 +875,7 @@
         },
         {
           "title": "Anthony Pfluke",
-          "description": "ANTHONY PFLUKE",
+          "description": "At the McCoy Studio Theater, Maui Arts & Cultural Center in Kahului, Friday, December 18, 2026, 7:30 PM. Tickets $37 to $67.",
           "category": "Arts & Gallery",
           "provider": "AlohaCalendar",
           "sources": [
@@ -1478,7 +1354,7 @@
         },
         {
           "title": "Hālau Nā Lei Kaumaka o Uka presents HĀNAU KE ALIʻI, A King is Born",
-          "description": "Hālau Nā Lei Kaumaka o Uka presents HĀNAU KE ALIʻI, A King is Born",
+          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Saturday, December 19, 2026, 7 PM. Tickets $61.",
           "category": "Arts & Gallery",
           "provider": "AlohaCalendar",
           "sources": [
@@ -1850,7 +1726,7 @@
         },
         {
           "title": "The Nutcracker Ballet",
-          "description": "West Hawai’i Dance Theatre lights up the holidays with a presentation of The Nutcracker.",
+          "description": "The Nutcracker at Kahilu Theatre in Waimea, Big Island, Wed Dec 23, 2026, 2 PM and 6 PM. Nearly 80 local dancers plus professional guests.",
           "category": "Family & Keiki",
           "provider": "AlohaCalendar",
           "sources": [
@@ -2008,40 +1884,6 @@
           ],
           "fallback_month": null,
           "uid_seed": "hspl|10046013|2026-12-31",
-          "island": "oahu"
-        },
-        {
-          "title": "Buy",
-          "description": "",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/buy",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Hawaii Theatre Center (Oahu)",
-          "date_start": "2026-12-31",
-          "date_end": "2026-12-31",
-          "date_display": "December 31, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/buy"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/instances/a0FUl00000CtiMTMAZ"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|buy",
           "island": "oahu"
         },
         {
@@ -2397,40 +2239,6 @@
           "island": "hawaii-island"
         },
         {
-          "title": "77th ANNUAL NARCISSUS QUEEN PAGEANT – 2027",
-          "description": "The Chinese Chamber of Commerce of Hawai‘i proudly presents the 77th Annual Narcissus Queen Pageant - an evening honoring tradition, cultural excellence,…",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/77th-annual-narcissus-queen-pageant-2027",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Hawaii Theatre Center (Oahu)",
-          "date_start": "2027-01-09",
-          "date_end": "2027-01-09",
-          "date_display": "January 9, 2027",
-          "time_display": "7:30 PM HST",
-          "dt_start_utc": "2027-01-10T05:30:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/77th-annual-narcissus-queen-pageant-2027"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000FI0P7MAL"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|77th-annual-narcissus-queen-pageant-2027",
-          "island": "oahu"
-        },
-        {
           "title": "Couplet: Honey Honey Moon Moon",
           "description": "A hilarious musical comedy telling of a honeymoon fighting off bed bugs, wildfires, and one very judgy couples therapist!",
           "category": "Concerts & Live Music",
@@ -2465,6 +2273,40 @@
           "island": "maui-county"
         },
         {
+          "title": "77th ANNUAL NARCISSUS QUEEN PAGEANT – 2027",
+          "description": "The Chinese Chamber of Commerce of Hawai‘i proudly presents the 77th Annual Narcissus Queen Pageant - an evening honoring tradition, cultural excellence,…",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/77th-annual-narcissus-queen-pageant-2027",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Hawaii Theatre Center (Oahu)",
+          "date_start": "2027-01-09",
+          "date_end": "2027-01-09",
+          "date_display": "January 9, 2027",
+          "time_display": "7:30 PM HST",
+          "dt_start_utc": "2027-01-10T05:30:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/77th-annual-narcissus-queen-pageant-2027"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000FI0P7MAL"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|77th-annual-narcissus-queen-pageant-2027",
+          "island": "oahu"
+        },
+        {
           "title": "Honolulu Theatre for Youth presents Tales of the Sun & Moon",
           "description": "By Reiko Ho No matter where or when you live, all people look at the same sun and the same moon and every culture has their own tale about the heavens. This epic steampunk adventure celebrates celestial myths and legends from Hawai‘i, China, and Korea, as well as astronomy and movement inspired by traditional Asian theatre forms. Returning to Tenney for a limited run before heading out on a…",
           "category": "Theatre",
@@ -2493,40 +2335,6 @@
           "fallback_month": null,
           "uid_seed": "tcc|6a988498d20e0872671c4a4f",
           "island": "oahu"
-        },
-        {
-          "title": "MAUI POPS ORCHESTRA - Modern Broadway",
-          "description": "MAUI POPS ORCHESTRA - Modern Broadway",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Maui Arts & Cultural Center (Maui)",
-          "date_start": "2027-01-10",
-          "date_end": "2027-01-10",
-          "date_display": "January 10, 2027",
-          "time_display": "3:00 PM HST",
-          "dt_start_utc": "2027-01-11T01:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://mauiarts.org/show-details/maui-pops-orchestra-modern-broadway-2027"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|maui-pops-orchestra-modern-broadway",
-          "island": "maui-county"
         },
         {
           "title": "Beethoven's Ode to Joy",
@@ -2561,6 +2369,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|beethovens-ode-to-joy",
           "island": "oahu"
+        },
+        {
+          "title": "MAUI POPS ORCHESTRA - Modern Broadway",
+          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Sunday, January 10, 2027, 3 PM. Tickets $37 to $80.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Maui Arts & Cultural Center (Maui)",
+          "date_start": "2027-01-10",
+          "date_end": "2027-01-10",
+          "date_display": "January 10, 2027",
+          "time_display": "3:00 PM HST",
+          "dt_start_utc": "2027-01-11T01:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://mauiarts.org/show-details/maui-pops-orchestra-modern-broadway-2027"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|maui-pops-orchestra-modern-broadway",
+          "island": "maui-county"
         },
         {
           "title": "Tales of the Sun and Moon",
@@ -2913,6 +2755,36 @@
           "island": "oahu"
         },
         {
+          "title": "Cyanotype Class with Joe Laceby",
+          "description": "Explore cyanotype as a creative photographic process with Joe Laceby on Wednesday’s, January 20th – February 10th, 4:30 – 6:15pm at VAC’s Niaulani Campus in Volcano Village.This hands-on photography class will introduce you to the basics of creating stunning blue-toned prints using light, chemistry, and your creativity. You’ll learn how to coat paper with liquid …",
+          "category": "Workshops",
+          "provider": "Volcano Art Center",
+          "sources": [
+            {
+              "name": "Volcano Art Center",
+              "url": "https://volcanoartcenter.org/cyanotype-class-with-joe-laceby/",
+              "label": "volcanoartcenter.org"
+            }
+          ],
+          "venue": "Volcano Art Center Niaulani Campus, Volcano Village",
+          "date_start": "2027-01-20",
+          "date_end": "2027-02-10",
+          "date_display": "January 20 – February 10",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (Volcano Art Center)",
+              "href": "https://volcanoartcenter.org/cyanotype-class-with-joe-laceby/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "vac|89593",
+          "island": "hawaii-island"
+        },
+        {
           "title": "Hawaiian Steel Guitar – Demonstrations and Lessons",
           "description": "Back by popular demand is Daniel Tremblay of HIMELE! Listen and learn from Daniel, as he teaches the history of Hawaiian Steel Guitars, and how to play. Lessons will take place in the Graphic novel nook, and instruments will be provided!",
           "category": "Library programs",
@@ -2941,36 +2813,6 @@
           "fallback_month": null,
           "uid_seed": "hspl|10046016|2027-01-21",
           "island": "oahu"
-        },
-        {
-          "title": "Zine Club",
-          "description": "Are you curious about zines? Zines (short for magazines) are DIY publications that anyone can create. They’re a fun way to share your creative ideas with the world, and are easy to reproduce for distribution using our library copier (copying costs will be covered during the event). Work on your ideas, bring a favorite zine to share, and browse our zine collection for inspiration. All supplies…",
-          "category": "Library programs",
-          "provider": "Libraries",
-          "sources": [
-            {
-              "name": "Libraries",
-              "url": "https://www.librarieshawaii.org/event/zine-club-honokaa/",
-              "label": "librarieshawaii.org"
-            }
-          ],
-          "venue": "Honoka‘a Public Library (Hawai‘i)",
-          "date_start": "2027-01-21",
-          "date_end": "2027-01-21",
-          "date_display": "January 21, 2027",
-          "time_display": "5:00 PM - 7:00 PM HST",
-          "dt_start_utc": "2027-01-22T03:00:00Z",
-          "dt_end_utc": "2027-01-22T05:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (Hawaiʻi State Public Libraries)",
-              "href": "https://www.librarieshawaii.org/event/zine-club-honokaa/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "hspl|296085|2027-01-21",
-          "island": "hawaii-island"
         },
         {
           "title": "All Buss Up in a HI State: A Trilogy of Hawaiʻi Plays",
@@ -3067,6 +2909,40 @@
           "island": "oahu"
         },
         {
+          "title": "Big Bad Voodoo Daddy",
+          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Friday, January 22, 2027, 7:30 PM. Tickets $27 to $137.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Maui Arts & Cultural Center (Maui)",
+          "date_start": "2027-01-22",
+          "date_end": "2027-01-22",
+          "date_display": "January 22, 2027",
+          "time_display": "7:30 PM HST",
+          "dt_start_utc": "2027-01-23T05:30:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://mauiarts.org/show-details/big-bad-voodoo-daddy-2027"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|big-bad-voodoo-daddy-2027-01-22",
+          "island": "maui-county"
+        },
+        {
           "title": "Into the Woods",
           "description": "Stephen Sondheim's musical weaves Cinderella, Little Red Riding Hood, Jack and the Beanstalk and Rapunzel into one story, then follows what happens after…",
           "category": "Arts & Gallery",
@@ -3101,40 +2977,6 @@
           "island": "oahu"
         },
         {
-          "title": "Big Bad Voodoo Daddy",
-          "description": "BIG BAD VOODOO DADDY",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Maui Arts & Cultural Center (Maui)",
-          "date_start": "2027-01-22",
-          "date_end": "2027-01-22",
-          "date_display": "January 22, 2027",
-          "time_display": "7:30 PM HST",
-          "dt_start_utc": "2027-01-23T05:30:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://mauiarts.org/show-details/big-bad-voodoo-daddy-2027"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|big-bad-voodoo-daddy-2027-01-22",
-          "island": "maui-county"
-        },
-        {
           "title": "Pakalōlō Sweet by Hannah Ii-Epstein",
           "description": "This prequel to Not One Batu follows Papa’s family",
           "category": "Concerts & Live Music",
@@ -3167,6 +3009,36 @@
           "fallback_month": null,
           "uid_seed": "aloha|pakall-sweet-by-hannah-ii-epstein",
           "island": "oahu"
+        },
+        {
+          "title": "Teen Reading Feast featuring ‘A Forgery of Fate’ (Part 2)",
+          "description": "Read what you like among fellow book lovers, then opt in for a discussion about each other’s reads. Enjoy a free café experience featuring baked goods, cocoa, and tea! Our recommended-but-not-required read is: A Forgery of Fate by Elizabeth Lim (Chapter 23-Epilogue). Pick up a copy at the Circulation Desk. This program is suitable for middle schoolers and high schoolers. Mahalo nui to the Friends…",
+          "category": "Library programs",
+          "provider": "Libraries",
+          "sources": [
+            {
+              "name": "Libraries",
+              "url": "https://www.librarieshawaii.org/event/teen-reading-feast-featuring-a-forgery-of-fate-part-2/",
+              "label": "librarieshawaii.org"
+            }
+          ],
+          "venue": "Kailua-Kona Public Library (Hawai‘i)",
+          "date_start": "2027-01-23",
+          "date_end": "2027-01-23",
+          "date_display": "January 23, 2027",
+          "time_display": "10:00 AM - 11:30 AM HST",
+          "dt_start_utc": "2027-01-23T20:00:00Z",
+          "dt_end_utc": "2027-01-23T21:30:00Z",
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (Hawaiʻi State Public Libraries)",
+              "href": "https://www.librarieshawaii.org/event/teen-reading-feast-featuring-a-forgery-of-fate-part-2/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "hspl|299038|2027-01-23",
+          "island": "hawaii-island"
         },
         {
           "title": "Honolulu Theatre for Youth presents Listen",
@@ -3505,7 +3377,7 @@
         },
         {
           "title": "Jimmy O. Yang",
-          "description": "JIMMY O. YANG",
+          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Friday, February 5, 2027, 7 PM. Tickets $59.50 to $90.50.",
           "category": "Arts & Gallery",
           "provider": "AlohaCalendar",
           "sources": [
@@ -3538,40 +3410,6 @@
           "island": "maui-county"
         },
         {
-          "title": "Jimmy O. Yang: Has No Friends Tour - Ages 18+",
-          "description": "",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/jimmy-o-yang-has-no-friends-tour-ages-18",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Castle Theater - HI (Maui)",
-          "date_start": "2027-02-05",
-          "date_end": "2027-02-05",
-          "date_display": "February 5, 2027",
-          "time_display": "7:00 PM HST",
-          "dt_start_utc": "2027-02-06T05:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/jimmy-o-yang-has-no-friends-tour-ages-18"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3q6"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|jimmy-o-yang-has-no-friends-tour-ages-18",
-          "island": "maui-county"
-        },
-        {
           "title": "34th Waimea Cherry Blossom Heritage Festival announces date, names festival art winner",
           "description": "Enjoy a ‘Cherry Blossom Snack’ and everything else blooming during the annual festival Feb. 6, 2027, featuri",
           "category": "Festivals",
@@ -3583,12 +3421,12 @@
               "label": "alohacalendar.com"
             }
           ],
-          "venue": null,
+          "venue": "Church Row Park (Big Island)",
           "date_start": "2027-02-06",
           "date_end": "2027-02-06",
           "date_display": "February 6, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
+          "time_display": "9:00 AM HST",
+          "dt_start_utc": "2027-02-06T19:00:00Z",
           "dt_end_utc": null,
           "recurring": false,
           "links": [
@@ -3599,7 +3437,7 @@
           ],
           "fallback_month": null,
           "uid_seed": "aloha|34th-waimea-cherry-blossom-heritage-festival-announces-date-names-festival-art-w",
-          "island": null
+          "island": "hawaii-island"
         },
         {
           "title": "Ka Makou Kōnane Invitational Tournament",
@@ -3892,40 +3730,6 @@
           "island": "hawaii-island"
         },
         {
-          "title": "An Afternoon with David Sedaris",
-          "description": "David Sedaris, America's best-selling humorist and social satirist, returns following publication of his most recent...",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/an-afternoon-with-david-sedaris",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "The Iao Theater (Oahu)",
-          "date_start": "2027-02-14",
-          "date_end": "2027-02-14",
-          "date_display": "February 14, 2027",
-          "time_display": "3:00 PM HST",
-          "dt_start_utc": "2027-02-15T01:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/an-afternoon-with-david-sedaris"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.ticketmaster.com/an-afternoon-with-david-sedaris-wailuku-hawaii-02-14-2027/event/0A006489CE73A774"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|an-afternoon-with-david-sedaris",
-          "island": "oahu"
-        },
-        {
           "title": "Valentine's Dinner & Dancing w/ Jesse Snyder",
           "description": "Celebrate Valentine’s Day with an intimate evening of dinner, dancing, and live jazz at Club Kahilu, featuring Nā Hōkū Hanohano Jazz Album of the Year…",
           "category": "Arts & Gallery",
@@ -3958,6 +3762,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|valentines-dinner-dancing-w-jesse-snyder",
           "island": "hawaii-island"
+        },
+        {
+          "title": "An Afternoon with David Sedaris",
+          "description": "David Sedaris, America's best-selling humorist and social satirist, returns following publication of his most recent...",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/an-afternoon-with-david-sedaris",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "The Iao Theater (Oahu)",
+          "date_start": "2027-02-14",
+          "date_end": "2027-02-14",
+          "date_display": "February 14, 2027",
+          "time_display": "3:00 PM HST",
+          "dt_start_utc": "2027-02-15T01:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/an-afternoon-with-david-sedaris"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.ticketmaster.com/an-afternoon-with-david-sedaris-wailuku-hawaii-02-14-2027/event/0A006489CE73A774"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|an-afternoon-with-david-sedaris",
+          "island": "oahu"
         },
         {
           "title": "Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library",
@@ -4055,7 +3893,7 @@
         },
         {
           "title": "MAUI POPS ORCHESTRA - Classical Mystery Tour",
-          "description": "MAUI POPS ORCHESTRA - Classical Mystery Tour",
+          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Sunday, February 21, 2027, 3 PM. Tickets $37 to $80.",
           "category": "Arts & Gallery",
           "provider": "AlohaCalendar",
           "sources": [
@@ -4311,6 +4149,42 @@
           ],
           "fallback_month": null,
           "uid_seed": "aloha|cristina-cazorla-dance-company-danzas-solemnes",
+          "island": "hawaii-island"
+        }
+      ]
+    },
+    {
+      "month": "2027-03",
+      "label": "March 2027",
+      "events": [
+        {
+          "title": "Glass Mosaic Class",
+          "description": "Create Your Own Glass Mosaic Masterpiece with Jody Bothe on Saturday, March 20th (10am -3pm) & Sunday, March 21st (10am – 11am), at VAC Niaulani Campus in Volcano Village (19-4074 OldVolcano Road). Discover the art of glass mosaic in this hands-on, creative workshop! Learn how to design, cut, and assemble colorful glass pieces into a …",
+          "category": "Workshops",
+          "provider": "Volcano Art Center",
+          "sources": [
+            {
+              "name": "Volcano Art Center",
+              "url": "https://volcanoartcenter.org/glass-mosaic-class/",
+              "label": "volcanoartcenter.org"
+            }
+          ],
+          "venue": "Volcano Art Center Niaulani Campus, Volcano Village",
+          "date_start": "2027-03-20",
+          "date_end": "2027-03-21",
+          "date_display": "March 20; March 21",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (Volcano Art Center)",
+              "href": "https://volcanoartcenter.org/glass-mosaic-class/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "vac|89590",
           "island": "hawaii-island"
         }
       ]

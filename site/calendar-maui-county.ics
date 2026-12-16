@@ -15,23 +15,8 @@ TZNAME:HST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f4a07395c33eb3e4685f@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
-DTSTART;TZID=Pacific/Honolulu:20261215T193000
-SUMMARY:JAKE SHIMABUKURO'S Holidays in Hawaiʻi
-DESCRIPTION:JAKE SHIMABUKURO'S Holidays in Hawaiʻi  https://alohacalenda
- r.com/events/jake-shimabukuros-holidays-in-hawaii-2026-12-15  https://ma
- uiarts.org/show-details/jake-shimabukuros-holidays-in-hawaii_2026  Sourc
- es: AlohaCalendar https://alohacalendar.com/events/jake-shimabukuros-hol
- idays-in-hawaii-2026-12-15
-LOCATION:Maui Arts & Cultural Center (Maui)
-URL:https://alohacalendar.com/events/jake-shimabukuros-holidays-in-hawaii
- -2026-12-15
-CATEGORIES:Arts & Gallery
-END:VEVENT
-BEGIN:VEVENT
 UID:d43778f84b8194b2dd89-opens@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Keiki Craft & Storytime — opens
@@ -48,7 +33,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:d43778f84b8194b2dd89-closes@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Keiki Craft & Storytime — closes (last day)
@@ -65,29 +50,31 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:8c24b62a05b86fbec9c0@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20261218T193000
 SUMMARY:Anthony Pfluke
-DESCRIPTION:ANTHONY PFLUKE  https://alohacalendar.com/events/anthony-pflu
- ke-2026-12-18  https://mauiarts.org/show-details/anthony-pfluke_dec2026 
-  Sources: AlohaCalendar https://alohacalendar.com/events/anthony-pfluke-
- 2026-12-18
+DESCRIPTION:At the McCoy Studio Theater\, Maui Arts & Cultural Center in 
+ Kahului\, Friday\, December 18\, 2026\, 7:30 PM. Tickets $37 to $67.  ht
+ tps://alohacalendar.com/events/anthony-pfluke-2026-12-18  https://mauiar
+ ts.org/show-details/anthony-pfluke_dec2026  Sources: AlohaCalendar https
+ ://alohacalendar.com/events/anthony-pfluke-2026-12-18
 LOCATION:Maui Arts & Cultural Center (Maui)
 URL:https://alohacalendar.com/events/anthony-pfluke-2026-12-18
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:b449f930c2bc5263b84b@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20261219T190000
 SUMMARY:Hālau Nā Lei Kaumaka o Uka presents HĀNAU KE ALIʻI\, A King i
  s Born
-DESCRIPTION:Hālau Nā Lei Kaumaka o Uka presents HĀNAU KE ALIʻI\, A Ki
- ng is Born  https://alohacalendar.com/events/halau-na-lei-kaumaka-o-uka-
- presents-hanau-ke-alii-a-king-is-born  https://mauiarts.org/show-details
- /halau-na-lei-kaumaka-o-uka-presents-hanau-ke-alii-a-king-is-born-2026  
- Sources: AlohaCalendar https://alohacalendar.com/events/halau-na-lei-kau
- maka-o-uka-presents-hanau-ke-alii-a-king-is-born
+DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
+ i\, Saturday\, December 19\, 2026\, 7 PM. Tickets $61.  https://alohacal
+ endar.com/events/halau-na-lei-kaumaka-o-uka-presents-hanau-ke-alii-a-kin
+ g-is-born  https://mauiarts.org/show-details/halau-na-lei-kaumaka-o-uka-
+ presents-hanau-ke-alii-a-king-is-born-2026  Sources: AlohaCalendar https
+ ://alohacalendar.com/events/halau-na-lei-kaumaka-o-uka-presents-hanau-ke
+ -alii-a-king-is-born
 LOCATION:Maui Arts & Cultural Center (Maui)
 URL:https://alohacalendar.com/events/halau-na-lei-kaumaka-o-uka-presents-
  hanau-ke-alii-a-king-is-born
@@ -95,7 +82,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:0a2a83ea6ddc5fa5556a@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20261220T190000
 SUMMARY:Magic in Paradise
 DESCRIPTION:Prepare to be dazzled by world-class entertainer and expert i
@@ -109,7 +96,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:07e32f7f3a3045a6d6e0@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20270109T193000
 SUMMARY:Couplet: Honey Honey Moon Moon
 DESCRIPTION:A hilarious musical comedy telling of a honeymoon fighting of
@@ -123,20 +110,22 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:0f3146381401c704f102@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20270110T150000
 SUMMARY:MAUI POPS ORCHESTRA - Modern Broadway
-DESCRIPTION:MAUI POPS ORCHESTRA - Modern Broadway  https://alohacalendar.
- com/events/maui-pops-orchestra-modern-broadway  https://mauiarts.org/sho
- w-details/maui-pops-orchestra-modern-broadway-2027  Sources: AlohaCalend
- ar https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway
+DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
+ i\, Sunday\, January 10\, 2027\, 3 PM. Tickets $37 to $80.  https://aloh
+ acalendar.com/events/maui-pops-orchestra-modern-broadway  https://mauiar
+ ts.org/show-details/maui-pops-orchestra-modern-broadway-2027  Sources: A
+ lohaCalendar https://alohacalendar.com/events/maui-pops-orchestra-modern
+ -broadway
 LOCATION:Maui Arts & Cultural Center (Maui)
 URL:https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:79cf6854b81d8978bc76@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20270111T180000
 SUMMARY:Scriptless in Seattle
 DESCRIPTION:Scriptless in Seattle is a fast-paced comedy improv show wher
@@ -151,7 +140,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:2883c5ad8102af1b73f2@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:2027 Annual Juried Exhibition
@@ -167,53 +156,43 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:41453a17bd73c364f686@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20270122T193000
 SUMMARY:Big Bad Voodoo Daddy
-DESCRIPTION:BIG BAD VOODOO DADDY  https://alohacalendar.com/events/big-ba
- d-voodoo-daddy-2027-01-22  https://mauiarts.org/show-details/big-bad-voo
- doo-daddy-2027  Sources: AlohaCalendar https://alohacalendar.com/events/
- big-bad-voodoo-daddy-2027-01-22
+DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
+ i\, Friday\, January 22\, 2027\, 7:30 PM. Tickets $27 to $137.  https://
+ alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22  https://mauiar
+ ts.org/show-details/big-bad-voodoo-daddy-2027  Sources: AlohaCalendar ht
+ tps://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22
 LOCATION:Maui Arts & Cultural Center (Maui)
 URL:https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:a6073bb19da202297718@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20270205T190000
 SUMMARY:Jimmy O. Yang
-DESCRIPTION:JIMMY O. YANG  https://alohacalendar.com/events/jimmy-o-yang 
-  https://mauiarts.org/show-details/jimmy-o-yang  Sources: AlohaCalendar 
- https://alohacalendar.com/events/jimmy-o-yang
+DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
+ i\, Friday\, February 5\, 2027\, 7 PM. Tickets $59.50 to $90.50.  https:
+ //alohacalendar.com/events/jimmy-o-yang  https://mauiarts.org/show-detai
+ ls/jimmy-o-yang  Sources: AlohaCalendar https://alohacalendar.com/events
+ /jimmy-o-yang
 LOCATION:Maui Arts & Cultural Center (Maui)
 URL:https://alohacalendar.com/events/jimmy-o-yang
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
-UID:3d4c03fd11089a25e885@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
-DTSTART;TZID=Pacific/Honolulu:20270205T190000
-SUMMARY:Jimmy O. Yang: Has No Friends Tour - Ages 18+
-DESCRIPTION:  https://alohacalendar.com/events/jimmy-o-yang-has-no-friend
- s-tour-ages-18  https://www.ticketmaster.com/event/Z7r9jZ1AAA3q6  Source
- s: AlohaCalendar https://alohacalendar.com/events/jimmy-o-yang-has-no-fr
- iends-tour-ages-18
-LOCATION:Castle Theater - HI (Maui)
-URL:https://alohacalendar.com/events/jimmy-o-yang-has-no-friends-tour-age
- s-18
-CATEGORIES:Arts & Gallery
-END:VEVENT
-BEGIN:VEVENT
 UID:92226fea5f2eed61a295@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20270221T150000
 SUMMARY:MAUI POPS ORCHESTRA - Classical Mystery Tour
-DESCRIPTION:MAUI POPS ORCHESTRA - Classical Mystery Tour  https://alohaca
- lendar.com/events/maui-pops-orchestra-classical-mystery-tour  https://ma
- uiarts.org/show-details/maui-pops-orchestra-classical-mystery-tour  Sour
- ces: AlohaCalendar https://alohacalendar.com/events/maui-pops-orchestra-
- classical-mystery-tour
+DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
+ i\, Sunday\, February 21\, 2027\, 3 PM. Tickets $37 to $80.  https://alo
+ hacalendar.com/events/maui-pops-orchestra-classical-mystery-tour  https:
+ //mauiarts.org/show-details/maui-pops-orchestra-classical-mystery-tour  
+ Sources: AlohaCalendar https://alohacalendar.com/events/maui-pops-orches
+ tra-classical-mystery-tour
 LOCATION:Maui Arts & Cultural Center (Maui)
 URL:https://alohacalendar.com/events/maui-pops-orchestra-classical-myster
  y-tour
@@ -221,7 +200,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:257097e940e3d84274b5@hawaii-arts-calendar
-DTSTAMP:20261215T063844Z
+DTSTAMP:20261216T041917Z
 DTSTART;TZID=Pacific/Honolulu:20270227T163000
 SUMMARY:Art Affair 2027: Curious & Extraordinary\; Wonder Awaits
 DESCRIPTION:Inspire creativity. Support the Hui & the Arts in Maui County

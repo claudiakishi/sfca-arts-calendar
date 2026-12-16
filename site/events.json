@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 04:18 UTC",
+  "generated": "2026-12-16 19:27 UTC",
   "sources": [
     {
       "name": "SFCA",
@@ -23,8 +23,8 @@
     },
     {
       "name": "Volcano Art Center",
-      "status": "ok",
-      "detail": "4 upcoming events"
+      "status": "partial",
+      "detail": "HTTP 403; used archived copy"
     },
     {
       "name": "The Creative City",
@@ -1726,7 +1726,7 @@
         },
         {
           "title": "The Nutcracker Ballet",
-          "description": "The Nutcracker at Kahilu Theatre in Waimea, Big Island, Wed Dec 23, 2026, 2 PM and 6 PM. Nearly 80 local dancers plus professional guests.",
+          "description": "West Hawai’i Dance Theatre lights up the holidays with a presentation of The Nutcracker.",
           "category": "Family & Keiki",
           "provider": "AlohaCalendar",
           "sources": [
@@ -2657,40 +2657,6 @@
           "island": "maui-county"
         },
         {
-          "title": "Club Kahilu Dance Night: Afro Fusion Night w/ Fara Tolno",
-          "description": "Feel the beat and move your soul with Fara Tolno, master percussionist and internationally acclaimed musician, as he brings the powerful rhythms of West…",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/club-kahilu-dance-night-afro-fusion-night-w-fara-tolno",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Kahilu Theatre (Big Island)",
-          "date_start": "2027-01-15",
-          "date_end": "2027-01-15",
-          "date_display": "January 15, 2027",
-          "time_display": "7:00 PM HST",
-          "dt_start_utc": "2027-01-16T05:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/club-kahilu-dance-night-afro-fusion-night-w-fara-tolno"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://events.kahilu.org/ChooseSeats/56401"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|club-kahilu-dance-night-afro-fusion-night-w-fara-tolno",
-          "island": "hawaii-island"
-        },
-        {
           "title": "John Cameron Mitchell – Hedwig 25th Anniversary Movie Tour",
           "description": "Celebrate the 25th anniversary of the critically acclaimed, award-winning rock movie musical Hedwig and the Angry Inch with an unforgettable evening…",
           "category": "Arts & Gallery",
@@ -2723,6 +2689,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15",
           "island": "oahu"
+        },
+        {
+          "title": "Club Kahilu Dance Night: Afro Fusion Night w/ Fara Tolno",
+          "description": "Feel the beat and move your soul with Fara Tolno, master percussionist and internationally acclaimed musician, as he brings the powerful rhythms of West…",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/club-kahilu-dance-night-afro-fusion-night-w-fara-tolno",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Kahilu Theatre (Big Island)",
+          "date_start": "2027-01-15",
+          "date_end": "2027-01-15",
+          "date_display": "January 15, 2027",
+          "time_display": "7:00 PM HST",
+          "dt_start_utc": "2027-01-16T05:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/club-kahilu-dance-night-afro-fusion-night-w-fara-tolno"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://events.kahilu.org/ChooseSeats/56401"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|club-kahilu-dance-night-afro-fusion-night-w-fara-tolno",
+          "island": "hawaii-island"
         },
         {
           "title": "Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library",
@@ -2909,40 +2909,6 @@
           "island": "oahu"
         },
         {
-          "title": "Big Bad Voodoo Daddy",
-          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Friday, January 22, 2027, 7:30 PM. Tickets $27 to $137.",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Maui Arts & Cultural Center (Maui)",
-          "date_start": "2027-01-22",
-          "date_end": "2027-01-22",
-          "date_display": "January 22, 2027",
-          "time_display": "7:30 PM HST",
-          "dt_start_utc": "2027-01-23T05:30:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://mauiarts.org/show-details/big-bad-voodoo-daddy-2027"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|big-bad-voodoo-daddy-2027-01-22",
-          "island": "maui-county"
-        },
-        {
           "title": "Into the Woods",
           "description": "Stephen Sondheim's musical weaves Cinderella, Little Red Riding Hood, Jack and the Beanstalk and Rapunzel into one story, then follows what happens after…",
           "category": "Arts & Gallery",
@@ -2975,6 +2941,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|into-the-woods",
           "island": "oahu"
+        },
+        {
+          "title": "Big Bad Voodoo Daddy",
+          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Friday, January 22, 2027, 7:30 PM. Tickets $27 to $137.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Maui Arts & Cultural Center (Maui)",
+          "date_start": "2027-01-22",
+          "date_end": "2027-01-22",
+          "date_display": "January 22, 2027",
+          "time_display": "7:30 PM HST",
+          "dt_start_utc": "2027-01-23T05:30:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://mauiarts.org/show-details/big-bad-voodoo-daddy-2027"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|big-bad-voodoo-daddy-2027-01-22",
+          "island": "maui-county"
         },
         {
           "title": "Pakalōlō Sweet by Hannah Ii-Epstein",

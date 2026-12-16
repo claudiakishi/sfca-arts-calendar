@@ -1252,7 +1252,7 @@
    "id": "662ea287-e873-4f13-8012-0023d65a492b",
    "slug": "the-nutcracker-ballet",
    "title": "The Nutcracker Ballet",
-   "shortDesc": "The Nutcracker at Kahilu Theatre in Waimea, Big Island, Wed Dec 23, 2026, 2 PM and 6 PM. Nearly 80 local dancers plus professional guests.",
+   "shortDesc": "West Hawai’i Dance Theatre lights up the holidays with a presentation of The Nutcracker.",
    "startDate": "2026-12-23T00:00:00.000Z",
    "startTime": "14:00",
    "endDate": null,
@@ -3545,38 +3545,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-13"
   },
   {
-   "id": "e994ce5e-1189-488a-a8f9-70353f0a8dba",
-   "slug": "cirque-du-soleil-2027-01-14",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-14T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8-",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-14"
-  },
-  {
    "id": "0d01f8b3-f7cb-4f22-a802-f475baa7d0df",
    "slug": "cirque-du-soleil-2027-01-14-1",
    "title": "Cirque du Soleil: Auana",
@@ -3609,49 +3577,17 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-14-1"
   },
   {
-   "id": "e8ba90fd-f8d5-4427-b105-f1b2e33cdb16",
-   "slug": "2027-annual-juried-exhibition",
-   "title": "2027 Annual Juried Exhibition",
-   "shortDesc": "This prestigious annual exhibition celebrates the diverse and dynamic talents of artists from Maui and beyond, showcasing an inspiring range of work in all…",
-   "startDate": "2027-01-15T00:00:00.000Z",
-   "startTime": null,
-   "endDate": "2027-02-19T00:00:00.000Z",
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1790643300210-7GXG899I77DX0DMX3ARU/Hui+Noeau+Annual+Juried+1-16-2026_008_web_berkowitz.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.huinoeau.com/exhibitions/2027/annualjuried",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "Hui Noʻeau Visual Arts Center",
-    "address": "2841 Baldwin Ave",
-    "city": "Makawao"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/2027-annual-juried-exhibition"
-  },
-  {
-   "id": "a6df8b52-d158-4f60-8aa3-c17e28d1c352",
-   "slug": "cirque-du-soleil-2027-01-15",
+   "id": "e994ce5e-1189-488a-a8f9-70353f0a8dba",
+   "slug": "cirque-du-soleil-2027-01-14",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-15T00:00:00.000Z",
+   "startDate": "2027-01-14T00:00:00.000Z",
    "startTime": "17:30",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8N",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8-",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -3670,7 +3606,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-15"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-14"
   },
   {
    "id": "21ff7001-6b15-407b-a7d4-d42d69d6880a",
@@ -3705,6 +3641,70 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-15-1"
   },
   {
+   "id": "e8ba90fd-f8d5-4427-b105-f1b2e33cdb16",
+   "slug": "2027-annual-juried-exhibition",
+   "title": "2027 Annual Juried Exhibition",
+   "shortDesc": "This prestigious annual exhibition celebrates the diverse and dynamic talents of artists from Maui and beyond, showcasing an inspiring range of work in all…",
+   "startDate": "2027-01-15T00:00:00.000Z",
+   "startTime": null,
+   "endDate": "2027-02-19T00:00:00.000Z",
+   "imageUrl": "https://images.squarespace-cdn.com/content/v1/56c3f136d210b875efe78766/1790643300210-7GXG899I77DX0DMX3ARU/Hui+Noeau+Annual+Juried+1-16-2026_008_web_berkowitz.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.huinoeau.com/exhibitions/2027/annualjuried",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "Hui Noʻeau Visual Arts Center",
+    "address": "2841 Baldwin Ave",
+    "city": "Makawao"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/2027-annual-juried-exhibition"
+  },
+  {
+   "id": "ddb22144-557a-4b68-90ec-9138abad386b",
+   "slug": "john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15",
+   "title": "John Cameron Mitchell – Hedwig 25th Anniversary Movie Tour",
+   "shortDesc": "Celebrate the 25th anniversary of the critically acclaimed, award-winning rock movie musical Hedwig and the Angry Inch with an unforgettable evening…",
+   "startDate": "2027-01-15T00:00:00.000Z",
+   "startTime": "19:00",
+   "endDate": null,
+   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/12/Hedwig25_1080x1350-700x875.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000E8TBFMA3",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Hawaii Theatre Center",
+    "address": "1130 Bethel Street",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15"
+  },
+  {
    "id": "fcabe393-6cae-400f-89f1-9894e319743b",
    "slug": "club-kahilu-dance-night-afro-fusion-night-w-fara-tolno",
    "title": "Club Kahilu Dance Night: Afro Fusion Night w/ Fara Tolno",
@@ -3737,17 +3737,17 @@
    "url": "https://alohacalendar.com/events/club-kahilu-dance-night-afro-fusion-night-w-fara-tolno"
   },
   {
-   "id": "ddb22144-557a-4b68-90ec-9138abad386b",
-   "slug": "john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15",
-   "title": "John Cameron Mitchell – Hedwig 25th Anniversary Movie Tour",
-   "shortDesc": "Celebrate the 25th anniversary of the critically acclaimed, award-winning rock movie musical Hedwig and the Angry Inch with an unforgettable evening…",
+   "id": "a6df8b52-d158-4f60-8aa3-c17e28d1c352",
+   "slug": "cirque-du-soleil-2027-01-15",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
    "startDate": "2027-01-15T00:00:00.000Z",
-   "startTime": "19:00",
+   "startTime": "17:30",
    "endDate": null,
-   "imageUrl": "https://www.hawaiitheatre.com/wp-content/uploads/2026/09/Hedwig25_1080x1350_700x.jpg",
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000E8TBFMA3",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8N",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -3756,8 +3756,8 @@
     "name": "Oahu"
    },
    "location": {
-    "name": "Hawaii Theatre Center",
-    "address": "1130 Bethel Street",
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
     "city": "Honolulu"
    },
    "categories": [
@@ -3766,7 +3766,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-15"
   },
   {
    "id": "8d55ec9f-66a7-4148-abb2-cc9271536cd7",
@@ -4037,38 +4037,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-20"
   },
   {
-   "id": "66ffe735-ecda-4f73-8190-ac7b41ba86ad",
-   "slug": "cirque-du-soleil-2027-01-21-1",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-21T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8w",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-21-1"
-  },
-  {
    "id": "50f37727-6477-4a0b-84da-10cc902f1e7b",
    "slug": "cirque-du-soleil-2027-01-21",
    "title": "Cirque du Soleil: Auana",
@@ -4099,6 +4067,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-21"
+  },
+  {
+   "id": "66ffe735-ecda-4f73-8190-ac7b41ba86ad",
+   "slug": "cirque-du-soleil-2027-01-21-1",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-21T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8w",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-21-1"
   },
   {
    "id": "718679ae-0fe1-4721-be72-62b5411f2dde",
@@ -4135,38 +4135,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/not-one-batu-by-hannah-ii-epstein"
-  },
-  {
-   "id": "dbba9e2b-f11d-4a0a-8727-19d9e7802a87",
-   "slug": "big-bad-voodoo-daddy-2027-01-22",
-   "title": "Big Bad Voodoo Daddy",
-   "shortDesc": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Friday, January 22, 2027, 7:30 PM. Tickets $27 to $137.",
-   "startDate": "2027-01-22T00:00:00.000Z",
-   "startTime": "19:30",
-   "endDate": null,
-   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/946210d886ff920e77d36a4e14cf33cb7524af68.webp",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://mauiarts.org/show-details/big-bad-voodoo-daddy-2027",
-   "priceMin": 27,
-   "priceMax": 137,
-   "priceNote": null,
-   "island": {
-    "slug": "maui",
-    "name": "Maui"
-   },
-   "location": {
-    "name": "Maui Arts & Cultural Center",
-    "address": "One Cameron Way",
-    "city": "Kahului"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22"
   },
   {
    "id": "37b502ff-a42c-400a-88b9-0770db52951c",
@@ -4231,6 +4199,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/into-the-woods"
+  },
+  {
+   "id": "dbba9e2b-f11d-4a0a-8727-19d9e7802a87",
+   "slug": "big-bad-voodoo-daddy-2027-01-22",
+   "title": "Big Bad Voodoo Daddy",
+   "shortDesc": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Friday, January 22, 2027, 7:30 PM. Tickets $27 to $137.",
+   "startDate": "2027-01-22T00:00:00.000Z",
+   "startTime": "19:30",
+   "endDate": null,
+   "imageUrl": "https://mauiarts.org/storage/listing_image/mauiarts/946210d886ff920e77d36a4e14cf33cb7524af68.webp",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://mauiarts.org/show-details/big-bad-voodoo-daddy-2027",
+   "priceMin": 27,
+   "priceMax": 137,
+   "priceNote": null,
+   "island": {
+    "slug": "maui",
+    "name": "Maui"
+   },
+   "location": {
+    "name": "Maui Arts & Cultural Center",
+    "address": "One Cameron Way",
+    "city": "Kahului"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22"
   },
   {
    "id": "9235211e-f78d-4e71-9a5f-2ee629befae9",
@@ -4569,38 +4569,6 @@
    "url": "https://alohacalendar.com/events/rumpelstiltskin-panto-live"
   },
   {
-   "id": "2b4ffe29-0509-4220-9151-879f92ec924b",
-   "slug": "cirque-du-soleil-2027-01-24",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-24T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8z",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-24"
-  },
-  {
    "id": "d6de5998-15d5-46b8-b360-41ad5fb97d0b",
    "slug": "cirque-du-soleil-2027-01-24-1",
    "title": "Cirque du Soleil: Auana",
@@ -4631,6 +4599,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-24-1"
+  },
+  {
+   "id": "2b4ffe29-0509-4220-9151-879f92ec924b",
+   "slug": "cirque-du-soleil-2027-01-24",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-24T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee8z",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-24"
   },
   {
    "id": "0d7773b9-9162-4092-af00-c06d9eed2ae9",
@@ -4801,38 +4801,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-28"
   },
   {
-   "id": "1b1759c7-3e01-40c8-9e7f-83bd9701f19d",
-   "slug": "cirque-du-soleil-2027-01-29",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-01-29T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeo7",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-29"
-  },
-  {
    "id": "807e269e-666f-4100-b33e-cfe8274fb850",
    "slug": "cirque-du-soleil-2027-01-29-1",
    "title": "Cirque du Soleil: Auana",
@@ -4863,6 +4831,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-29-1"
+  },
+  {
+   "id": "1b1759c7-3e01-40c8-9e7f-83bd9701f19d",
+   "slug": "cirque-du-soleil-2027-01-29",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-01-29T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeo7",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-01-29"
   },
   {
    "id": "3388b1ca-cb02-4645-a1fc-a5129d7a4985",
@@ -5345,38 +5345,6 @@
    "url": "https://alohacalendar.com/events/anahola-farmers-market-2027-02-08"
   },
   {
-   "id": "5e112612-92be-4b84-8d58-ee85fb8c70d6",
-   "slug": "cirque-du-soleil-2027-02-10",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-02-10T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeo8",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-10"
-  },
-  {
    "id": "71cdbf66-8c4d-4645-b154-95ce9dee6d2a",
    "slug": "cirque-du-soleil-2027-02-10-1",
    "title": "Cirque du Soleil: Auana",
@@ -5407,6 +5375,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-10-1"
+  },
+  {
+   "id": "5e112612-92be-4b84-8d58-ee85fb8c70d6",
+   "slug": "cirque-du-soleil-2027-02-10",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-02-10T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeo8",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-10"
   },
   {
    "id": "50473715-5bca-4863-a7db-9081130692ea",
@@ -5441,38 +5441,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-11"
   },
   {
-   "id": "753c21e8-6049-486a-8017-1930a7cddfe3",
-   "slug": "cirque-du-soleil-2027-02-11-1",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-02-11T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeoK",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-11-1"
-  },
-  {
    "id": "94fc4025-d9f5-4bc9-86f3-fdd26e036fb6",
    "slug": "an-evening-with-david-sedaris-2",
    "title": "An Evening with David Sedaris",
@@ -5503,6 +5471,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/an-evening-with-david-sedaris-2"
+  },
+  {
+   "id": "753c21e8-6049-486a-8017-1930a7cddfe3",
+   "slug": "cirque-du-soleil-2027-02-11-1",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-02-11T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeoK",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-11-1"
   },
   {
    "id": "6c1fbf1d-84b2-49f0-bf72-d4d68cf2fefb",
@@ -5709,38 +5709,6 @@
    "url": "https://alohacalendar.com/events/steve-hofstetter-in-honolulu-hi-730-pm"
   },
   {
-   "id": "fc303389-bb04-4c74-9cdd-83ee0ff375c2",
-   "slug": "an-evening-with-david-sedaris-1",
-   "title": "An Evening With David Sedaris",
-   "shortDesc": "David Sedaris, America’s best-selling humorist and social satirist, returns following publication of his most recent...",
-   "startDate": "2027-02-13T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/520/fd7e913c-a71d-49a1-9e46-ec5c0b019520_RETINA_LANDSCAPE_16_9.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/an-evening-with-david-sedaris-hilo-hawaii-02-13-2027/event/0A0064967D7E543E",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "big-island",
-    "name": "Big Island"
-   },
-   "location": {
-    "name": "Hilo Palace Theater",
-    "address": "38 Haili Street",
-    "city": "Hilo"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/an-evening-with-david-sedaris-1"
-  },
-  {
    "id": "63d55080-b945-4449-b847-4543f03b20e8",
    "slug": "cirque-du-soleil-2027-02-13-1",
    "title": "Cirque du Soleil: Auana",
@@ -5771,6 +5739,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-13-1"
+  },
+  {
+   "id": "fc303389-bb04-4c74-9cdd-83ee0ff375c2",
+   "slug": "an-evening-with-david-sedaris-1",
+   "title": "An Evening With David Sedaris",
+   "shortDesc": "David Sedaris, America’s best-selling humorist and social satirist, returns following publication of his most recent...",
+   "startDate": "2027-02-13T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/520/fd7e913c-a71d-49a1-9e46-ec5c0b019520_RETINA_LANDSCAPE_16_9.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/an-evening-with-david-sedaris-hilo-hawaii-02-13-2027/event/0A0064967D7E543E",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "big-island",
+    "name": "Big Island"
+   },
+   "location": {
+    "name": "Hilo Palace Theater",
+    "address": "38 Haili Street",
+    "city": "Hilo"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/an-evening-with-david-sedaris-1"
   },
   {
    "id": "0074c139-5b0e-49e8-ac15-f766d6652bef",
@@ -5837,6 +5837,38 @@
    "url": "https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-snyder"
   },
   {
+   "id": "1fcf305c-3984-4e00-bc70-657bdbe468b2",
+   "slug": "cirque-du-soleil-2027-02-14",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-02-14T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeob",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-14"
+  },
+  {
    "id": "78de055c-2912-45c1-b7d4-8accf6c42822",
    "slug": "cirque-du-soleil-2027-02-14-1",
    "title": "Cirque du Soleil: Auana",
@@ -5899,38 +5931,6 @@
     }
    ],
    "url": "https://alohacalendar.com/events/an-afternoon-with-david-sedaris"
-  },
-  {
-   "id": "1fcf305c-3984-4e00-bc70-657bdbe468b2",
-   "slug": "cirque-du-soleil-2027-02-14",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-02-14T00:00:00.000Z",
-   "startTime": "17:30",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeob",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-14"
   },
   {
    "id": "7941acdf-0311-4b64-b709-114b1eb76413",
@@ -6085,38 +6085,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-17-1"
   },
   {
-   "id": "be455096-f049-417c-bf63-0fee85fc65ef",
-   "slug": "cirque-du-soleil-2027-02-18-1",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-02-18T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeoN",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-18-1"
-  },
-  {
    "id": "b4c5d545-b82c-4973-8771-58101fb9a2f9",
    "slug": "cirque-du-soleil-2027-02-18",
    "title": "Cirque du Soleil: Auana",
@@ -6149,17 +6117,17 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-18"
   },
   {
-   "id": "c7d22132-8aeb-4b0e-9d94-f0703a22b02a",
-   "slug": "cirque-du-soleil-2027-02-19",
+   "id": "be455096-f049-417c-bf63-0fee85fc65ef",
+   "slug": "cirque-du-soleil-2027-02-18-1",
    "title": "Cirque du Soleil: Auana",
    "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-02-19T00:00:00.000Z",
-   "startTime": "17:30",
+   "startDate": "2027-02-18T00:00:00.000Z",
+   "startTime": "20:00",
    "endDate": null,
    "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
    "isFree": false,
    "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeo0",
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeoN",
    "priceMin": null,
    "priceMax": null,
    "priceNote": null,
@@ -6178,7 +6146,7 @@
      "name": "Arts & Gallery"
     }
    ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-19"
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-18-1"
   },
   {
    "id": "126563d1-35f1-468e-a5c3-907957f82866",
@@ -6243,6 +6211,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-19-1"
+  },
+  {
+   "id": "c7d22132-8aeb-4b0e-9d94-f0703a22b02a",
+   "slug": "cirque-du-soleil-2027-02-19",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-02-19T00:00:00.000Z",
+   "startTime": "17:30",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeo0",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-19"
   },
   {
    "id": "5201c3b0-c609-4b43-98a9-1f513cb7d43a",
@@ -6345,70 +6345,6 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-20-1"
   },
   {
-   "id": "b3338ced-4977-4d3a-bd93-42b36473ea5c",
-   "slug": "cirque-du-soleil-2027-02-21-1",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-02-21T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeot",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-21-1"
-  },
-  {
-   "id": "cb69b926-126e-4dc1-9cd0-dd22cc2a9211",
-   "slug": "hot-tea-2027-02-21",
-   "title": "HOT - Tea",
-   "shortDesc": "Hawaiʻi Opera Theatre presents Tea at the Blaisdell Concert Hall.",
-   "startDate": "2027-02-21T00:00:00.000Z",
-   "startTime": "16:00",
-   "endDate": null,
-   "imageUrl": null,
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/hot-tea-honolulu-hawaii-02-21-2027/event/0A00652FB600947E",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/hot-tea-2027-02-21"
-  },
-  {
    "id": "b618f7fe-9b93-4041-a026-c70fecc7a4ad",
    "slug": "cirque-du-soleil-2027-02-21",
    "title": "Cirque du Soleil: Auana",
@@ -6471,6 +6407,70 @@
     }
    ],
    "url": "https://alohacalendar.com/events/maui-pops-orchestra-classical-mystery-tour"
+  },
+  {
+   "id": "b3338ced-4977-4d3a-bd93-42b36473ea5c",
+   "slug": "cirque-du-soleil-2027-02-21-1",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-02-21T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeot",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-21-1"
+  },
+  {
+   "id": "cb69b926-126e-4dc1-9cd0-dd22cc2a9211",
+   "slug": "hot-tea-2027-02-21",
+   "title": "HOT - Tea",
+   "shortDesc": "Hawaiʻi Opera Theatre presents Tea at the Blaisdell Concert Hall.",
+   "startDate": "2027-02-21T00:00:00.000Z",
+   "startTime": "16:00",
+   "endDate": null,
+   "imageUrl": null,
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/hot-tea-honolulu-hawaii-02-21-2027/event/0A00652FB600947E",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/hot-tea-2027-02-21"
   },
   {
    "id": "d4ab9695-d42b-4b97-bf3c-1b5e1c113880",
@@ -6741,38 +6741,6 @@
    "url": "https://alohacalendar.com/events/kauai-beach-resort-kauai-made-craft-fair-fridays-2027-02-26"
   },
   {
-   "id": "51ca7839-066a-4bc7-84f5-33807a0fc9b4",
-   "slug": "beyond-the-music-beloved-brahms",
-   "title": "Beyond the Music: Beloved Brahms",
-   "shortDesc": "The Hawaiʻi Symphony Orchestra performs Beloved Brahms at the Blaisdell Concert Hall, part of its Beyond the Music series.",
-   "startDate": "2027-02-27T00:00:00.000Z",
-   "startTime": "11:00",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/81e/3f7537a1-7d5e-4dc6-9483-478f800f881e_SOURCE",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/beyond-the-music-beloved-brahms-honolulu-hawaii-02-27-2027/event/0A0065060D6C7DE3",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/beyond-the-music-beloved-brahms"
-  },
-  {
    "id": "09fb62fc-4289-41da-a8da-ff46fd5f4cc5",
    "slug": "cirque-du-soleil-2027-02-27-1",
    "title": "Cirque du Soleil: Auana",
@@ -6803,6 +6771,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-27-1"
+  },
+  {
+   "id": "51ca7839-066a-4bc7-84f5-33807a0fc9b4",
+   "slug": "beyond-the-music-beloved-brahms",
+   "title": "Beyond the Music: Beloved Brahms",
+   "shortDesc": "The Hawaiʻi Symphony Orchestra performs Beloved Brahms at the Blaisdell Concert Hall, part of its Beyond the Music series.",
+   "startDate": "2027-02-27T00:00:00.000Z",
+   "startTime": "11:00",
+   "endDate": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/81e/3f7537a1-7d5e-4dc6-9483-478f800f881e_SOURCE",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/beyond-the-music-beloved-brahms-honolulu-hawaii-02-27-2027/event/0A0065060D6C7DE3",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/beyond-the-music-beloved-brahms"
   },
   {
    "id": "8de74ba2-67da-408b-8403-23677ace5eda",
@@ -6873,70 +6873,6 @@
    "url": "https://alohacalendar.com/events/art-affair-2027-curious-extraordinary-wonder-awaits"
   },
   {
-   "id": "d3b5d797-9abe-4eef-9fb3-233eaacdc4ca",
-   "slug": "brahms-destiny",
-   "title": "Brahms & Destiny",
-   "shortDesc": "The Hawaiʻi Symphony Orchestra performs Brahms & Destiny at the Blaisdell Concert Hall.",
-   "startDate": "2027-02-28T00:00:00.000Z",
-   "startTime": "16:00",
-   "endDate": null,
-   "imageUrl": "https://s1.ticketm.net/dam/a/81e/3f7537a1-7d5e-4dc6-9483-478f800f881e_SOURCE",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/brahms-destiny-honolulu-hawaii-02-28-2027/event/0A0065060E6F80E7",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Neal S Blaisdell Concert Hall",
-    "address": "777 Ward Avenue",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/brahms-destiny"
-  },
-  {
-   "id": "93f46287-02f3-46d6-b3f9-a47e647b12ba",
-   "slug": "cirque-du-soleil-2027-02-28-1",
-   "title": "Cirque du Soleil: Auana",
-   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-   "startDate": "2027-02-28T00:00:00.000Z",
-   "startTime": "20:00",
-   "endDate": null,
-   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
-   "isFree": false,
-   "isFeatured": false,
-   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee3Z",
-   "priceMin": null,
-   "priceMax": null,
-   "priceNote": null,
-   "island": {
-    "slug": "oahu",
-    "name": "Oahu"
-   },
-   "location": {
-    "name": "Outrigger Waikiki Beachcomber Hotel",
-    "address": "2300 Kalakaua Ave",
-    "city": "Honolulu"
-   },
-   "categories": [
-    {
-     "slug": "arts",
-     "name": "Arts & Gallery"
-    }
-   ],
-   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-28-1"
-  },
-  {
    "id": "2a4e69a8-a75d-4e41-855a-e7628056fd17",
    "slug": "cirque-du-soleil-2027-02-28",
    "title": "Cirque du Soleil: Auana",
@@ -6969,6 +6905,38 @@
    "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-28"
   },
   {
+   "id": "d3b5d797-9abe-4eef-9fb3-233eaacdc4ca",
+   "slug": "brahms-destiny",
+   "title": "Brahms & Destiny",
+   "shortDesc": "The Hawaiʻi Symphony Orchestra performs Brahms & Destiny at the Blaisdell Concert Hall.",
+   "startDate": "2027-02-28T00:00:00.000Z",
+   "startTime": "16:00",
+   "endDate": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/81e/3f7537a1-7d5e-4dc6-9483-478f800f881e_SOURCE",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/brahms-destiny-honolulu-hawaii-02-28-2027/event/0A0065060E6F80E7",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Neal S Blaisdell Concert Hall",
+    "address": "777 Ward Avenue",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/brahms-destiny"
+  },
+  {
    "id": "ba6ae2d5-6014-4767-9862-6bc95433787a",
    "slug": "cristina-cazorla-dance-company-danzas-solemnes",
    "title": "Cristina Cazorla Dance Company: Danzas Solemnes",
@@ -6999,6 +6967,38 @@
     }
    ],
    "url": "https://alohacalendar.com/events/cristina-cazorla-dance-company-danzas-solemnes"
+  },
+  {
+   "id": "93f46287-02f3-46d6-b3f9-a47e647b12ba",
+   "slug": "cirque-du-soleil-2027-02-28-1",
+   "title": "Cirque du Soleil: Auana",
+   "shortDesc": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+   "startDate": "2027-02-28T00:00:00.000Z",
+   "startTime": "20:00",
+   "endDate": null,
+   "imageUrl": "https://www.cirquedusoleil.com/-/media/cds/images/shows/auana/revamp_2024/sp/thumbnails/july2025/auana-1200x630.jpg",
+   "isFree": false,
+   "isFeatured": false,
+   "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAee3Z",
+   "priceMin": null,
+   "priceMax": null,
+   "priceNote": null,
+   "island": {
+    "slug": "oahu",
+    "name": "Oahu"
+   },
+   "location": {
+    "name": "Outrigger Waikiki Beachcomber Hotel",
+    "address": "2300 Kalakaua Ave",
+    "city": "Honolulu"
+   },
+   "categories": [
+    {
+     "slug": "arts",
+     "name": "Arts & Gallery"
+    }
+   ],
+   "url": "https://alohacalendar.com/events/cirque-du-soleil-2027-02-28-1"
   }
  ]
 }

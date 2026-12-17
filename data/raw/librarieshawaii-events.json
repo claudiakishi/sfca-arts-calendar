@@ -1,497 +1,6 @@
 {
  "events": [
   {
-   "id": 10045526,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2026-12-16/",
-   "title": "Tai Chi Chuan",
-   "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 09:15:00",
-   "end_date": "2026-12-16 10:15:00",
-   "utc_start_date": "2026-12-16 19:15:00",
-   "utc_end_date": "2026-12-16 20:15:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "health-and-wellness",
-     "name": "Health &amp; Wellness"
-    },
-    {
-     "slug": "sports-and-fitness",
-     "name": "Sports &amp; Fitness"
-    }
-   ],
-   "tags": [
-    {
-     "slug": "adults",
-     "name": "adults"
-    },
-    {
-     "slug": "community",
-     "name": "community"
-    },
-    {
-     "slug": "kupuna",
-     "name": "Kupuna"
-    },
-    {
-     "slug": "low-impact",
-     "name": "low impact"
-    },
-    {
-     "slug": "tai-chi",
-     "name": "tai chi"
-    },
-    {
-     "slug": "tai-chi-chuan",
-     "name": "Tai Chi Chuan"
-    },
-    {
-     "slug": "yang-108",
-     "name": "yang 108"
-    }
-   ],
-   "venue": {
-    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
-   }
-  },
-  {
-   "id": 10046862,
-   "url": "https://www.librarieshawaii.org/event/mahjong-for-beginners/2026-12-16/",
-   "title": "Hong Kong Style Mahjong for Beginners",
-   "description": "<p>Ever wanted to learn mahjong, but all your friends are already experts, with no time to teach you? Join us for a beginner-friendly group that will help you learn learn the basics. Every Wednesday until further notice.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 09:30:00",
-   "end_date": "2026-12-16 12:00:00",
-   "utc_start_date": "2026-12-16 19:30:00",
-   "utc_end_date": "2026-12-16 22:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Honoka‘a",
-    "city": "Honoka‘a",
-    "url": "https://www.librarieshawaii.org/branch/honokaa-public-library/"
-   }
-  },
-  {
-   "id": 10035260,
-   "url": "https://www.librarieshawaii.org/event/keiki-storytime-9/2026-12-16/",
-   "title": "Keiki Storytime",
-   "description": "<p><span>Join us for Keiki Storytime every Wednesday at 10am! This storytime is designed for preschool-age children and features themed stories, rhymes, and songs. Each storytime is followed by a simple craft. All children must be accompanied by a parent or caregiver.</span></p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 10:00:00",
-   "end_date": "2026-12-16 11:00:00",
-   "utc_start_date": "2026-12-16 20:00:00",
-   "utc_end_date": "2026-12-16 21:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    },
-    {
-     "slug": "storytime-for-kids",
-     "name": "Storytime (for kids)"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Liliha",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
-   }
-  },
-  {
-   "id": 295491,
-   "url": "https://www.librarieshawaii.org/event/preschool-storytime-12-16/",
-   "title": "Preschool Storytime",
-   "description": "<p><span>Join us every Wednesday at 10:00am for a fun-filled storytime! We’ll sing songs, read a few simple stories, then make a craft or do an activity. Great fun for 2 – 5 year-olds and their parents or caregivers. </span></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 10:00:00",
-   "end_date": "2026-12-16 10:45:00",
-   "utc_start_date": "2026-12-16 20:00:00",
-   "utc_end_date": "2026-12-16 20:45:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    },
-    {
-     "slug": "storytime-for-kids",
-     "name": "Storytime (for kids)"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; North Kohala",
-    "city": "Kapa'au",
-    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
-   }
-  },
-  {
-   "id": 295698,
-   "url": "https://www.librarieshawaii.org/event/family-holiday-story-time-12-16-26/",
-   "title": "Family Holiday Story Time",
-   "description": "<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join Julia for cozy holiday stories, songs, and play to strengthen early literacy skills for the whole family. </span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\"><strong>All are welcome! </strong>This program is suitable for <strong>all ages, particularly 0-5</strong>. </span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Young children must be accompanied by a parent or adult caregiver.</span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p>Mahalo nui to the <em>Friends of the Libraries, Kona</em> (F.O.L.K.) for sponsoring this program!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedules are subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 10:00:00",
-   "end_date": "2026-12-16 11:00:00",
-   "utc_start_date": "2026-12-16 20:00:00",
-   "utc_end_date": "2026-12-16 21:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    },
-    {
-     "slug": "reading-programs",
-     "name": "Reading programs"
-    },
-    {
-     "slug": "storytime-for-kids",
-     "name": "Storytime (for kids)"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Kailua-Kona",
-    "city": "Kailua-Kona",
-    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
-   }
-  },
-  {
-   "id": 297283,
-   "url": "https://www.librarieshawaii.org/event/christmas-sing-along-3/",
-   "title": "Christmas Sing-Along",
-   "description": "<p data-ccp-props=\"{&quot;335551550&quot;:2,&quot;335551620&quot;:2,&quot;335559683&quot;:0,&quot;335559685&quot;:0,&quot;335559731&quot;:0,&quot;335559737&quot;:0,&quot;335562764&quot;:2,&quot;335562765&quot;:1,&quot;335562766&quot;:4,&quot;335562767&quot;:0,&quot;335562768&quot;:4,&quot;335562769&quot;:0}\"><b><span data-usefontface=\"true\" data-contrast=\"none\">Celebrate the holidays with songs </span></b><b><span data-usefontface=\"true\" data-contrast=\"none\">featuring Sing for Your Life volunteers</span></b><b><span data-usefontface=\"true\" data-contrast=\"none\">.</span></b><span>​</span></p>\n<p data-ccp-props=\"{&quot;335551550&quot;:2,&quot;335551620&quot;:2,&quot;335559683&quot;:0,&quot;335559685&quot;:0,&quot;335559731&quot;:0,&quot;335559737&quot;:0,&quot;335562764&quot;:2,&quot;335562765&quot;:1,&quot;335562766&quot;:4,&quot;335562767&quot;:0,&quot;335562768&quot;:4,&quot;335562769&quot;:0}\"><span>​</span></p>\n<p data-ccp-props=\"{&quot;335551550&quot;:2,&quot;335551620&quot;:2,&quot;335559683&quot;:0,&quot;335559685&quot;:0,&quot;335559731&quot;:0,&quot;335559737&quot;:0,&quot;335562764&quot;:2,&quot;335562765&quot;:1,&quot;335562766&quot;:4,&quot;335562767&quot;:0,&quot;335562768&quot;:4,&quot;335562769&quot;:0}\"><span data-usefontface=\"true\" data-contrast=\"none\">This program is open everyone. </span><span>​</span></p>\n<p data-ccp-props=\"{&quot;335551550&quot;:2,&quot;335551620&quot;:2,&quot;335559683&quot;:0,&quot;335559685&quot;:0,&quot;335559731&quot;:0,&quot;335559737&quot;:0,&quot;335562764&quot;:2,&quot;335562765&quot;:1,&quot;335562766&quot;:4,&quot;335562767&quot;:0,&quot;335562768&quot;:4,&quot;335562769&quot;:0}\"><span data-usefontface=\"true\" data-contrast=\"none\">Come out and sing!</span><span>​</span></p>\n<p data-ccp-props=\"{&quot;335551550&quot;:2,&quot;335551620&quot;:2,&quot;335559683&quot;:0,&quot;335559685&quot;:0,&quot;335559731&quot;:0,&quot;335559737&quot;:0,&quot;335562764&quot;:2,&quot;335562765&quot;:1,&quot;335562766&quot;:4,&quot;335562767&quot;:0,&quot;335562768&quot;:4,&quot;335562769&quot;:0}\"><span class=\"LineBox SCXP111306566 BCX0\"><span data-scheme-color=\"@231F20,,\" data-usefontface=\"true\" data-contrast=\"none\" class=\"TextRun SCXP111306566 BCX0\" xml:lang=\"EN-US\" lang=\"EN-US\"><span class=\"NormalTextRun SCXP111306566 BCX0\">Anyone who requires an auxiliary aid or service for effective </span></span></span><span class=\"LineBox SCXP111306566 BCX0\"><span data-scheme-color=\"@231F20,,\" data-usefontface=\"true\" data-contrast=\"none\" class=\"TextRun SCXP111306566 BCX0\" xml:lang=\"EN-US\" lang=\"EN-US\"><span class=\"NormalTextRun SCXP111306566 BCX0\">communication, or a modification of policies or procedures to participate in </span></span></span><span class=\"LineBox SCXP111306566 BCX0\"><span data-scheme-color=\"@231F20,,\" data-usefontface=\"true\" data-contrast=\"none\" class=\"TextRun SCXP111306566 BCX0\" xml:lang=\"EN-US\" lang=\"EN-US\"><span class=\"NormalTextRun SCXP111306566 BCX0\">a program, service, or activity should contact library staff as soon as </span></span></span><span class=\"LineBox SCXP111306566 BCX0\"><span data-scheme-color=\"@231F20,,\" data-usefontface=\"true\" data-contrast=\"none\" class=\"TextRun SCXP111306566 BCX0\" xml:lang=\"EN-US\" lang=\"EN-US\"><span class=\"NormalTextRun SCXP111306566 BCX0\">possible. Advance requests 48 hours or more before the event are </span></span></span><span class=\"LineBox SCXP111306566 BCX0\"><span data-scheme-color=\"@231F20,,\" data-usefontface=\"true\" data-contrast=\"none\" class=\"TextRun SCXP111306566 BCX0\" xml:lang=\"EN-US\" lang=\"EN-US\"><span class=\"annotation-c9dead59-b4e2-4f6f-b1a3-eef246a0acf9 ContextualSpellingAndGrammarErrorZoomed SCXP111306566 BCX0\">encouraged, but</span></span><span data-scheme-color=\"@231F20,,\" data-usefontface=\"true\" data-contrast=\"none\" class=\"TextRun SCXP111306566 BCX0\" xml:lang=\"EN-US\" lang=\"EN-US\"><span class=\"NormalTextRun SCXP111306566 BCX0\"> not required. All programs are subject to change. </span></span></span><span class=\"LineBox SCXP111306566 BCX0\"><span class=\"EOP SCXP111306566 BCX0\">​</span></span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 11:00:00",
-   "end_date": "2026-12-16 11:30:00",
-   "utc_start_date": "2026-12-16 21:00:00",
-   "utc_end_date": "2026-12-16 21:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "holiday-season-december",
-     "name": "Holiday Season"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Salt Lake-Moanalua",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/salt-lake-moanalua-public-library/"
-   }
-  },
-  {
-   "id": 297110,
-   "url": "https://www.librarieshawaii.org/event/talk-story-time-2026-12-16/",
-   "title": "Talk Story-Time",
-   "description": "<p><span data-teams=\"true\">Youth Service Librarians, Ms. Pukahi (Children&#8217;s Librarian) and Mrs. Kylee (Young Adult Librarian) team up to bring you an after school extravaganza!</span></p>\n<p><span data-teams=\"true\">Join us for read alouds, book talks, singing, bubbles, and fun crafts for the whole family! Literacy is always fun with us.</span></p>\n<p>Appropriate for PreK to Middle School.</p>\n<div class=\"tribe-events-single-event-description tribe-events-content\">\n<div class=\"tribe-events-single-event-description tribe-events-content\">\n<p>&nbsp;</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>\n</div>\n</div>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 14:00:00",
-   "end_date": "2026-12-16 15:00:00",
-   "utc_start_date": "2026-12-17 00:00:00",
-   "utc_end_date": "2026-12-17 01:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    },
-    {
-     "slug": "reading-programs",
-     "name": "Reading programs"
-    },
-    {
-     "slug": "storytime-for-kids",
-     "name": "Storytime (for kids)"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
-   }
-  },
-  {
-   "id": 296867,
-   "url": "https://www.librarieshawaii.org/event/pokemon-club-9/",
-   "title": "Pokemon Club",
-   "description": "<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">\n<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">Keiki ages 5-14 are invited to join Kapolei Public Library’s Pokémon Club!</div>\n<div>\n<div class=\"x_elementToProof\">\n<ul>\n<li class=\"x_elementToProof\">Pokémon Club will be ending the year with a Pokéathalon! Players will team up and compete in 20 minigames inspired by Pokémon. A prize will be awarded after each game! Player slots are limited and will be filled on a first come, first serve basis.</li>\n</ul>\n</div>\n<p>We are accepting donations of new or old Pokémon Trading Cards. This program is thanks to a partnership with AASL/ALSC and the Pokémon Company.</p>\n</div>\n<div class=\"x_elementToProof\"></div>\n</div>\n<div data-olk-copy-source=\"MessageBody\"><span data-contrast=\"none\">All programs are subject to change. Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. See a schedule of upcoming events on the <a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a>.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559685&quot;:0,&quot;335559737&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></div>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 14:30:00",
-   "end_date": "2026-12-16 16:00:00",
-   "utc_start_date": "2026-12-17 00:30:00",
-   "utc_end_date": "2026-12-17 02:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Kapolei",
-    "city": "Kapolei",
-    "url": "https://www.librarieshawaii.org/branch/kapolei-public-library/"
-   }
-  },
-  {
-   "id": 297231,
-   "url": "https://www.librarieshawaii.org/event/silent-disco-hilo/",
-   "title": "Silent Disco",
-   "description": "<p>Get ready to groove and move! The Hilo Public Library is thrilled to invite you to our Silent Dance Party. <a href=\"https://www.eventbrite.com/e/silent-disco-at-hilo-public-library-tickets-2004048307435\" target=\"_blank\" rel=\"noopener\">Registration</a> is highly recommended!</p>\n<p>This isn&#8217;t your average evening at the library. We&#8217;re having a dance party! Put on your headphones, tune into fresh jams spun by some local DJs, and do your thing on the dance floor! If this tune isn&#8217;t your jam, just switch channels to see what the other DJs are playing.</p>\n<p>Funded by the Friends of the Library Hawaiʻi, this free event is for anyone looking for a night to remember. It&#8217;s all about keeping it quiet&#8230; but making it epic!</p>\n<h4>How it Works (and what you need to know!):</h4>\n<ul>\n<li>Headset Rental: To participate, you&#8217;ll need to provide a Driver&#8217;s License, State ID, or School ID which we will hold in exchange for your headset. Your ID will be returned once you bring the headset back.</li>\n<li>Keiki under 16 should be accompanied by a parent or legal guardian</li>\n<li>No Time Commitment: Dance for 15 minutes or the entire time – it&#8217;s up to you! As soon as a headset is returned, another patron can borrow it, so everyone gets a chance to join the fun.</li>\n<li>Register In Advance: Let us know you are planning to attend by <a href=\"https://www.eventbrite.com/e/silent-disco-at-hilo-public-library-tickets-2004048307435\" target=\"_blank\" rel=\"noopener\">registering online</a>!</li>\n</ul>\n<hr />\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 17:00:00",
-   "end_date": "2026-12-16 19:00:00",
-   "utc_start_date": "2026-12-17 03:00:00",
-   "utc_end_date": "2026-12-17 05:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "holiday-season-december",
-     "name": "Holiday Season"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Hilo",
-    "city": "Hilo",
-    "url": "https://www.librarieshawaii.org/branch/hilo-public-library/"
-   }
-  },
-  {
-   "id": 296913,
-   "url": "https://www.librarieshawaii.org/event/geeks-who-read-trivia-holiday-edition/",
-   "title": "Geeks Who Read (Trivia) &#8211; Holiday Edition!",
-   "description": "<p>Knowing things is fun!</p>\n<p><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">For this special ho ho holiday edition, we welcome <strong>all ages and families </strong></span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">for a fun evening of </span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">trivia</span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">, and a seasonal beverage. Trivia topics will include winter holidays like <strong>Christmas, </strong><strong>Winter Solstice</strong>, and more. Prizes for the winning team! Sponsored by Friends of the Libraries, Kona (F.O.L.K.).</span></p>\n<p><strong>Team spots are limited. Sign up your team below or contact the library at 808-323-7585 with any questions.</strong></p>\n<p><em><span data-contrast=\"auto\" xml:lang=\"EN-US\" lang=\"EN-US\" class=\"TextRun SCXW96047115 BCX0\"><span class=\"NormalTextRun SCXW96047115 BCX0\">Anyone who requires an auxiliary aid or service for effective communication,</span><span class=\"NormalTextRun SCXW96047115 BCX0\"> </span><span class=\"NormalTextRun SCXW96047115 BCX0\">or a modification of policies or procedures to </span><span class=\"NormalTextRun SCXW96047115 BCX0\">participate</span><span class=\"NormalTextRun SCXW96047115 BCX0\"> in a program, service, or activity should contact library staff as soon as possible. Advance requests </span><span class=\"NormalTextRun SCXW96047115 BCX0\">48 hours</span><span class=\"NormalTextRun SCXW96047115 BCX0\"> or more before the event are </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW96047115 BCX0\">encouraged, but</span><span class=\"NormalTextRun SCXW96047115 BCX0\"> not </span><span class=\"NormalTextRun SCXW96047115 BCX0\">required</span><span class=\"NormalTextRun SCXW96047115 BCX0\">.</span><span class=\"NormalTextRun SCXW96047115 BCX0\"> </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW96047115 BCX0\">Program</span><span class=\"NormalTextRun SCXW96047115 BCX0\"> schedule is subject to change.</span></span><span class=\"EOP Selected SCXW96047115 BCX0\" data-ccp-props=\"{}\"> </span></em></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-16 17:30:00",
-   "end_date": "2026-12-16 18:30:00",
-   "utc_start_date": "2026-12-17 03:30:00",
-   "utc_end_date": "2026-12-17 04:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "Free",
-   "website": "",
-   "categories": [
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "films-movies",
-     "name": "Films &amp; Movies"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "history",
-     "name": "History"
-    },
-    {
-     "slug": "holiday-season-december",
-     "name": "Holiday Season"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    },
-    {
-     "slug": "science",
-     "name": "Science"
-    },
-    {
-     "slug": "sports-and-fitness",
-     "name": "Sports &amp; Fitness"
-    },
-    {
-     "slug": "technology",
-     "name": "Technology"
-    },
-    {
-     "slug": "writing",
-     "name": "Writing"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Kealakekua",
-    "city": "Kealakekua",
-    "url": "https://www.librarieshawaii.org/branch/kealakekua-public-library/"
-   }
-  },
-  {
    "id": 296547,
    "url": "https://www.librarieshawaii.org/event/lei-making-wili-style/",
    "title": "Lei making-Wili style",
@@ -1204,7 +713,7 @@
   {
    "id": 297563,
    "url": "https://www.librarieshawaii.org/event/pahoa-library-winter-teen-social/",
-   "title": "Pahoa Library Winter Teen Social",
+   "title": "Winter Teen Social",
    "description": "<p>IT’S TIME TO VIBE, PĀHOA!</p>\n<p>Calling all teens ages 13–17! Get ready for an evening of music, fun, creativity, good food, and awesome connections at our Winter Teen Social at Pāhoa Public Library! &#x2744;</p>\n<p>Come hang out, meet new friends, enjoy LIVE MUSIC featuring HASSTILE, a local student talent band from HAAS Public Charter School, participate in community activities and make-and-take projects, browse our FREE clothes rummage, enjoy tamales and soup, and enter for exciting giveaways from local businesses!</p>\n<p>Whether you&#8217;re coming for the music, the food, the activities, or just to chill with friends, there&#8217;s something for everyone!</p>\n<p>GOOD VIBES. GOOD FRIENDS. BRIGHTER TOMORROWS.</p>\n<p>Homeschool students welcome!</p>\n<p>Teens must be accompanied by an adult. Student ID must be presented to receive a wristband for ONE free meal and drink. Spread the word and bring your friends!</p>\n<hr />\n<p>Program is suitable for ages 13 and up. All children must be accompanied by a parent or an adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>",
    "excerpt": "",
    "all_day": false,
@@ -1449,7 +958,7 @@
   },
   {
    "id": 10045527,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2026-12-23/",
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2026-12-23/",
    "title": "Tai Chi Chuan",
    "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
    "excerpt": "",
@@ -2025,74 +1534,6 @@
     "venue": "Hawai‘i &#8211; Kailua-Kona",
     "city": "Kailua-Kona",
     "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
-   }
-  },
-  {
-   "id": 10045528,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2026-12-30/",
-   "title": "Tai Chi Chuan",
-   "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-30 09:15:00",
-   "end_date": "2026-12-30 10:15:00",
-   "utc_start_date": "2026-12-30 19:15:00",
-   "utc_end_date": "2026-12-30 20:15:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "health-and-wellness",
-     "name": "Health &amp; Wellness"
-    },
-    {
-     "slug": "sports-and-fitness",
-     "name": "Sports &amp; Fitness"
-    }
-   ],
-   "tags": [
-    {
-     "slug": "adults",
-     "name": "adults"
-    },
-    {
-     "slug": "community",
-     "name": "community"
-    },
-    {
-     "slug": "kupuna",
-     "name": "Kupuna"
-    },
-    {
-     "slug": "low-impact",
-     "name": "low impact"
-    },
-    {
-     "slug": "tai-chi",
-     "name": "tai chi"
-    },
-    {
-     "slug": "tai-chi-chuan",
-     "name": "Tai Chi Chuan"
-    },
-    {
-     "slug": "yang-108",
-     "name": "yang 108"
-    }
-   ],
-   "venue": {
-    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
    }
   },
   {
@@ -2696,7 +2137,7 @@
   },
   {
    "id": 10045529,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-01-06/",
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-01-06/",
    "title": "Tai Chi Chuan",
    "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
    "excerpt": "",
@@ -3170,7 +2611,7 @@
   },
   {
    "id": 10045530,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-01-13/",
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-01-13/",
    "title": "Tai Chi Chuan",
    "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
    "excerpt": "",
@@ -3399,6 +2840,54 @@
    }
   },
   {
+   "id": 299136,
+   "url": "https://www.librarieshawaii.org/event/hawai%ca%bbi-symphony-orchestra-small-ensemble-community-concerts-3/",
+   "title": "Hawaiʻi Symphony Orchestra – Small Ensemble Community Concerts",
+   "description": "<p>We are pleased to present a classical-music stringed ensemble thanks to Community Outreach Programs from the Hawaiʻi Symphony Orchestra.</p>\n<p>10:30 a.m. Koloa Public Library</p>\n<p>12:00 p.m. Hanapēpē Public Library</p>\n<p>2:30 p.m. Waimea Public Library</p>\n<p>Featured ensemble:</p>\n<p>Ignace Jang – Violin Concertmaster<br />\nMorgan Chan – Violin<br />\nYuri Hughes – Viola<br />\nShawn Conley – Cello</p>\n<hr />\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events at </span><a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a><span>.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-15 10:30:00",
+   "end_date": "2027-01-15 11:30:00",
+   "utc_start_date": "2027-01-15 20:30:00",
+   "utc_end_date": "2027-01-15 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "adults",
+     "name": "adults"
+    },
+    {
+     "slug": "free",
+     "name": "free"
+    },
+    {
+     "slug": "music",
+     "name": "music"
+    },
+    {
+     "slug": "musical-instruments",
+     "name": "musical instruments"
+    }
+   ],
+   "venue": {
+    "venue": "Kaua‘i &#8211; Kōloa",
+    "city": "Kōloa",
+    "url": "https://www.librarieshawaii.org/branch/koloa-public-and-school-library/"
+   }
+  },
+  {
    "id": 298430,
    "url": "https://www.librarieshawaii.org/event/hawai%ca%bbi-symphony-orchestra-small-ensemble-community-concerts/",
    "title": "Hawaiʻi Symphony Orchestra &#8211; Small Ensemble Community Concerts",
@@ -3597,7 +3086,7 @@
   },
   {
    "id": 10045531,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-01-20/",
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-01-20/",
    "title": "Tai Chi Chuan",
    "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
    "excerpt": "",
@@ -4011,6 +3500,45 @@
    }
   },
   {
+   "id": 299110,
+   "url": "https://www.librarieshawaii.org/event/donald-carreira-ching-a-reading-and-mini-workshop/",
+   "title": "Donald Carreira Ching : a reading and mini-workshop",
+   "description": "<p>Join us on for an afternoon with author Donald Carreira Ching. He&#8217;ll be reading from his award-winning collection <em>Blood Work and Other Stories</em> and leading a mini-workshop centered around themes that are central to his writing &#8212; family, community, and belonging.</p>\n<p>Donald Carreira Ching, was born and raised in Kahaluʻu. His debut novel, <em>Between Sky and Sea: A Family’s Struggle (</em>Bamboo Ridge Press 2015), was awarded the Ka Palapala Poʻokela award for excellence in literature, honorable mention, and is listed by <em>Honolulu Magazine</em> as one of Hawaiʻi’s “essential books.” His writing has appeared in numerous publications and anthologies, including <em>StoryQuarterly</em>, <em>Every Day Fiction</em>, and <em>RHINO</em>. In 2018, he was awarded the Elliot Cades award for Literature, Emerging Writer, Hawaiʻi’s most prestigious literary award. In 2026, his collection <em>Blood Work and Other Stories</em> (Bamboo Ridge Press 2025) was awarded the Community of Literary Magazines and Presses&#8217; Firecracker Award in Fiction.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events on the <a href=\"http://librarieshawaii.org/events\"><b>HSPLS Events Calendar</b></a>.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-24 14:00:00",
+   "end_date": "2027-01-24 14:00:00",
+   "utc_start_date": "2027-01-25 00:00:00",
+   "utc_end_date": "2027-01-25 00:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "author-talk",
+     "name": "Author Talk"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "writing",
+     "name": "Writing"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kāneʻohe",
+    "city": "Kāneʻohe",
+    "url": "https://www.librarieshawaii.org/branch/kaneohe-public-library/"
+   }
+  },
+  {
    "id": 295905,
    "url": "https://www.librarieshawaii.org/event/writing-circle-7/",
    "title": "Writing Circle",
@@ -4178,7 +3706,7 @@
   },
   {
    "id": 10045532,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-01-27/",
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-01-27/",
    "title": "Tai Chi Chuan",
    "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
    "excerpt": "",
@@ -4583,7 +4111,7 @@
   },
   {
    "id": 10045533,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-02-03/",
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-02-03/",
    "title": "Tai Chi Chuan",
    "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
    "excerpt": "",
@@ -4860,7 +4388,7 @@
   },
   {
    "id": 10045534,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-02-10/",
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-02-10/",
    "title": "Tai Chi Chuan",
    "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
    "excerpt": "",
@@ -5106,7 +4634,7 @@
   },
   {
    "id": 10045535,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-02-17/",
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-02-17/",
    "title": "Tai Chi Chuan",
    "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
    "excerpt": "",
@@ -5438,7 +4966,7 @@
   },
   {
    "id": 10045536,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan/2027-02-24/",
+   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-02-24/",
    "title": "Tai Chi Chuan",
    "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
    "excerpt": "",

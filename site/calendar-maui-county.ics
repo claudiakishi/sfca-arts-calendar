@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d43778f84b8194b2dd89-opens@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Keiki Craft & Storytime — opens
@@ -33,7 +33,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:d43778f84b8194b2dd89-closes@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Keiki Craft & Storytime — closes (last day)
@@ -50,7 +50,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:8c24b62a05b86fbec9c0@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20261218T193000
 SUMMARY:Anthony Pfluke
 DESCRIPTION:At the McCoy Studio Theater\, Maui Arts & Cultural Center in 
@@ -64,9 +64,9 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:b449f930c2bc5263b84b@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20261219T190000
-SUMMARY:Hālau Nā Lei Kaumaka o Uka presents HĀNAU KE ALIʻI\, A King i
+SUMMARY:Hālau Nā Lei Kaumaka o Uka presents Hānau Ke Aliʻi\, A King i
  s Born
 DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
  i\, Saturday\, December 19\, 2026\, 7 PM. Tickets $61.  https://alohacal
@@ -82,7 +82,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:0a2a83ea6ddc5fa5556a@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20261220T190000
 SUMMARY:Magic in Paradise
 DESCRIPTION:Prepare to be dazzled by world-class entertainer and expert i
@@ -96,7 +96,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:07e32f7f3a3045a6d6e0@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20270109T193000
 SUMMARY:Couplet: Honey Honey Moon Moon
 DESCRIPTION:A hilarious musical comedy telling of a honeymoon fighting of
@@ -110,9 +110,9 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:0f3146381401c704f102@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20270110T150000
-SUMMARY:MAUI POPS ORCHESTRA - Modern Broadway
+SUMMARY:Maui Pops Orchestra - Modern Broadway
 DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
  i\, Sunday\, January 10\, 2027\, 3 PM. Tickets $37 to $80.  https://aloh
  acalendar.com/events/maui-pops-orchestra-modern-broadway  https://mauiar
@@ -125,7 +125,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:79cf6854b81d8978bc76@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20270111T180000
 SUMMARY:Scriptless in Seattle
 DESCRIPTION:Scriptless in Seattle is a fast-paced comedy improv show wher
@@ -140,7 +140,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:2883c5ad8102af1b73f2@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:2027 Annual Juried Exhibition
@@ -156,7 +156,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:41453a17bd73c364f686@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20270122T193000
 SUMMARY:Big Bad Voodoo Daddy
 DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
@@ -170,7 +170,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:a6073bb19da202297718@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20270205T190000
 SUMMARY:Jimmy O. Yang
 DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
@@ -184,9 +184,9 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:92226fea5f2eed61a295@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20270221T150000
-SUMMARY:MAUI POPS ORCHESTRA - Classical Mystery Tour
+SUMMARY:Maui Pops Orchestra - Classical Mystery Tour
 DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
  i\, Sunday\, February 21\, 2027\, 3 PM. Tickets $37 to $80.  https://alo
  hacalendar.com/events/maui-pops-orchestra-classical-mystery-tour  https:
@@ -200,7 +200,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:257097e940e3d84274b5@hawaii-arts-calendar
-DTSTAMP:20261216T192735Z
+DTSTAMP:20261217T154908Z
 DTSTART;TZID=Pacific/Honolulu:20270227T163000
 SUMMARY:Art Affair 2027: Curious & Extraordinary\; Wonder Awaits
 DESCRIPTION:Inspire creativity. Support the Hui & the Arts in Maui County

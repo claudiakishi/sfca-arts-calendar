@@ -1,45 +1,6 @@
 {
  "events": [
   {
-   "id": 10037366,
-   "url": "https://www.librarieshawaii.org/event/mahjong_players_club_2025-2025-08-22/2026-12-18/",
-   "title": "Mahjong Players Club",
-   "description": "<p>Join the &#8220;club&#8221; and learn how to play this game from 19th century China. Players of all skill levels are welcome!</p>\n<p>Event will not be held on State holidays.</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>\n<p>&nbsp;</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-18 14:30:00",
-   "end_date": "2026-12-18 16:00:00",
-   "utc_start_date": "2026-12-19 00:30:00",
-   "utc_end_date": "2026-12-19 02:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Mountain View",
-    "city": "Mountain View",
-    "url": "https://www.librarieshawaii.org/branch/mountain-view-public-and-school-library/"
-   }
-  },
-  {
    "id": 293372,
    "url": "https://www.librarieshawaii.org/event/needlework-social-circle-8/",
    "title": "Needlework Social Circle",
@@ -323,6 +284,45 @@
     "venue": "O‘ahu &#8211; Kaimukī",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 10053242,
+   "url": "https://www.librarieshawaii.org/event/baby-storytime-6/2026-12-21/",
+   "title": "Baby Storytime",
+   "description": "<p><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">Join us in the Edna Allyn Room for Children for lap-sit storytime! Bring your babies (0-23 months) and a blanket for stories,<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">interactive<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">rhymes</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">,</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>and songs in this<span> </span></span><span class=\"x_NormalTextRun x_ContextualSpellingAndGrammarErrorV2Themed x_SCXW132252186 x_BCX2\">30-minute</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>program</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span></p>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW132252186 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW132252186 x_BCX2\"><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">All children must be accompanied by a</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">n adult</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW132252186 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:279}\"> </span></p>\n</div>\n</div>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW203548415 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW203548415 x_BCX2\"><span data-contrast=\"none\" lang=\"EN-US\" class=\"x_TextRun x_SCXW203548415 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">All programs are subject to change</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">. <span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">participate</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>in a program, service, or activity should contact library staff as soon as possible. Advance requests<span> </span></span><span class=\"x_NormalTextRun x_AdvancedProofingIssueV2Themed x_SCXW203548415 x_BCX2\">48 hours</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>or more before the event are encouraged, but not<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">required</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW203548415 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n</div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-21 09:30:00",
+   "end_date": "2026-12-21 10:00:00",
+   "utc_start_date": "2026-12-21 19:30:00",
+   "utc_end_date": "2026-12-21 20:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i State Library",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
    }
   },
   {
@@ -937,6 +937,53 @@
    }
   },
   {
+   "id": 10053171,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2026-12-24/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-24 10:30:00",
+   "end_date": "2026-12-24 11:30:00",
+   "utc_start_date": "2026-12-24 20:30:00",
+   "utc_end_date": "2026-12-24 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
+   }
+  },
+  {
    "id": 10034472,
    "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2026-12-24/",
    "title": "Keiki Storytime",
@@ -977,6 +1024,45 @@
     "venue": "Maui &#8211; Kīhei",
     "city": "Kīhei",
     "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
+   }
+  },
+  {
+   "id": 10053243,
+   "url": "https://www.librarieshawaii.org/event/baby-storytime-6/2026-12-28/",
+   "title": "Baby Storytime",
+   "description": "<p><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">Join us in the Edna Allyn Room for Children for lap-sit storytime! Bring your babies (0-23 months) and a blanket for stories,<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">interactive<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">rhymes</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">,</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>and songs in this<span> </span></span><span class=\"x_NormalTextRun x_ContextualSpellingAndGrammarErrorV2Themed x_SCXW132252186 x_BCX2\">30-minute</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>program</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span></p>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW132252186 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW132252186 x_BCX2\"><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">All children must be accompanied by a</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">n adult</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW132252186 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:279}\"> </span></p>\n</div>\n</div>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW203548415 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW203548415 x_BCX2\"><span data-contrast=\"none\" lang=\"EN-US\" class=\"x_TextRun x_SCXW203548415 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">All programs are subject to change</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">. <span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">participate</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>in a program, service, or activity should contact library staff as soon as possible. Advance requests<span> </span></span><span class=\"x_NormalTextRun x_AdvancedProofingIssueV2Themed x_SCXW203548415 x_BCX2\">48 hours</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>or more before the event are encouraged, but not<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">required</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW203548415 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n</div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-28 09:30:00",
+   "end_date": "2026-12-28 10:00:00",
+   "utc_start_date": "2026-12-28 19:30:00",
+   "utc_end_date": "2026-12-28 20:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i State Library",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
    }
   },
   {
@@ -1285,6 +1371,53 @@
    }
   },
   {
+   "id": 10053172,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2026-12-31/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-31 10:30:00",
+   "end_date": "2026-12-31 11:30:00",
+   "utc_start_date": "2026-12-31 20:30:00",
+   "utc_end_date": "2026-12-31 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
+   }
+  },
+  {
    "id": 10034473,
    "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2026-12-31/",
    "title": "Keiki Storytime",
@@ -1487,6 +1620,45 @@
     "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
+   }
+  },
+  {
+   "id": 10053244,
+   "url": "https://www.librarieshawaii.org/event/baby-storytime-6/2027-01-04/",
+   "title": "Baby Storytime",
+   "description": "<p><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">Join us in the Edna Allyn Room for Children for lap-sit storytime! Bring your babies (0-23 months) and a blanket for stories,<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">interactive<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">rhymes</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">,</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>and songs in this<span> </span></span><span class=\"x_NormalTextRun x_ContextualSpellingAndGrammarErrorV2Themed x_SCXW132252186 x_BCX2\">30-minute</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>program</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span></p>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW132252186 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW132252186 x_BCX2\"><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">All children must be accompanied by a</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">n adult</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW132252186 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:279}\"> </span></p>\n</div>\n</div>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW203548415 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW203548415 x_BCX2\"><span data-contrast=\"none\" lang=\"EN-US\" class=\"x_TextRun x_SCXW203548415 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">All programs are subject to change</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">. <span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">participate</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>in a program, service, or activity should contact library staff as soon as possible. Advance requests<span> </span></span><span class=\"x_NormalTextRun x_AdvancedProofingIssueV2Themed x_SCXW203548415 x_BCX2\">48 hours</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>or more before the event are encouraged, but not<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">required</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW203548415 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n</div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-04 09:30:00",
+   "end_date": "2027-01-04 10:00:00",
+   "utc_start_date": "2027-01-04 19:30:00",
+   "utc_end_date": "2027-01-04 20:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i State Library",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
    }
   },
   {
@@ -1751,6 +1923,49 @@
    }
   },
   {
+   "id": 298784,
+   "url": "https://www.librarieshawaii.org/event/cozy-crafternoon-clay-critters/",
+   "title": "Cozy Crafternoon: Clay Critters",
+   "description": "<p class=\"cvGsUA block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-center\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Come enjoy a cozy afternoon of crafting with air-dry clay, and take home a sweet clay critter!</span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><strong><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Spaces are limited: Contact your library to make a reservation.</span></strong></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Young children must be accompanied by a parent or adult caregiver.</span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This program is appropriate for ages 3+</span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Mahalo nui to the </span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Friends of the Libraries, Kona </span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">(F.O.L.K.) </span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">for sponsoring this program!</span></p>\n<p><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events on the</span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\"> </span><a href=\"http://librarieshawaii.org/events\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">HSPLS Events Calendar</span></a><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-05 16:00:00",
+   "end_date": "2027-01-05 17:30:00",
+   "utc_start_date": "2027-01-06 02:00:00",
+   "utc_end_date": "2027-01-06 03:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Kailua-Kona",
+    "city": "Kailua-Kona",
+    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
+   }
+  },
+  {
    "id": 10045529,
    "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-01-06/",
    "title": "Tai Chi Chuan",
@@ -1862,6 +2077,192 @@
    }
   },
   {
+   "id": 299048,
+   "url": "https://www.librarieshawaii.org/event/preschool-storytime-1-06-27/",
+   "title": "Preschool Storytime",
+   "description": "<p><span>Join us every Wednesday at 10:00am for a fun-filled storytime! We’ll sing songs, read a few simple stories, then make a craft or do an activity. Great fun for 2 – 5 year-olds and their parents or caregivers. </span></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-06 10:00:00",
+   "end_date": "2027-01-06 10:45:00",
+   "utc_start_date": "2027-01-06 20:00:00",
+   "utc_end_date": "2027-01-06 20:45:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
+   }
+  },
+  {
+   "id": 10053270,
+   "url": "https://www.librarieshawaii.org/event/haw-301/2027-01-06/",
+   "title": "HAW 301",
+   "description": "<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Aloha pākahi a pau!</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join our Advanced Hawaiian Language class, a continuation of Hawaiian 201 for those with prior language experience or for families of children or youth in kula kaiapuni or Hawaiian language classes or courses. This intermediate-level course focuses on speaking, listening, reading, writing, and cultural understanding as well as some of the curriculum and homework of Hawaiian language schools and classes. </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This class will be taught by Librarian Moki, the class incorporates Hawaiian songs to build vocabulary and sentence structure—no music experience needed.</span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Classes are held Wednesdays 3-4pm (excluding holidays or days the Kumu is unavailable). Open to youth ages 13 and up; participants under 18 must be accompanied by a parent or guardian. Class size is limited to 20.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Register at the Adult Reference Desk or call (808) 733-8422 for more information.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">E ola mau ka ʻōlelo Hawaiʻi!</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-06 15:00:00",
+   "end_date": "2027-01-06 16:00:00",
+   "utc_start_date": "2027-01-07 01:00:00",
+   "utc_end_date": "2027-01-07 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "olelo-hawaii",
+     "name": "'Olelo Hawai'i"
+    },
+    {
+     "slug": "family-friendly",
+     "name": "family-friendly"
+    },
+    {
+     "slug": "free",
+     "name": "free"
+    },
+    {
+     "slug": "fun",
+     "name": "fun"
+    },
+    {
+     "slug": "haawina",
+     "name": "haawina"
+    },
+    {
+     "slug": "hawaiian-language",
+     "name": "hawaiian language"
+    },
+    {
+     "slug": "honolulu",
+     "name": "honolulu"
+    },
+    {
+     "slug": "kaimuki",
+     "name": "Kaimuki"
+    },
+    {
+     "slug": "language-learning",
+     "name": "language learning"
+    },
+    {
+     "slug": "mele",
+     "name": "Mele"
+    },
+    {
+     "slug": "songs",
+     "name": "songs"
+    },
+    {
+     "slug": "%ca%bbolelo-hawai%ca%bbi",
+     "name": "ʻōlelo hawaiʻi"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kaimukī",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 10053173,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2027-01-07/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-07 10:30:00",
+   "end_date": "2027-01-07 11:30:00",
+   "utc_start_date": "2027-01-07 20:30:00",
+   "utc_end_date": "2027-01-07 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
+   }
+  },
+  {
    "id": 10034474,
    "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-01-07/",
    "title": "Keiki Storytime",
@@ -1902,6 +2303,45 @@
     "venue": "Maui &#8211; Kīhei",
     "city": "Kīhei",
     "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
+   }
+  },
+  {
+   "id": 299344,
+   "url": "https://www.librarieshawaii.org/event/kohala-kendama-club-1-07-2027/",
+   "title": "Kohala Kendama Club",
+   "description": "<p>Join the Kohala Kendama Club! Show us your tricks or learn some new ones. All levels welcome! Complete a trick card and get a prize. Bring your own Kendama or use one provided by the library.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-07 15:00:00",
+   "end_date": "2027-01-07 16:00:00",
+   "utc_start_date": "2027-01-08 01:00:00",
+   "utc_end_date": "2027-01-08 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
    }
   },
   {
@@ -2059,6 +2499,88 @@
    }
   },
   {
+   "id": 298773,
+   "url": "https://www.librarieshawaii.org/event/babies-books-and-blankets-01-09-2027/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<div class=\"tribe-events-single-event-description tribe-events-content\">\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join Julia for<span> </span></span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Babies, Books, and Blankets</span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">, a lap-sit for babies and toddlers, 0-24 months.</span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Bring your babies and a comfortable blanket to sit on.</span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"><span> </span></span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Together, we will read, sing, rhyme, and play to encourage family bonding and help build our littlest library users’ early literacy skills. </span></p>\n<p>Mahalo nui to the<span> </span><em>Friends of the Libraries, Kona (F.O.L.K.)</em><span> </span>for sponsoring this program!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. For a schedule of events, go to<span> </span><a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a>.</p>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-09 10:00:00",
+   "end_date": "2027-01-09 11:00:00",
+   "utc_start_date": "2027-01-09 20:00:00",
+   "utc_end_date": "2027-01-09 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Kailua-Kona",
+    "city": "Kailua-Kona",
+    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
+   }
+  },
+  {
+   "id": 10053245,
+   "url": "https://www.librarieshawaii.org/event/baby-storytime-6/2027-01-11/",
+   "title": "Baby Storytime",
+   "description": "<p><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">Join us in the Edna Allyn Room for Children for lap-sit storytime! Bring your babies (0-23 months) and a blanket for stories,<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">interactive<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">rhymes</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">,</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>and songs in this<span> </span></span><span class=\"x_NormalTextRun x_ContextualSpellingAndGrammarErrorV2Themed x_SCXW132252186 x_BCX2\">30-minute</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>program</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span></p>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW132252186 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW132252186 x_BCX2\"><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">All children must be accompanied by a</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">n adult</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW132252186 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:279}\"> </span></p>\n</div>\n</div>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW203548415 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW203548415 x_BCX2\"><span data-contrast=\"none\" lang=\"EN-US\" class=\"x_TextRun x_SCXW203548415 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">All programs are subject to change</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">. <span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">participate</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>in a program, service, or activity should contact library staff as soon as possible. Advance requests<span> </span></span><span class=\"x_NormalTextRun x_AdvancedProofingIssueV2Themed x_SCXW203548415 x_BCX2\">48 hours</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>or more before the event are encouraged, but not<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">required</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW203548415 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n</div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-11 09:30:00",
+   "end_date": "2027-01-11 10:00:00",
+   "utc_start_date": "2027-01-11 19:30:00",
+   "utc_end_date": "2027-01-11 20:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i State Library",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
+   }
+  },
+  {
    "id": 295908,
    "url": "https://www.librarieshawaii.org/event/writing-circle-8/",
    "title": "Writing Circle",
@@ -2182,6 +2704,84 @@
    }
   },
   {
+   "id": 299336,
+   "url": "https://www.librarieshawaii.org/event/sound-bath-01-11-2027/",
+   "title": "Sound Bath",
+   "description": "<p>Crystal Alchemy Singing Bowl Soundbath</p>\n<p>A unique immersive experience of being “bathed” in the vibrations of eight 432 Hz Crystal Alchemy Singing Bowls made from 99.9% clear quartz, each fused with a unique alchemy of metals and gemstones that facilitates heart healing and empowerment. The tremendously powerful high frequencies instantly reduce stress and tension and create a relaxed and meditative state that supports healing and regeneration.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-11 17:30:00",
+   "end_date": "2027-01-11 18:30:00",
+   "utc_start_date": "2027-01-12 03:30:00",
+   "utc_end_date": "2027-01-12 04:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "health-and-wellness",
+     "name": "Health &amp; Wellness"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
+   }
+  },
+  {
+   "id": 299352,
+   "url": "https://www.librarieshawaii.org/event/hawaiian-history-talk-story-history-of-sugar/",
+   "title": "Hawaiian History Talk Story-The History of Sugar",
+   "description": "<p>Come listen to local historian Boyd Bond talk about the history of Kohala and the wider Hawaiian Islands. This session’s topic is the history of sugar, the sugar plantations, and their lasting legacy.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-11 17:30:00",
+   "end_date": "2027-01-11 18:50:00",
+   "utc_start_date": "2027-01-12 03:30:00",
+   "utc_end_date": "2027-01-12 04:50:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
+   }
+  },
+  {
    "id": 299034,
    "url": "https://www.librarieshawaii.org/event/tuesday-chess-club-9/",
    "title": "Tuesday Chess Club",
@@ -2207,6 +2807,53 @@
     {
      "slug": "entertainment",
      "name": "Entertainment"
+    },
+    {
+     "slug": "games",
+     "name": "Games"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Kailua-Kona",
+    "city": "Kailua-Kona",
+    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
+   }
+  },
+  {
+   "id": 298776,
+   "url": "https://www.librarieshawaii.org/event/pokemon-club-01-12-2027/",
+   "title": "Pokémon Club!",
+   "description": "<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Gotta catch ‘em all! Meet up with friends to talk Pokémon, play the Pokémon trading card game, and learn how to play! </span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><strong><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Spaces are limited: contact the library to make a reservation.</span></strong></p>\n<p><strong>This program is appropriate for ages 5-14</strong></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Young children must be accompanied by a parent or adult caregiver.</span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Mahalo nui to American Library Association, the Pokémon company, generous community donations, and the Friends of the Libraries, Kona (F.O.L.K.) for sponsoring this program!</span></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events on the <a href=\"http://librarieshawaii.org/events\"><b>HSPLS Events Calendar</b></a>.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-12 16:00:00",
+   "end_date": "2027-01-12 17:30:00",
+   "utc_start_date": "2027-01-13 02:00:00",
+   "utc_end_date": "2027-01-13 03:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "films-movies",
+     "name": "Films &amp; Movies"
     },
     {
      "slug": "games",
@@ -2336,6 +2983,192 @@
    }
   },
   {
+   "id": 299318,
+   "url": "https://www.librarieshawaii.org/event/preschool-storytime-1-13-2027/",
+   "title": "Preschool Storytime",
+   "description": "<p><span>Join us every Wednesday at 10:00am for a fun-filled storytime! We’ll sing songs, read a few simple stories, then make a craft or do an activity. Great fun for 2 – 5 year-olds and their parents or caregivers. </span></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-13 10:00:00",
+   "end_date": "2027-01-13 10:45:00",
+   "utc_start_date": "2027-01-13 20:00:00",
+   "utc_end_date": "2027-01-13 20:45:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
+   }
+  },
+  {
+   "id": 10053271,
+   "url": "https://www.librarieshawaii.org/event/haw-301/2027-01-13/",
+   "title": "HAW 301",
+   "description": "<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Aloha pākahi a pau!</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join our Advanced Hawaiian Language class, a continuation of Hawaiian 201 for those with prior language experience or for families of children or youth in kula kaiapuni or Hawaiian language classes or courses. This intermediate-level course focuses on speaking, listening, reading, writing, and cultural understanding as well as some of the curriculum and homework of Hawaiian language schools and classes. </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This class will be taught by Librarian Moki, the class incorporates Hawaiian songs to build vocabulary and sentence structure—no music experience needed.</span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Classes are held Wednesdays 3-4pm (excluding holidays or days the Kumu is unavailable). Open to youth ages 13 and up; participants under 18 must be accompanied by a parent or guardian. Class size is limited to 20.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Register at the Adult Reference Desk or call (808) 733-8422 for more information.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">E ola mau ka ʻōlelo Hawaiʻi!</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-13 15:00:00",
+   "end_date": "2027-01-13 16:00:00",
+   "utc_start_date": "2027-01-14 01:00:00",
+   "utc_end_date": "2027-01-14 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "olelo-hawaii",
+     "name": "'Olelo Hawai'i"
+    },
+    {
+     "slug": "family-friendly",
+     "name": "family-friendly"
+    },
+    {
+     "slug": "free",
+     "name": "free"
+    },
+    {
+     "slug": "fun",
+     "name": "fun"
+    },
+    {
+     "slug": "haawina",
+     "name": "haawina"
+    },
+    {
+     "slug": "hawaiian-language",
+     "name": "hawaiian language"
+    },
+    {
+     "slug": "honolulu",
+     "name": "honolulu"
+    },
+    {
+     "slug": "kaimuki",
+     "name": "Kaimuki"
+    },
+    {
+     "slug": "language-learning",
+     "name": "language learning"
+    },
+    {
+     "slug": "mele",
+     "name": "Mele"
+    },
+    {
+     "slug": "songs",
+     "name": "songs"
+    },
+    {
+     "slug": "%ca%bbolelo-hawai%ca%bbi",
+     "name": "ʻōlelo hawaiʻi"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kaimukī",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 10053174,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2027-01-14/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-14 10:30:00",
+   "end_date": "2027-01-14 11:30:00",
+   "utc_start_date": "2027-01-14 20:30:00",
+   "utc_end_date": "2027-01-14 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
+   }
+  },
+  {
    "id": 10034475,
    "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-01-14/",
    "title": "Keiki Storytime",
@@ -2376,6 +3209,45 @@
     "venue": "Maui &#8211; Kīhei",
     "city": "Kīhei",
     "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
+   }
+  },
+  {
+   "id": 299345,
+   "url": "https://www.librarieshawaii.org/event/kohala-kendama-club-1-14-2027/",
+   "title": "Kohala Kendama Club",
+   "description": "<p>Join the Kohala Kendama Club! Show us your tricks or learn some new ones. All levels welcome! Complete a trick card and get a prize. Bring your own Kendama or use one provided by the library.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-14 15:00:00",
+   "end_date": "2027-01-14 16:00:00",
+   "utc_start_date": "2027-01-15 01:00:00",
+   "utc_end_date": "2027-01-15 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
    }
   },
   {
@@ -2566,6 +3438,49 @@
     "venue": "Kaua‘i &#8211; Waimea",
     "city": "Waimea",
     "url": "https://www.librarieshawaii.org/branch/waimea-public-library/"
+   }
+  },
+  {
+   "id": 298772,
+   "url": "https://www.librarieshawaii.org/event/preschool-story-time-01-16-2027/",
+   "title": "Preschool Story Time",
+   "description": "<p><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join Julia for stories, songs, and play to strengthen our preschoolers’ early literacy skills!</span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This program is suitable for ages 3-5 years old.</span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Young children must be accompanied by a parent or adult caregiver.</span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p>Mahalo nui to the <em>Friends of the Libraries, Kona</em> (F.O.L.K.) for sponsoring this program!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedules are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-16 10:00:00",
+   "end_date": "2027-01-16 11:00:00",
+   "utc_start_date": "2027-01-16 20:00:00",
+   "utc_end_date": "2027-01-16 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Kailua-Kona",
+    "city": "Kailua-Kona",
+    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
    }
   },
   {
@@ -2811,6 +3726,235 @@
    }
   },
   {
+   "id": 299322,
+   "url": "https://www.librarieshawaii.org/event/preschool-storytime-1-20-2027/",
+   "title": "Preschool Storytime",
+   "description": "<p><span>Join us every Wednesday at 10:00am for a fun-filled storytime! We’ll sing songs, read a few simple stories, then make a craft or do an activity. Great fun for 2 – 5 year-olds and their parents or caregivers. </span></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-20 10:00:00",
+   "end_date": "2027-01-20 10:45:00",
+   "utc_start_date": "2027-01-20 20:00:00",
+   "utc_end_date": "2027-01-20 20:45:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
+   }
+  },
+  {
+   "id": 298780,
+   "url": "https://www.librarieshawaii.org/event/babies-books-and-blankets-01-20-2027/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<div class=\"tribe-events-single-event-description tribe-events-content\">\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join Julia for<span> </span></span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Babies, Books, and Blankets</span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">, a lap-sit for babies and toddlers, 0-24 months.</span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Bring your babies and a comfortable blanket to sit on.</span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"><span> </span></span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Together, we will read, sing, rhyme, and play to encourage family bonding and help build our littlest library users’ early literacy skills. </span></p>\n<p>Mahalo nui to the<span> </span><em>Friends of the Libraries, Kona (F.O.L.K.)</em><span> </span>for sponsoring this program!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. For a schedule of events, go to<span> </span><a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a>.</p>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-20 10:00:00",
+   "end_date": "2027-01-20 11:00:00",
+   "utc_start_date": "2027-01-20 20:00:00",
+   "utc_end_date": "2027-01-20 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Kailua-Kona",
+    "city": "Kailua-Kona",
+    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
+   }
+  },
+  {
+   "id": 10053272,
+   "url": "https://www.librarieshawaii.org/event/haw-301/2027-01-20/",
+   "title": "HAW 301",
+   "description": "<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Aloha pākahi a pau!</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join our Advanced Hawaiian Language class, a continuation of Hawaiian 201 for those with prior language experience or for families of children or youth in kula kaiapuni or Hawaiian language classes or courses. This intermediate-level course focuses on speaking, listening, reading, writing, and cultural understanding as well as some of the curriculum and homework of Hawaiian language schools and classes. </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This class will be taught by Librarian Moki, the class incorporates Hawaiian songs to build vocabulary and sentence structure—no music experience needed.</span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Classes are held Wednesdays 3-4pm (excluding holidays or days the Kumu is unavailable). Open to youth ages 13 and up; participants under 18 must be accompanied by a parent or guardian. Class size is limited to 20.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Register at the Adult Reference Desk or call (808) 733-8422 for more information.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">E ola mau ka ʻōlelo Hawaiʻi!</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-20 15:00:00",
+   "end_date": "2027-01-20 16:00:00",
+   "utc_start_date": "2027-01-21 01:00:00",
+   "utc_end_date": "2027-01-21 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "olelo-hawaii",
+     "name": "'Olelo Hawai'i"
+    },
+    {
+     "slug": "family-friendly",
+     "name": "family-friendly"
+    },
+    {
+     "slug": "free",
+     "name": "free"
+    },
+    {
+     "slug": "fun",
+     "name": "fun"
+    },
+    {
+     "slug": "haawina",
+     "name": "haawina"
+    },
+    {
+     "slug": "hawaiian-language",
+     "name": "hawaiian language"
+    },
+    {
+     "slug": "honolulu",
+     "name": "honolulu"
+    },
+    {
+     "slug": "kaimuki",
+     "name": "Kaimuki"
+    },
+    {
+     "slug": "language-learning",
+     "name": "language learning"
+    },
+    {
+     "slug": "mele",
+     "name": "Mele"
+    },
+    {
+     "slug": "songs",
+     "name": "songs"
+    },
+    {
+     "slug": "%ca%bbolelo-hawai%ca%bbi",
+     "name": "ʻōlelo hawaiʻi"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kaimukī",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 10053175,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2027-01-21/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-21 10:30:00",
+   "end_date": "2027-01-21 11:30:00",
+   "utc_start_date": "2027-01-21 20:30:00",
+   "utc_end_date": "2027-01-21 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
+   }
+  },
+  {
    "id": 10034476,
    "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-01-21/",
    "title": "Keiki Storytime",
@@ -2851,6 +3995,45 @@
     "venue": "Maui &#8211; Kīhei",
     "city": "Kīhei",
     "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
+   }
+  },
+  {
+   "id": 299346,
+   "url": "https://www.librarieshawaii.org/event/kohala-kendama-club-1-21-2027/",
+   "title": "Kohala Kendama Club",
+   "description": "<p>Join the Kohala Kendama Club! Show us your tricks or learn some new ones. All levels welcome! Complete a trick card and get a prize. Bring your own Kendama or use one provided by the library.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-21 15:00:00",
+   "end_date": "2027-01-21 16:00:00",
+   "utc_start_date": "2027-01-22 01:00:00",
+   "utc_end_date": "2027-01-22 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
    }
   },
   {
@@ -3154,6 +4337,45 @@
    }
   },
   {
+   "id": 10053246,
+   "url": "https://www.librarieshawaii.org/event/baby-storytime-6/2027-01-25/",
+   "title": "Baby Storytime",
+   "description": "<p><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">Join us in the Edna Allyn Room for Children for lap-sit storytime! Bring your babies (0-23 months) and a blanket for stories,<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">interactive<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">rhymes</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">,</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>and songs in this<span> </span></span><span class=\"x_NormalTextRun x_ContextualSpellingAndGrammarErrorV2Themed x_SCXW132252186 x_BCX2\">30-minute</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>program</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span></p>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW132252186 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW132252186 x_BCX2\"><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">All children must be accompanied by a</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">n adult</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW132252186 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:279}\"> </span></p>\n</div>\n</div>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW203548415 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW203548415 x_BCX2\"><span data-contrast=\"none\" lang=\"EN-US\" class=\"x_TextRun x_SCXW203548415 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">All programs are subject to change</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">. <span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">participate</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>in a program, service, or activity should contact library staff as soon as possible. Advance requests<span> </span></span><span class=\"x_NormalTextRun x_AdvancedProofingIssueV2Themed x_SCXW203548415 x_BCX2\">48 hours</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>or more before the event are encouraged, but not<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">required</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW203548415 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n</div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-25 09:30:00",
+   "end_date": "2027-01-25 10:00:00",
+   "utc_start_date": "2027-01-25 19:30:00",
+   "utc_end_date": "2027-01-25 20:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i State Library",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
+   }
+  },
+  {
    "id": 295905,
    "url": "https://www.librarieshawaii.org/event/writing-circle-7/",
    "title": "Writing Circle",
@@ -3274,6 +4496,45 @@
     "venue": "O‘ahu &#8211; Kaimukī",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 299337,
+   "url": "https://www.librarieshawaii.org/event/ancient-medicine-is-natural-medicine-with-dr-deborah-ardolf-nd/",
+   "title": "Ancient Medicine is Natural Medicine with Dr. Deborah Ardolf, ND",
+   "description": "<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-center\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Did you know natural medicine was the only medicine practiced before the discovery of penicillin? Come discover the history of various treatment modalities still in use today.</span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-center\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Dr. Ardolf, a naturopathic physician, will present a talk on Hydrotherapy. In the natural medical world, hydrotherapy doesn&#8217;t mean a jacuzzi. Learn how this modality works to effectively treat various conditions.</span></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-25 17:30:00",
+   "end_date": "2027-01-25 19:00:00",
+   "utc_start_date": "2027-01-26 03:30:00",
+   "utc_end_date": "2027-01-26 05:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
    }
   },
   {
@@ -3431,6 +4692,188 @@
    }
   },
   {
+   "id": 299329,
+   "url": "https://www.librarieshawaii.org/event/preschool-storytime-1-27-2027/",
+   "title": "Preschool Storytime",
+   "description": "<p><span>Join us every Wednesday at 10:00am for a fun-filled storytime! We’ll sing songs, read a few simple stories, then make a craft or do an activity. Great fun for 2 – 5 year-olds and their parents or caregivers. </span></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-27 10:00:00",
+   "end_date": "2027-01-27 10:45:00",
+   "utc_start_date": "2027-01-27 20:00:00",
+   "utc_end_date": "2027-01-27 20:45:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
+   }
+  },
+  {
+   "id": 298781,
+   "url": "https://www.librarieshawaii.org/event/preschool-story-time-01-27-2027/",
+   "title": "Preschool Story Time",
+   "description": "<p><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join Julia for stories, songs, and play to strengthen our preschoolers’ early literacy skills!</span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This program is suitable for ages 3-5 years old.</span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Young children must be accompanied by a parent or adult caregiver.</span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p>Mahalo nui to the <em>Friends of the Libraries, Kona</em> (F.O.L.K.) for sponsoring this program!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedules are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-27 10:00:00",
+   "end_date": "2027-01-27 11:00:00",
+   "utc_start_date": "2027-01-27 20:00:00",
+   "utc_end_date": "2027-01-27 21:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Kailua-Kona",
+    "city": "Kailua-Kona",
+    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
+   }
+  },
+  {
+   "id": 10053273,
+   "url": "https://www.librarieshawaii.org/event/haw-301/2027-01-27/",
+   "title": "HAW 301",
+   "description": "<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Aloha pākahi a pau!</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join our Advanced Hawaiian Language class, a continuation of Hawaiian 201 for those with prior language experience or for families of children or youth in kula kaiapuni or Hawaiian language classes or courses. This intermediate-level course focuses on speaking, listening, reading, writing, and cultural understanding as well as some of the curriculum and homework of Hawaiian language schools and classes. </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This class will be taught by Librarian Moki, the class incorporates Hawaiian songs to build vocabulary and sentence structure—no music experience needed.</span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Classes are held Wednesdays 3-4pm (excluding holidays or days the Kumu is unavailable). Open to youth ages 13 and up; participants under 18 must be accompanied by a parent or guardian. Class size is limited to 20.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Register at the Adult Reference Desk or call (808) 733-8422 for more information.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">E ola mau ka ʻōlelo Hawaiʻi!</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-27 15:00:00",
+   "end_date": "2027-01-27 16:00:00",
+   "utc_start_date": "2027-01-28 01:00:00",
+   "utc_end_date": "2027-01-28 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "olelo-hawaii",
+     "name": "'Olelo Hawai'i"
+    },
+    {
+     "slug": "family-friendly",
+     "name": "family-friendly"
+    },
+    {
+     "slug": "free",
+     "name": "free"
+    },
+    {
+     "slug": "fun",
+     "name": "fun"
+    },
+    {
+     "slug": "haawina",
+     "name": "haawina"
+    },
+    {
+     "slug": "hawaiian-language",
+     "name": "hawaiian language"
+    },
+    {
+     "slug": "honolulu",
+     "name": "honolulu"
+    },
+    {
+     "slug": "kaimuki",
+     "name": "Kaimuki"
+    },
+    {
+     "slug": "language-learning",
+     "name": "language learning"
+    },
+    {
+     "slug": "mele",
+     "name": "Mele"
+    },
+    {
+     "slug": "songs",
+     "name": "songs"
+    },
+    {
+     "slug": "%ca%bbolelo-hawai%ca%bbi",
+     "name": "ʻōlelo hawaiʻi"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kaimukī",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
    "id": 298481,
    "url": "https://www.librarieshawaii.org/event/meet-local-author-brandi-ann-uyemura-i-am-a-bon-dancer/",
    "title": "Meet Local Author Brandi-Ann Uyemura: I Am a Bon Dancer",
@@ -3474,6 +4917,53 @@
    }
   },
   {
+   "id": 10053176,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2027-01-28/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-28 10:30:00",
+   "end_date": "2027-01-28 11:30:00",
+   "utc_start_date": "2027-01-28 20:30:00",
+   "utc_end_date": "2027-01-28 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
+   }
+  },
+  {
    "id": 10034477,
    "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-01-28/",
    "title": "Keiki Storytime",
@@ -3514,6 +5004,45 @@
     "venue": "Maui &#8211; Kīhei",
     "city": "Kīhei",
     "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
+   }
+  },
+  {
+   "id": 299347,
+   "url": "https://www.librarieshawaii.org/event/kohala-kendama-club-1-28-2027/",
+   "title": "Kohala Kendama Club",
+   "description": "<p>Join the Kohala Kendama Club! Show us your tricks or learn some new ones. All levels welcome! Complete a trick card and get a prize. Bring your own Kendama or use one provided by the library.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-28 15:00:00",
+   "end_date": "2027-01-28 16:00:00",
+   "utc_start_date": "2027-01-29 01:00:00",
+   "utc_end_date": "2027-01-29 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; North Kohala",
+    "city": "Kapa'au",
+    "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
    }
   },
   {
@@ -3590,6 +5119,88 @@
     "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
+   }
+  },
+  {
+   "id": 299377,
+   "url": "https://www.librarieshawaii.org/event/needlework-social-circle-9/",
+   "title": "Needlework Social Circle",
+   "description": "<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"OYPEnA text-decoration-none text-strikethrough-none\">Love to knit or crochet? </span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"OYPEnA text-decoration-none text-strikethrough-none\">Enjoy the company of other fiber artists? </span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"OYPEnA text-decoration-none text-strikethrough-none\">Bring your own creations and see what others are doing!</span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><strong>If you’d like to attend a class, please ask at the circulation desk for more information!</strong></p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</em></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-30 10:00:00",
+   "end_date": "2027-01-30 12:00:00",
+   "utc_start_date": "2027-01-30 20:00:00",
+   "utc_end_date": "2027-01-30 22:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Kailua-Kona",
+    "city": "Kailua-Kona",
+    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
+   }
+  },
+  {
+   "id": 10053247,
+   "url": "https://www.librarieshawaii.org/event/baby-storytime-6/2027-02-01/",
+   "title": "Baby Storytime",
+   "description": "<p><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">Join us in the Edna Allyn Room for Children for lap-sit storytime! Bring your babies (0-23 months) and a blanket for stories,<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">interactive<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">rhymes</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">,</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>and songs in this<span> </span></span><span class=\"x_NormalTextRun x_ContextualSpellingAndGrammarErrorV2Themed x_SCXW132252186 x_BCX2\">30-minute</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>program</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span></p>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW132252186 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW132252186 x_BCX2\"><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">All children must be accompanied by a</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">n adult</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW132252186 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:279}\"> </span></p>\n</div>\n</div>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW203548415 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW203548415 x_BCX2\"><span data-contrast=\"none\" lang=\"EN-US\" class=\"x_TextRun x_SCXW203548415 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">All programs are subject to change</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">. <span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">participate</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>in a program, service, or activity should contact library staff as soon as possible. Advance requests<span> </span></span><span class=\"x_NormalTextRun x_AdvancedProofingIssueV2Themed x_SCXW203548415 x_BCX2\">48 hours</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>or more before the event are encouraged, but not<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">required</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW203548415 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n</div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-01 09:30:00",
+   "end_date": "2027-02-01 10:00:00",
+   "utc_start_date": "2027-02-01 19:30:00",
+   "utc_end_date": "2027-02-01 20:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i State Library",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
    }
   },
   {
@@ -3836,6 +5447,145 @@
    }
   },
   {
+   "id": 10053274,
+   "url": "https://www.librarieshawaii.org/event/haw-301/2027-02-03/",
+   "title": "HAW 301",
+   "description": "<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Aloha pākahi a pau!</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join our Advanced Hawaiian Language class, a continuation of Hawaiian 201 for those with prior language experience or for families of children or youth in kula kaiapuni or Hawaiian language classes or courses. This intermediate-level course focuses on speaking, listening, reading, writing, and cultural understanding as well as some of the curriculum and homework of Hawaiian language schools and classes. </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This class will be taught by Librarian Moki, the class incorporates Hawaiian songs to build vocabulary and sentence structure—no music experience needed.</span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Classes are held Wednesdays 3-4pm (excluding holidays or days the Kumu is unavailable). Open to youth ages 13 and up; participants under 18 must be accompanied by a parent or guardian. Class size is limited to 20.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Register at the Adult Reference Desk or call (808) 733-8422 for more information.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">E ola mau ka ʻōlelo Hawaiʻi!</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-03 15:00:00",
+   "end_date": "2027-02-03 16:00:00",
+   "utc_start_date": "2027-02-04 01:00:00",
+   "utc_end_date": "2027-02-04 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "olelo-hawaii",
+     "name": "'Olelo Hawai'i"
+    },
+    {
+     "slug": "family-friendly",
+     "name": "family-friendly"
+    },
+    {
+     "slug": "free",
+     "name": "free"
+    },
+    {
+     "slug": "fun",
+     "name": "fun"
+    },
+    {
+     "slug": "haawina",
+     "name": "haawina"
+    },
+    {
+     "slug": "hawaiian-language",
+     "name": "hawaiian language"
+    },
+    {
+     "slug": "honolulu",
+     "name": "honolulu"
+    },
+    {
+     "slug": "kaimuki",
+     "name": "Kaimuki"
+    },
+    {
+     "slug": "language-learning",
+     "name": "language learning"
+    },
+    {
+     "slug": "mele",
+     "name": "Mele"
+    },
+    {
+     "slug": "songs",
+     "name": "songs"
+    },
+    {
+     "slug": "%ca%bbolelo-hawai%ca%bbi",
+     "name": "ʻōlelo hawaiʻi"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kaimukī",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 10053177,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2027-02-04/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-04 10:30:00",
+   "end_date": "2027-02-04 11:30:00",
+   "utc_start_date": "2027-02-04 20:30:00",
+   "utc_end_date": "2027-02-04 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
+   }
+  },
+  {
    "id": 10034478,
    "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-02-04/",
    "title": "Keiki Storytime",
@@ -3876,6 +5626,45 @@
     "venue": "Maui &#8211; Kīhei",
     "city": "Kīhei",
     "url": "https://www.librarieshawaii.org/branch/kihei-public-library/"
+   }
+  },
+  {
+   "id": 10053248,
+   "url": "https://www.librarieshawaii.org/event/baby-storytime-6/2027-02-08/",
+   "title": "Baby Storytime",
+   "description": "<p><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">Join us in the Edna Allyn Room for Children for lap-sit storytime! Bring your babies (0-23 months) and a blanket for stories,<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">interactive<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">rhymes</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">,</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>and songs in this<span> </span></span><span class=\"x_NormalTextRun x_ContextualSpellingAndGrammarErrorV2Themed x_SCXW132252186 x_BCX2\">30-minute</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>program</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span></p>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW132252186 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW132252186 x_BCX2\"><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">All children must be accompanied by a</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">n adult</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW132252186 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:279}\"> </span></p>\n</div>\n</div>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW203548415 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW203548415 x_BCX2\"><span data-contrast=\"none\" lang=\"EN-US\" class=\"x_TextRun x_SCXW203548415 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">All programs are subject to change</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">. <span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">participate</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>in a program, service, or activity should contact library staff as soon as possible. Advance requests<span> </span></span><span class=\"x_NormalTextRun x_AdvancedProofingIssueV2Themed x_SCXW203548415 x_BCX2\">48 hours</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>or more before the event are encouraged, but not<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">required</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW203548415 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n</div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-08 09:30:00",
+   "end_date": "2027-02-08 10:00:00",
+   "utc_start_date": "2027-02-08 19:30:00",
+   "utc_end_date": "2027-02-08 20:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i State Library",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
    }
   },
   {
@@ -4110,6 +5899,145 @@
     "venue": "O‘ahu &#8211; Liliha",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
+   }
+  },
+  {
+   "id": 10053275,
+   "url": "https://www.librarieshawaii.org/event/haw-301/2027-02-10/",
+   "title": "HAW 301",
+   "description": "<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Aloha pākahi a pau!</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join our Advanced Hawaiian Language class, a continuation of Hawaiian 201 for those with prior language experience or for families of children or youth in kula kaiapuni or Hawaiian language classes or courses. This intermediate-level course focuses on speaking, listening, reading, writing, and cultural understanding as well as some of the curriculum and homework of Hawaiian language schools and classes. </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This class will be taught by Librarian Moki, the class incorporates Hawaiian songs to build vocabulary and sentence structure—no music experience needed.</span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Classes are held Wednesdays 3-4pm (excluding holidays or days the Kumu is unavailable). Open to youth ages 13 and up; participants under 18 must be accompanied by a parent or guardian. Class size is limited to 20.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Register at the Adult Reference Desk or call (808) 733-8422 for more information.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">E ola mau ka ʻōlelo Hawaiʻi!</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-10 15:00:00",
+   "end_date": "2027-02-10 16:00:00",
+   "utc_start_date": "2027-02-11 01:00:00",
+   "utc_end_date": "2027-02-11 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "olelo-hawaii",
+     "name": "'Olelo Hawai'i"
+    },
+    {
+     "slug": "family-friendly",
+     "name": "family-friendly"
+    },
+    {
+     "slug": "free",
+     "name": "free"
+    },
+    {
+     "slug": "fun",
+     "name": "fun"
+    },
+    {
+     "slug": "haawina",
+     "name": "haawina"
+    },
+    {
+     "slug": "hawaiian-language",
+     "name": "hawaiian language"
+    },
+    {
+     "slug": "honolulu",
+     "name": "honolulu"
+    },
+    {
+     "slug": "kaimuki",
+     "name": "Kaimuki"
+    },
+    {
+     "slug": "language-learning",
+     "name": "language learning"
+    },
+    {
+     "slug": "mele",
+     "name": "Mele"
+    },
+    {
+     "slug": "songs",
+     "name": "songs"
+    },
+    {
+     "slug": "%ca%bbolelo-hawai%ca%bbi",
+     "name": "ʻōlelo hawaiʻi"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kaimukī",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 10053178,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2027-02-11/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-11 10:30:00",
+   "end_date": "2027-02-11 11:30:00",
+   "utc_start_date": "2027-02-11 20:30:00",
+   "utc_end_date": "2027-02-11 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
    }
   },
   {
@@ -4359,6 +6287,145 @@
    }
   },
   {
+   "id": 10053276,
+   "url": "https://www.librarieshawaii.org/event/haw-301/2027-02-17/",
+   "title": "HAW 301",
+   "description": "<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Aloha pākahi a pau!</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join our Advanced Hawaiian Language class, a continuation of Hawaiian 201 for those with prior language experience or for families of children or youth in kula kaiapuni or Hawaiian language classes or courses. This intermediate-level course focuses on speaking, listening, reading, writing, and cultural understanding as well as some of the curriculum and homework of Hawaiian language schools and classes. </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This class will be taught by Librarian Moki, the class incorporates Hawaiian songs to build vocabulary and sentence structure—no music experience needed.</span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Classes are held Wednesdays 3-4pm (excluding holidays or days the Kumu is unavailable). Open to youth ages 13 and up; participants under 18 must be accompanied by a parent or guardian. Class size is limited to 20.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Register at the Adult Reference Desk or call (808) 733-8422 for more information.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">E ola mau ka ʻōlelo Hawaiʻi!</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-17 15:00:00",
+   "end_date": "2027-02-17 16:00:00",
+   "utc_start_date": "2027-02-18 01:00:00",
+   "utc_end_date": "2027-02-18 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "olelo-hawaii",
+     "name": "'Olelo Hawai'i"
+    },
+    {
+     "slug": "family-friendly",
+     "name": "family-friendly"
+    },
+    {
+     "slug": "free",
+     "name": "free"
+    },
+    {
+     "slug": "fun",
+     "name": "fun"
+    },
+    {
+     "slug": "haawina",
+     "name": "haawina"
+    },
+    {
+     "slug": "hawaiian-language",
+     "name": "hawaiian language"
+    },
+    {
+     "slug": "honolulu",
+     "name": "honolulu"
+    },
+    {
+     "slug": "kaimuki",
+     "name": "Kaimuki"
+    },
+    {
+     "slug": "language-learning",
+     "name": "language learning"
+    },
+    {
+     "slug": "mele",
+     "name": "Mele"
+    },
+    {
+     "slug": "songs",
+     "name": "songs"
+    },
+    {
+     "slug": "%ca%bbolelo-hawai%ca%bbi",
+     "name": "ʻōlelo hawaiʻi"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kaimukī",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 10053179,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2027-02-18/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-18 10:30:00",
+   "end_date": "2027-02-18 11:30:00",
+   "utc_start_date": "2027-02-18 20:30:00",
+   "utc_end_date": "2027-02-18 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
+   }
+  },
+  {
    "id": 10034480,
    "url": "https://www.librarieshawaii.org/event/keiki-storytime-kihei/2027-02-18/",
    "title": "Keiki Storytime",
@@ -4454,6 +6521,45 @@
     "venue": "O‘ahu &#8211; Liliha",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
+   }
+  },
+  {
+   "id": 10053249,
+   "url": "https://www.librarieshawaii.org/event/baby-storytime-6/2027-02-22/",
+   "title": "Baby Storytime",
+   "description": "<p><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">Join us in the Edna Allyn Room for Children for lap-sit storytime! Bring your babies (0-23 months) and a blanket for stories,<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">interactive<span> </span></span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">rhymes</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">,</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>and songs in this<span> </span></span><span class=\"x_NormalTextRun x_ContextualSpellingAndGrammarErrorV2Themed x_SCXW132252186 x_BCX2\">30-minute</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\"><span> </span>program</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span></p>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW132252186 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW132252186 x_BCX2\"><span data-contrast=\"auto\" lang=\"EN-US\" class=\"x_TextRun x_SCXW132252186 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">All children must be accompanied by a</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">n adult</span><span class=\"x_NormalTextRun x_SCXW132252186 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW132252186 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:279}\"> </span></p>\n</div>\n</div>\n<div class=\"x_WACEditing x_EditMode x_EditingSurfaceBody x_FireFox x_WACViewPanel_DisableLegacyKeyCodeAndCharCode x_usehover\">\n<div class=\"x_OutlineElement x_Ltr x_SCXW203548415 x_BCX2\">\n<p class=\"x_Paragraph x_SCXW203548415 x_BCX2\"><span data-contrast=\"none\" lang=\"EN-US\" class=\"x_TextRun x_SCXW203548415 x_BCX2\"><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">All programs are subject to change</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">. <span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">participate</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>in a program, service, or activity should contact library staff as soon as possible. Advance requests<span> </span></span><span class=\"x_NormalTextRun x_AdvancedProofingIssueV2Themed x_SCXW203548415 x_BCX2\">48 hours</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\"><span> </span>or more before the event are encouraged, but not<span> </span></span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">required</span><span class=\"x_NormalTextRun x_SCXW203548415 x_BCX2\">.</span></span><span class=\"x_EOP x_SCXW203548415 x_BCX2\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n</div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-22 09:30:00",
+   "end_date": "2027-02-22 10:00:00",
+   "utc_start_date": "2027-02-22 19:30:00",
+   "utc_end_date": "2027-02-22 20:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Hawai‘i State Library",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
    }
   },
   {
@@ -4688,6 +6794,145 @@
     "venue": "O‘ahu &#8211; Liliha",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
+   }
+  },
+  {
+   "id": 10053277,
+   "url": "https://www.librarieshawaii.org/event/haw-301/2027-02-24/",
+   "title": "HAW 301",
+   "description": "<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Aloha pākahi a pau!</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join our Advanced Hawaiian Language class, a continuation of Hawaiian 201 for those with prior language experience or for families of children or youth in kula kaiapuni or Hawaiian language classes or courses. This intermediate-level course focuses on speaking, listening, reading, writing, and cultural understanding as well as some of the curriculum and homework of Hawaiian language schools and classes. </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This class will be taught by Librarian Moki, the class incorporates Hawaiian songs to build vocabulary and sentence structure—no music experience needed.</span></p>\n<p class=\"_3N85zQ block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-justify\"><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Classes are held Wednesdays 3-4pm (excluding holidays or days the Kumu is unavailable). Open to youth ages 13 and up; participants under 18 must be accompanied by a parent or guardian. Class size is limited to 20.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Register at the Adult Reference Desk or call (808) 733-8422 for more information.</span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">E ola mau ka ʻōlelo Hawaiʻi!</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-24 15:00:00",
+   "end_date": "2027-02-24 16:00:00",
+   "utc_start_date": "2027-02-25 01:00:00",
+   "utc_end_date": "2027-02-25 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "olelo-hawaii",
+     "name": "'Olelo Hawai'i"
+    },
+    {
+     "slug": "family-friendly",
+     "name": "family-friendly"
+    },
+    {
+     "slug": "free",
+     "name": "free"
+    },
+    {
+     "slug": "fun",
+     "name": "fun"
+    },
+    {
+     "slug": "haawina",
+     "name": "haawina"
+    },
+    {
+     "slug": "hawaiian-language",
+     "name": "hawaiian language"
+    },
+    {
+     "slug": "honolulu",
+     "name": "honolulu"
+    },
+    {
+     "slug": "kaimuki",
+     "name": "Kaimuki"
+    },
+    {
+     "slug": "language-learning",
+     "name": "language learning"
+    },
+    {
+     "slug": "mele",
+     "name": "Mele"
+    },
+    {
+     "slug": "songs",
+     "name": "songs"
+    },
+    {
+     "slug": "%ca%bbolelo-hawai%ca%bbi",
+     "name": "ʻōlelo hawaiʻi"
+    }
+   ],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kaimukī",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 10053180,
+   "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2027-02-25/",
+   "title": "Babies, Books, and Blankets",
+   "description": "<p>Welcome to Babies, Books, and Blankets, a lapsit for babies 2 and under. Bring your baby and a blanket to sit on. We&#8217;ll provide the books, songs, and games!</p>\n<p>There will be a free new book given to child participants the <strong>first story time of every month</strong> until December 2026. First come, first served. Thank you to the<a href=\"https://hawaiiactionstrategy.org/eccontinuums\"> Pahoa Promise Partnership</a> for their generous donations.</p>\n<hr />\n<p>Program is suitable for age 2 and under. All children must be accompanied by a parent or adult caregiver.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>\n<p>&nbsp;</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-25 10:30:00",
+   "end_date": "2027-02-25 11:30:00",
+   "utc_start_date": "2027-02-25 20:30:00",
+   "utc_end_date": "2027-02-25 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "Hawai‘i &#8211; Pāhoa",
+    "city": "Pāhoa",
+    "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
    }
   },
   {

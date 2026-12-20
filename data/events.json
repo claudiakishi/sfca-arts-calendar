@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 14:59 UTC",
+  "generated": "2026-12-20 15:15 UTC",
   "sources": [
     {
       "name": "SFCA",
@@ -9,7 +9,7 @@
     {
       "name": "Capitol Modern",
       "status": "ok",
-      "detail": "1 upcoming events"
+      "detail": "0 upcoming events"
     },
     {
       "name": "SFCA Events",
@@ -19,7 +19,7 @@
     {
       "name": "Libraries",
       "status": "ok",
-      "detail": "54 arts/culture programs"
+      "detail": "50 arts/culture programs"
     },
     {
       "name": "Volcano Art Center",
@@ -29,12 +29,12 @@
     {
       "name": "The Creative City",
       "status": "ok",
-      "detail": "24 upcoming events"
+      "detail": "18 upcoming events"
     },
     {
       "name": "AlohaCalendar",
       "status": "ok",
-      "detail": "59 upcoming events"
+      "detail": "57 upcoming events"
     }
   ],
   "attribution": "Event information aggregated from the Hawaiʻi State Foundation on Culture and the Arts (SFCA), Capitol Modern: the Hawaiʻi State Art Museum, Hawaiʻi State Public Libraries, Volcano Art Center, The Creative City, and AlohaCalendar. Unofficial mirror; confirm details at the source.",
@@ -284,36 +284,6 @@
           "island": "oahu"
         },
         {
-          "title": "Artists of Hawaiʻi Biennial 2026",
-          "description": "The state’s largest and longest-running all-media juried exhibition, designed to showcase the best of Hawaiʻi’s contemporary art. Learn more",
-          "category": "Art Exhibition",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/ty3xmbtrz5rgbc9-dykar-e59y3-y7nlp-gh9fl-ll2fs-c23jt-kfcad-a8kfz-8egs5-fh6cg-at5xr-swm4w",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Downtown Art Center",
-          "date_start": "2026-11-06",
-          "date_end": "2026-12-19",
-          "date_display": "November 6 – December 19, 2026",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/ty3xmbtrz5rgbc9-dykar-e59y3-y7nlp-gh9fl-ll2fs-c23jt-kfcad-a8kfz-8egs5-fh6cg-at5xr-swm4w"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|6a9749a845d467283c478867",
-          "island": "oahu"
-        },
-        {
           "title": "Kapolei City Lights 2026 - Paniolo Nights & Holiday Lights",
           "description": "The luminous decorations of Kapolei City Lights 2026 will be open to the public from the evening of Saturday, November 28, 2024 through Sunday, January 3, 2025. Additional details about the opening night festivities, such as parking and entertainment, will be announced once they are confirmed. Rest assured, there will be plenty of merry music, dazzling decorations, and holiday cheer for the whole…",
           "category": "Holidays",
@@ -404,523 +374,6 @@
           "island": "oahu"
         },
         {
-          "title": "Forces of Resilience",
-          "description": "Sakada Day celebration presented by House of Gongs. Workshops and presentations include Eskrima (Filipino martial arts), music, and a mini-exhibit.",
-          "category": "Capitol Modern",
-          "provider": "Capitol Modern",
-          "sources": [
-            {
-              "name": "Capitol Modern",
-              "url": "https://www.capitolmodern.org/events/forces-of-resilience",
-              "label": "capitolmodern.org"
-            }
-          ],
-          "venue": "Capitol Modern: the Hawaiʻi State Art Museum",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "10:00 AM - 3:30 PM HST",
-          "dt_start_utc": "2026-12-19T20:00:00.000Z",
-          "dt_end_utc": "2026-12-20T01:30:00.000Z",
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (Capitol Modern)",
-              "href": "https://www.capitolmodern.org/events/forces-of-resilience"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "capmod|/events/forces-of-resilience",
-          "island": "oahu"
-        },
-        {
-          "title": "Needlework Social Circle",
-          "description": "Love to knit or crochet? Enjoy the company of other fiber artists? Bring your own creations and see what others are doing! If you’d like to attend a class, please ask at the circulation desk for more information!",
-          "category": "Library programs",
-          "provider": "Libraries",
-          "sources": [
-            {
-              "name": "Libraries",
-              "url": "https://www.librarieshawaii.org/event/needlework-social-circle-8/",
-              "label": "librarieshawaii.org"
-            }
-          ],
-          "venue": "Kailua-Kona Public Library (Hawai‘i)",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "10:00 AM - 12:00 PM HST",
-          "dt_start_utc": "2026-12-19T20:00:00Z",
-          "dt_end_utc": "2026-12-19T22:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (Hawaiʻi State Public Libraries)",
-              "href": "https://www.librarieshawaii.org/event/needlework-social-circle-8/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "hspl|293372|2026-12-19",
-          "island": "hawaii-island"
-        },
-        {
-          "title": "Teen Reading Feast featuring ‘A Forgery of Fate’ (Part 1)",
-          "description": "Read what you like among fellow book lovers, then opt in for a discussion about each other’s reads. Enjoy a free café experience featuring baked goods, cocoa, and tea! Our recommended-but-not-required read is: A Forgery of Fate by Elizabeth Lim (Chapter 1-Chapter 22). Pick up a copy at the Circulation Desk. This program is suitable for middle schoolers and high schoolers. Mahalo nui to the…",
-          "category": "Library programs",
-          "provider": "Libraries",
-          "sources": [
-            {
-              "name": "Libraries",
-              "url": "https://www.librarieshawaii.org/event/teen-reading-feast-featuring-a-forgery-of-fate/",
-              "label": "librarieshawaii.org"
-            }
-          ],
-          "venue": "Kailua-Kona Public Library (Hawai‘i)",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "10:00 AM - 11:30 AM HST",
-          "dt_start_utc": "2026-12-19T20:00:00Z",
-          "dt_end_utc": "2026-12-19T21:30:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (Hawaiʻi State Public Libraries)",
-              "href": "https://www.librarieshawaii.org/event/teen-reading-feast-featuring-a-forgery-of-fate/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "hspl|296248|2026-12-19",
-          "island": "hawaii-island"
-        },
-        {
-          "title": "K-pop Swap (Holiday Vers.)",
-          "description": "NOTE: To make sure we prepare properly and have enough goodies on hand, we are asking interested participants to sign up before the swap by either calling us at 808-586-3490 Mon-Sat 11:00 am to 4:00 pm or emailing us at ohsya@librarieshawaii.org . Ready to trade, collect, and connect with other K-pop fans? Bring your K-pop album photocards, inclusions, and other collectibles to the Hawaii State…",
-          "category": "Library programs",
-          "provider": "Libraries",
-          "sources": [
-            {
-              "name": "Libraries",
-              "url": "https://www.librarieshawaii.org/event/k-pop-holiday-swap-dec-2026/",
-              "label": "librarieshawaii.org"
-            }
-          ],
-          "venue": "Hawai‘i State Library Public Library (O‘ahu)",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "12:00 PM - 2:00 PM HST",
-          "dt_start_utc": "2026-12-19T22:00:00Z",
-          "dt_end_utc": "2026-12-20T00:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (Hawaiʻi State Public Libraries)",
-              "href": "https://www.librarieshawaii.org/event/k-pop-holiday-swap-dec-2026/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "hspl|296641|2026-12-19",
-          "island": "oahu"
-        },
-        {
-          "title": "Love Came Down At Christmas Featuring Voices of Aloha Community Choir",
-          "description": "Join us for a musical experience of aloha in your life as Voices of Aloha Community Choir performs a full range of love-inspired numbers which express the true spirit of the holiday season! No reservations. Free. Sponsored by Friends of the Library Kapolei.",
-          "category": "Library programs",
-          "provider": "Libraries",
-          "sources": [
-            {
-              "name": "Libraries",
-              "url": "https://www.librarieshawaii.org/event/love-came-down-at-christmas-featuring-voices-of-aloha-community-choir/",
-              "label": "librarieshawaii.org"
-            }
-          ],
-          "venue": "Kapolei Public Library (O‘ahu)",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "12:00 PM - 1:30 PM HST",
-          "dt_start_utc": "2026-12-19T22:00:00Z",
-          "dt_end_utc": "2026-12-19T23:30:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (Hawaiʻi State Public Libraries)",
-              "href": "https://www.librarieshawaii.org/event/love-came-down-at-christmas-featuring-voices-of-aloha-community-choir/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "hspl|297116|2026-12-19",
-          "island": "oahu"
-        },
-        {
-          "title": "Hawaii Kai Festival of Lights Christmas Boat Parade 2026",
-          "description": "Hawaii Kai Marina shines with the Festival of Lights Christmas Boat Parade, a unique chance to see Hawaii-style holiday magic. The Hawaii Kai Festival of Lights Christmas Boat Parade features styled, festive boats and lots of Christmas cheer! Music, entertainment and a holiday wonderland on water!",
-          "category": "Holidays",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-9tmf4-m6pkt-stc4d-rxnyf",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Hawaii Kai Marina",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "4:00 PM - 7:00 PM HST",
-          "dt_start_utc": "2026-12-20T02:00:00Z",
-          "dt_end_utc": "2026-12-20T05:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-9tmf4-m6pkt-stc4d-rxnyf"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|6a9756881c22bf24db3e8ae0",
-          "island": "oahu"
-        },
-        {
-          "title": "Whitmore Christmas Village & Christmas Convey",
-          "description": "Christmas right to the heart of Whitmore Avenue! Taste of Whitmore, an evening filled with good food, holiday cheer, and the simple joy of bringing our community together. Here's what's happening: Tinsel & Treat on the Ave Christmas Tree Hale Live Entertainment Christmas Lights Convoy Pony Rides Whitmore Kendama Club FREE Games for the Keiki Island Food Vendors & Local Merchants MORE INFO",
-          "category": "Holidays",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-9tmf4-m6pkt-5prwc-2wm7f",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Whitmore Village Community Park along Whitmore Avenue",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "5:00 PM - 9:00 PM HST",
-          "dt_start_utc": "2026-12-20T03:00:00Z",
-          "dt_end_utc": "2026-12-20T07:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-9tmf4-m6pkt-5prwc-2wm7f"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|68ddc91e622e5d1363f686b0",
-          "island": "oahu"
-        },
-        {
-          "title": "Salt Lake Moanalua Christmas Parade",
-          "description": "",
-          "category": "Holidays",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-9tmf4-bl2kj-n72k2-wmc86-k3r8t-yfnwn",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Moanalua High School loop, Ala Ilima, Ala Lilikoi, Likini, Ala Napuunani",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "6:30 PM - 8:00 PM HST",
-          "dt_start_utc": "2026-12-20T04:30:00Z",
-          "dt_end_utc": "2026-12-20T06:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/a954b6srdzyrcea-668b4-rpcea-g7rfk-yrpec-3ypjt-jgy4j-kdsz6-8cefk-9tmf4-bl2kj-n72k2-wmc86-k3r8t-yfnwn"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|6a9755c1f5494319c11a1be8",
-          "island": "oahu"
-        },
-        {
-          "title": "HSO presents Elf in Concert",
-          "description": "Buddy was accidentally transported to the North Pole as a toddler and raised to adulthood among Santa’s elves. Unable to shake the feeling that he doesn’t fit in, the adult Buddy travels to New York, in full elf uniform, in search of his real father. This holiday season, relive this heartwarming holiday classic on a giant screen as every note of John Debney’s wonderful score is played live to…",
-          "category": "Music",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/w8b5mxxc3x4tfah-k3flg-4pnwx-etbcx-5fgwf-64ket",
-              "label": "thecreativecity.org"
-            },
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/elf-in-concert",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Neal S. Blaisdell Concert Hall",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "7:00 PM - 9:00 PM HST",
-          "dt_start_utc": "2026-12-20T05:00:00Z",
-          "dt_end_utc": "2026-12-20T07:00:00Z",
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/w8b5mxxc3x4tfah-k3flg-4pnwx-etbcx-5fgwf-64ket"
-            },
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/elf-in-concert"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.ticketmaster.com/elf-in-concert-honolulu-hawaii-12-19-2026/event/0A00650EA3B70E7E"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|6a95d2eede2fe253fc65aa54",
-          "island": "oahu"
-        },
-        {
-          "title": "Kalani Peʻa’s 5th Annual Hawaiian Christmas Show",
-          "description": "Four-time Grammy-award winner Kalani Peʻa brings holiday cheer Featuring a spectacular lineup of superstars! MORE INFO",
-          "category": "Holidays",
-          "provider": "The Creative City",
-          "sources": [
-            {
-              "name": "The Creative City",
-              "url": "https://www.thecreativecity.org/events/y3sy3jz75fl75ef-y4d6e-scz7b-99ymr-c5zln-f2rwn-7hl5a-ejgkk-brymz-cgckn-yhx64-8fw8s-55ddd-2yd7r-axt2p-pry8l-485mf-mxwjz-gdl9f-my7ja-8g99y-8ary9-jf4jp-6ydyr-83tal-twb4f-5krag-pabnz-ljjce-jxa3l-3yjw8",
-              "label": "thecreativecity.org"
-            }
-          ],
-          "venue": "Hawaii Theatre",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "7:00 PM - 9:00 PM HST",
-          "dt_start_utc": "2026-12-20T05:00:00Z",
-          "dt_end_utc": "2026-12-20T07:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (The Creative City)",
-              "href": "https://www.thecreativecity.org/events/y3sy3jz75fl75ef-y4d6e-scz7b-99ymr-c5zln-f2rwn-7hl5a-ejgkk-brymz-cgckn-yhx64-8fw8s-55ddd-2yd7r-axt2p-pry8l-485mf-mxwjz-gdl9f-my7ja-8g99y-8ary9-jf4jp-6ydyr-83tal-twb4f-5krag-pabnz-ljjce-jxa3l-3yjw8"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "tcc|691fae75d6a9931c43163385",
-          "island": "oahu"
-        },
-        {
-          "title": "Cirque du Soleil: Auana",
-          "description": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-368",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Outrigger Waikiki Beachcomber Hotel (Oahu)",
-          "date_start": "2026-12-19",
-          "date_end": "2027-02-28",
-          "date_display": "94 dates, December 19, 2026 – February 28, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/cirque-du-soleil-auana-368"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.ticketmaster.com/event/Z7r9jZ1A7j9bP"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|cirque-du-soleil-auana-368",
-          "island": "oahu"
-        },
-        {
-          "title": "HUKI: Canoe Show at Polynesian Cultural Center",
-          "description": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
-          "category": "Family & Keiki",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-19",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Polynesian Cultural Center (Oahu)",
-          "date_start": "2026-12-19",
-          "date_end": "2027-01-01",
-          "date_display": "10 dates, December 19, 2026 – January 1, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-19"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.polynesia.com/packages"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|huki-canoe-show-at-polynesian-cultural-center-2026-12-19",
-          "island": "oahu"
-        },
-        {
-          "title": "Hālau Nā Lei Kaumaka o Uka presents Hānau Ke Aliʻi, A King is Born",
-          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Saturday, December 19, 2026, 7 PM. Tickets $61.",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/halau-na-lei-kaumaka-o-uka-presents-hanau-ke-alii-a-king-is-born",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Maui Arts & Cultural Center (Maui)",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "7:00 PM HST",
-          "dt_start_utc": "2026-12-20T05:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/halau-na-lei-kaumaka-o-uka-presents-hanau-ke-alii-a-king-is-born"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://mauiarts.org/show-details/halau-na-lei-kaumaka-o-uka-presents-hanau-ke-alii-a-king-is-born-2026"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|halau-na-lei-kaumaka-o-uka-presents-hanau-ke-alii-a-king-is-born",
-          "island": "maui-county"
-        },
-        {
-          "title": "HA: Breath of Life Evening Show",
-          "description": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-          "category": "Cultural & Heritage",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-19",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Polynesian Cultural Center (Oahu)",
-          "date_start": "2026-12-19",
-          "date_end": "2027-01-01",
-          "date_display": "10 dates, December 19, 2026 – January 1, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-19"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.polynesia.com/packages"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|ha-breath-of-life-evening-show-2026-12-19",
-          "island": "oahu"
-        },
-        {
-          "title": "E Ō, E Ka Wahine",
-          "description": "Celebrating Ke Aliʻi Bernice Pauahi Bishop Saturday, December 19, 2026 10 a.m. – 11 a.m. FREE with Museum Admission",
-          "category": "Family & Keiki",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/e-o-e-ka-wahine",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Bishop Museum (Oahu)",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "10:00 AM - 11:00 AM HST",
-          "dt_start_utc": "2026-12-19T20:00:00Z",
-          "dt_end_utc": "2026-12-19T21:00:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/e-o-e-ka-wahine"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.bishopmuseum.org/calendar/e-o-e-ka-wahine-2/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|e-o-e-ka-wahine",
-          "island": "oahu"
-        },
-        {
-          "title": "Jose Raymond and friends",
-          "description": "Jose Raymond and friends live at Backlit Buddha Studios in Kahului this Saturday.",
-          "category": "Concerts & Live Music",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/jose-raymond-and-friends",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "BackLit Buddha Studios (Maui)",
-          "date_start": "2026-12-19",
-          "date_end": "2026-12-19",
-          "date_display": "December 19, 2026",
-          "time_display": "6:00 PM - 8:30 PM HST",
-          "dt_start_utc": "2026-12-20T04:00:00Z",
-          "dt_end_utc": "2026-12-20T06:30:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/jose-raymond-and-friends"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.eventbrite.com/e/jose-raymond-and-friends-tickets-2007196793642"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|jose-raymond-and-friends",
-          "island": "maui-county"
-        },
-        {
           "title": "The Magic of Christmas Concert with the Ladies of Na Leo Lani Chorus",
           "description": "Location: Adult Reading Room Come celebrate the beauty of the season with the ladies of Na Leo Lani Chorus! Featuring a mix of Yuletide favorites and merry mele, this winter concert will fill you with the joy and warmth of the holiday spirit. Open to all ages! Mahalo to the Friends of Kaimuki Public Library for sponsoring this event.",
           "category": "Library programs",
@@ -960,6 +413,11 @@
               "name": "The Creative City",
               "url": "https://www.thecreativecity.org/events/w8b5mxxc3x4tfah-k3flg-4pnwx-etbcx-5fgwf-64ket-m97td",
               "label": "thecreativecity.org"
+            },
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/elf-in-concert-2026-12-20",
+              "label": "alohacalendar.com"
             }
           ],
           "venue": "Neal S. Blaisdell Concert Hall",
@@ -974,6 +432,14 @@
             {
               "text": "Event details (The Creative City)",
               "href": "https://www.thecreativecity.org/events/w8b5mxxc3x4tfah-k3flg-4pnwx-etbcx-5fgwf-64ket-m97td"
+            },
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/elf-in-concert-2026-12-20"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.ticketmaster.com/elf-in-concert-honolulu-hawaii-12-20-2026/event/0A00650EA3BB0E93"
             }
           ],
           "fallback_month": null,
@@ -1045,6 +511,40 @@
           "island": "maui-county"
         },
         {
+          "title": "Cirque du Soleil: Auana",
+          "description": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/cirque-du-soleil-auana-370",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Outrigger Waikiki Beachcomber Hotel (Oahu)",
+          "date_start": "2026-12-20",
+          "date_end": "2027-02-28",
+          "date_display": "92 dates, December 20, 2026 – February 28, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/cirque-du-soleil-auana-370"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.ticketmaster.com/event/Z7r9jZ1A7jbaV"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|cirque-du-soleil-auana-370",
+          "island": "oahu"
+        },
+        {
           "title": "Winter Teen Social",
           "description": "IT’S TIME TO VIBE, PĀHOA! Calling all teens ages 13–17! Get ready for an evening of music, fun, creativity, good food, and awesome connections at our Winter Teen Social at Pāhoa Public Library! ❄ Come hang out, meet new friends, enjoy LIVE MUSIC featuring HASSTILE, a local student talent band from HAAS Public Charter School, participate in community activities and make-and-take projects, browse…",
           "category": "Library programs",
@@ -1073,6 +573,74 @@
           "fallback_month": null,
           "uid_seed": "hspl|297563|2026-12-21",
           "island": "hawaii-island"
+        },
+        {
+          "title": "HUKI: Canoe Show at Polynesian Cultural Center",
+          "description": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
+          "category": "Family & Keiki",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-21",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Polynesian Cultural Center (Oahu)",
+          "date_start": "2026-12-21",
+          "date_end": "2027-01-02",
+          "date_display": "10 dates, December 21, 2026 – January 2, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-21"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.polynesia.com/packages"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|huki-canoe-show-at-polynesian-cultural-center-2026-12-21",
+          "island": "oahu"
+        },
+        {
+          "title": "HA: Breath of Life Evening Show",
+          "description": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+          "category": "Cultural & Heritage",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-21",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Polynesian Cultural Center (Oahu)",
+          "date_start": "2026-12-21",
+          "date_end": "2027-01-02",
+          "date_display": "10 dates, December 21, 2026 – January 2, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-21"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.polynesia.com/packages"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|ha-breath-of-life-evening-show-2026-12-21",
+          "island": "oahu"
         },
         {
           "title": "Na Leo Lani Presents a Christmas Show",
@@ -1923,40 +1491,6 @@
           "island": "hawaii-island"
         },
         {
-          "title": "Couplet: Honey Honey Moon Moon",
-          "description": "A hilarious musical comedy telling of a honeymoon fighting off bed bugs, wildfires, and one very judgy couples therapist!",
-          "category": "Concerts & Live Music",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/couplet-honey-honey-moon-moon",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "ProArts Playhouse (Maui)",
-          "date_start": "2027-01-09",
-          "date_end": "2027-01-09",
-          "date_display": "January 9, 2027",
-          "time_display": "7:30 PM HST",
-          "dt_start_utc": "2027-01-10T05:30:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/couplet-honey-honey-moon-moon"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://proartsmaui.org/event/couplet-honey-honey-moon-moon/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|couplet-honey-honey-moon-moon",
-          "island": "maui-county"
-        },
-        {
           "title": "77th Annual Narcissus Queen Pageant – 2027",
           "description": "The Chinese Chamber of Commerce of Hawai‘i proudly presents the 77th Annual Narcissus Queen Pageant - an evening honoring tradition, cultural excellence,…",
           "category": "Arts & Gallery",
@@ -1989,6 +1523,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|77th-annual-narcissus-queen-pageant-2027",
           "island": "oahu"
+        },
+        {
+          "title": "Couplet: Honey Honey Moon Moon",
+          "description": "A hilarious musical comedy telling of a honeymoon fighting off bed bugs, wildfires, and one very judgy couples therapist!",
+          "category": "Concerts & Live Music",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/couplet-honey-honey-moon-moon",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "ProArts Playhouse (Maui)",
+          "date_start": "2027-01-09",
+          "date_end": "2027-01-09",
+          "date_display": "January 9, 2027",
+          "time_display": "7:30 PM HST",
+          "dt_start_utc": "2027-01-10T05:30:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/couplet-honey-honey-moon-moon"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://proartsmaui.org/event/couplet-honey-honey-moon-moon/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|couplet-honey-honey-moon-moon",
+          "island": "maui-county"
         },
         {
           "title": "Honolulu Theatre for Youth presents Tales of the Sun & Moon",
@@ -4129,6 +3697,40 @@
           ],
           "fallback_month": null,
           "uid_seed": "hspl|10053276|2027-02-17",
+          "island": "oahu"
+        },
+        {
+          "title": "Navigating by the Stars",
+          "description": "Wednesday, August 19, 2026 Wednesday, November 18, 2026 Wednesday, February 17, 2027 Wednesday, May 19, 2027 7:00",
+          "category": "Family & Keiki",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/navigating-by-the-stars-2026-08-19",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Bishop Museum (Oahu)",
+          "date_start": "2027-02-17",
+          "date_end": "2027-02-17",
+          "date_display": "February 17, 2027",
+          "time_display": "7:00 PM - 8:00 PM HST",
+          "dt_start_utc": "2027-02-18T05:00:00Z",
+          "dt_end_utc": "2027-02-18T06:00:00Z",
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/navigating-by-the-stars-2026-08-19"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.bishopmuseum.org/calendar/navigating-by-the-stars-2027/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|navigating-by-the-stars-2026-08-19",
           "island": "oahu"
         },
         {

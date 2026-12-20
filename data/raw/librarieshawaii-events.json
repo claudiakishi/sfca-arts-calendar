@@ -1,257 +1,6 @@
 {
  "events": [
   {
-   "id": 293372,
-   "url": "https://www.librarieshawaii.org/event/needlework-social-circle-8/",
-   "title": "Needlework Social Circle",
-   "description": "<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"OYPEnA text-decoration-none text-strikethrough-none\">Love to knit or crochet? </span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"OYPEnA text-decoration-none text-strikethrough-none\">Enjoy the company of other fiber artists? </span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"OYPEnA text-decoration-none text-strikethrough-none\">Bring your own creations and see what others are doing!</span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><strong>If you’d like to attend a class, please ask at the circulation desk for more information!</strong></p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</em></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-19 10:00:00",
-   "end_date": "2026-12-19 12:00:00",
-   "utc_start_date": "2026-12-19 20:00:00",
-   "utc_end_date": "2026-12-19 22:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Kailua-Kona",
-    "city": "Kailua-Kona",
-    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
-   }
-  },
-  {
-   "id": 296248,
-   "url": "https://www.librarieshawaii.org/event/teen-reading-feast-featuring-a-forgery-of-fate/",
-   "title": "Teen Reading Feast featuring &#8216;A Forgery of Fate&#8217; (Part 1)",
-   "description": "<div>\n<p class=\"cvGsUA block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-start\"><strong><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Read what you like among fellow book lovers, then opt in for a discussion about each other’s reads. Enjoy a free café experience featuring baked goods, cocoa, and tea!</span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"> </span></strong></p>\n<p class=\"cvGsUA block-font-kerning-none block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-start\"><strong><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Our recommended-but-not-required read is: </span><em><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-strikethrough-none text-decoration-underline\">A Forgery of Fate</span></em><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-strikethrough-none text-decoration-none\"> by Elizabeth Lim (Chapter 1-Chapter 22). Pick up a copy at the Circulation Desk.</span></strong></p>\n<div>\n<div>\n<p>This program is suitable for middle schoolers and high schoolers.</p>\n</div>\n<div>\n<p><span>Mahalo nui to the <em>Friends of the Libraries, Kona (F.O.L.K.)</em> for sponsoring this event!</span></p>\n</div>\n</div>\n</div>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. </span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-19 10:00:00",
-   "end_date": "2026-12-19 11:30:00",
-   "utc_start_date": "2026-12-19 20:00:00",
-   "utc_end_date": "2026-12-19 21:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "branch-book-clubs",
-     "name": "Branch book clubs"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "food",
-     "name": "Food"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "reading-programs",
-     "name": "Reading programs"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Kailua-Kona",
-    "city": "Kailua-Kona",
-    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
-   }
-  },
-  {
-   "id": 296252,
-   "url": "https://www.librarieshawaii.org/event/teen-advisory-group-t-a-g-meeting-2/",
-   "title": "Teen Advisory Group (T.A.G.) Meeting",
-   "description": "<p><strong>From planning programs to curating collections, here is your chance to get involved at the library and build community with like-minded teens!</strong></p>\n<p>Join our <strong>Teen Advisory Group (T.A.G)</strong> to tailor young adult library services, spaces, and collections to your interests. Being a T.A.G. team member is also a great way to <strong>earn volunteer service hours and leadership experience</strong> throughout the year. Visit the Young Adult Room to pick up an application.</p>\n<p>Mahalo nui to the <em>Friends of the Libraries, Kona (F.O.L.K.)</em> for sponsoring this program!</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</span></p>",
-   "excerpt": "<p>Time to meet up to discuss events, programs you want to have at the Kailua-Kona Library. Not a member yet? Join us at the meeting to learn more and have your voice heard.</p>",
-   "all_day": false,
-   "start_date": "2026-12-19 12:00:00",
-   "end_date": "2026-12-19 13:00:00",
-   "utc_start_date": "2026-12-19 22:00:00",
-   "utc_end_date": "2026-12-19 23:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "films-movies",
-     "name": "Films &amp; Movies"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "research",
-     "name": "Research"
-    },
-    {
-     "slug": "science",
-     "name": "Science"
-    },
-    {
-     "slug": "technology",
-     "name": "Technology"
-    },
-    {
-     "slug": "virtual",
-     "name": "Virtual"
-    },
-    {
-     "slug": "writing",
-     "name": "Writing"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Kailua-Kona",
-    "city": "Kailua-Kona",
-    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
-   }
-  },
-  {
-   "id": 297116,
-   "url": "https://www.librarieshawaii.org/event/love-came-down-at-christmas-featuring-voices-of-aloha-community-choir/",
-   "title": "Love Came Down At Christmas Featuring Voices of Aloha Community Choir",
-   "description": "<p>Join us for a musical experience of <i>aloha</i> in your life as Voices of Aloha Community Choir performs a full range of love-inspired numbers which express the true spirit of the holiday season!  No reservations.  Free. Sponsored by Friends of the Library Kapolei.</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events on the <a href=\"http://librarieshawaii.org/events\"><b>HSPLS Events Calendar</b></a>.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-19 12:00:00",
-   "end_date": "2026-12-19 13:30:00",
-   "utc_start_date": "2026-12-19 22:00:00",
-   "utc_end_date": "2026-12-19 23:30:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "holiday-season-december",
-     "name": "Holiday Season"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Kapolei",
-    "city": "Kapolei",
-    "url": "https://www.librarieshawaii.org/branch/kapolei-public-library/"
-   }
-  },
-  {
-   "id": 296641,
-   "url": "https://www.librarieshawaii.org/event/k-pop-holiday-swap-dec-2026/",
-   "title": "K-pop Swap (Holiday Vers.)",
-   "description": "<p>NOTE: To make sure we prepare properly and have enough goodies on hand, we are asking interested participants to <strong>sign up before the swap</strong> by either calling us at <strong>808-586-3490</strong> Mon-Sat 11:00 am to 4:00 pm or emailing us at <strong>ohsya@librarieshawaii.org</strong>.</p>\n<p>Ready to trade, collect, and connect with other K-pop fans? Bring your K-pop album photocards, inclusions, and other collectibles to the Hawaii State Library&#8217;s first-ever K-Pop Swap!</p>\n<p>Our teen librarians have a collection of photocards, postcards, and other K-pop goodies to trade with you, featuring artists like <strong>BTS</strong>, <strong>Blackpink</strong>, <strong>Stray Kids</strong>, <strong>KATSEYE</strong>, <strong>ENHYPEN</strong>, <strong>TWICE</strong>, and more. Whether you&#8217;re looking to find that one missing photocard, discover something new, or share and trade your collection with fellow fans, there&#8217;s something here for every K-pop stan!</p>\n<p><strong>Don&#8217;t have anything to trade?</strong> <strong>No problem!</strong> We&#8217;ll have other activities on hand for all types of fans. Make candy bracelets, get creative with K-pop-themed coloring pages, enter our raffle, or simply hang out and enjoy the music and vibes.</p>\n<p>This event will be held in the Young Adult Section on the first floor of the Hawaii State Library.  <strong>Event is primarily intended for ages 12-18, but all ages are welcome to attend.</strong></p>\n<p>If you need an auxiliary aid/service or other accommodation due to a disability, please contact the library at least 48 hours prior to the program date. We will make every attempt to fulfill all requests for accommodations. All programs are subject to change. For a list of upcoming library events, visit the <a href=\"http://www.librarieshawaii.org/events\">HSPLS Events Calendar</a>.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-19 12:00:00",
-   "end_date": "2026-12-19 14:00:00",
-   "utc_start_date": "2026-12-19 22:00:00",
-   "utc_end_date": "2026-12-20 00:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "films-movies",
-     "name": "Films &amp; Movies"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Hawai‘i State Library",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/hawaii-state-library/"
-   }
-  },
-  {
    "id": 298202,
    "url": "https://www.librarieshawaii.org/event/the-magic-of-christmas-concert-with-the-ladies-of-na-leo-lani-chorus/",
    "title": "The Magic of Christmas Concert with the Ladies of Na Leo Lani Chorus",
@@ -366,6 +115,53 @@
     "venue": "Hawai‘i &#8211; Pāhoa",
     "city": "Pāhoa",
     "url": "https://www.librarieshawaii.org/branch/pahoa-public-and-school-library/"
+   }
+  },
+  {
+   "id": 299240,
+   "url": "https://www.librarieshawaii.org/event/toddler-time-2026-12-22/",
+   "title": "Toddler Time",
+   "description": "<p data-pm-slice=\"1 1 []\"><span>Join us for Toddler Time! A joyful time filled with stories, songs, bubbles, and a fun craft to take home!</span></p>\n<p><span>Led by Ms. Pukahi, Waikiki-Kapahulu Library&#8217;s Children&#8217;s Librarian, a former elementary school teacher and librarian, and proud mother of seven, this special program is designed to spark imagination, encourage learning, and create happy memories.</span></p>\n<p>Perfect for little ones from infants to 5 years old!</p>\n<p>&nbsp;</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-22 10:00:00",
+   "end_date": "2026-12-22 10:30:00",
+   "utc_start_date": "2026-12-22 20:00:00",
+   "utc_end_date": "2026-12-22 20:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
    }
   },
   {
@@ -1148,6 +944,53 @@
    }
   },
   {
+   "id": 299449,
+   "url": "https://www.librarieshawaii.org/event/toddler-time-2026-12-29/",
+   "title": "Toddler Time",
+   "description": "<p data-pm-slice=\"1 1 []\"><span>Join us for Toddler Time! A joyful time filled with stories, songs, bubbles, and a fun craft to take home!</span></p>\n<p><span>Led by Ms. Pukahi, Waikiki-Kapahulu Library&#8217;s Children&#8217;s Librarian, a former elementary school teacher and librarian, and proud mother of seven, this special program is designed to spark imagination, encourage learning, and create happy memories.</span></p>\n<p>Perfect for little ones from infants to 5 years old!</p>\n<p>&nbsp;</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-29 10:00:00",
+   "end_date": "2026-12-29 10:30:00",
+   "utc_start_date": "2026-12-29 20:00:00",
+   "utc_end_date": "2026-12-29 20:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
+   }
+  },
+  {
    "id": 10035726,
    "url": "https://www.librarieshawaii.org/event/family-story-time-pahoa/2026-12-29/",
    "title": "Family Story Time",
@@ -1791,6 +1634,53 @@
     "venue": "Kaua‘i &#8211; Līhuʻe",
     "city": "Līhuʻe",
     "url": "https://www.librarieshawaii.org/branch/lihue-public-library/"
+   }
+  },
+  {
+   "id": 299451,
+   "url": "https://www.librarieshawaii.org/event/toddler-time-2027-01-05/",
+   "title": "Toddler Time",
+   "description": "<p data-pm-slice=\"1 1 []\"><span>Join us for Toddler Time! A joyful time filled with stories, songs, bubbles, and a fun craft to take home!</span></p>\n<p><span>Led by Ms. Pukahi, Waikiki-Kapahulu Library&#8217;s Children&#8217;s Librarian, a former elementary school teacher and librarian, and proud mother of seven, this special program is designed to spark imagination, encourage learning, and create happy memories.</span></p>\n<p>Perfect for little ones from infants to 5 years old!</p>\n<p>&nbsp;</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-05 10:00:00",
+   "end_date": "2027-01-05 10:30:00",
+   "utc_start_date": "2027-01-05 20:00:00",
+   "utc_end_date": "2027-01-05 20:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
    }
   },
   {
@@ -2779,6 +2669,53 @@
     "venue": "Hawai‘i &#8211; North Kohala",
     "city": "Kapa'au",
     "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
+   }
+  },
+  {
+   "id": 299454,
+   "url": "https://www.librarieshawaii.org/event/toddler-time-2027-01-12/",
+   "title": "Toddler Time",
+   "description": "<p data-pm-slice=\"1 1 []\"><span>Join us for Toddler Time! A joyful time filled with stories, songs, bubbles, and a fun craft to take home!</span></p>\n<p><span>Led by Ms. Pukahi, Waikiki-Kapahulu Library&#8217;s Children&#8217;s Librarian, a former elementary school teacher and librarian, and proud mother of seven, this special program is designed to spark imagination, encourage learning, and create happy memories.</span></p>\n<p>Perfect for little ones from infants to 5 years old!</p>\n<p>&nbsp;</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-12 10:00:00",
+   "end_date": "2027-01-12 10:30:00",
+   "utc_start_date": "2027-01-12 20:00:00",
+   "utc_end_date": "2027-01-12 20:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
    }
   },
   {
@@ -4535,6 +4472,53 @@
     "venue": "Hawai‘i &#8211; North Kohala",
     "city": "Kapa'au",
     "url": "https://www.librarieshawaii.org/branch/north-kohala-public-library/"
+   }
+  },
+  {
+   "id": 299457,
+   "url": "https://www.librarieshawaii.org/event/toddler-time-2027-01-26/",
+   "title": "Toddler Time",
+   "description": "<p data-pm-slice=\"1 1 []\"><span>Join us for Toddler Time! A joyful time filled with stories, songs, bubbles, and a fun craft to take home!</span></p>\n<p><span>Led by Ms. Pukahi, Waikiki-Kapahulu Library&#8217;s Children&#8217;s Librarian, a former elementary school teacher and librarian, and proud mother of seven, this special program is designed to spark imagination, encourage learning, and create happy memories.</span></p>\n<p>Perfect for little ones from infants to 5 years old!</p>\n<p>&nbsp;</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-26 10:00:00",
+   "end_date": "2027-01-26 10:30:00",
+   "utc_start_date": "2027-01-26 20:00:00",
+   "utc_end_date": "2027-01-26 20:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    },
+    {
+     "slug": "reading-programs",
+     "name": "Reading programs"
+    },
+    {
+     "slug": "storytime-for-kids",
+     "name": "Storytime (for kids)"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
    }
   },
   {

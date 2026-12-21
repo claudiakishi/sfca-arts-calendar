@@ -1,41 +1,6 @@
 {
  "events": [
   {
-   "id": 298202,
-   "url": "https://www.librarieshawaii.org/event/the-magic-of-christmas-concert-with-the-ladies-of-na-leo-lani-chorus/",
-   "title": "The Magic of Christmas Concert with the Ladies of Na Leo Lani Chorus",
-   "description": "<p>Location: Adult Reading Room</p>\n<p><span>Come celebrate the beauty of the season with the ladies of Na Leo Lani Chorus! Featuring a mix of Yuletide favorites and merry mele, this winter concert will fill you with the joy and warmth of the holiday spirit.  Open to all ages! </span></p>\n<p>Mahalo to the Friends of Kaimuki Public Library for sponsoring this event.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events on the </span><a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a><span>.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-20 14:00:00",
-   "end_date": "2026-12-20 14:45:00",
-   "utc_start_date": "2026-12-21 00:00:00",
-   "utc_end_date": "2026-12-21 00:45:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "holiday-season-december",
-     "name": "Holiday Season"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Kaimukī",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
-   }
-  },
-  {
    "id": 10053242,
    "url": "https://www.librarieshawaii.org/event/baby-storytime-6/2026-12-21/",
    "title": "Baby Storytime",

@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3417a9ac1fb511afc1bd-opens@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Keiki Craft & Storytime — opens
@@ -33,7 +33,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:3417a9ac1fb511afc1bd-closes@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Keiki Craft & Storytime — closes (last day)
@@ -50,7 +50,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:07e32f7f3a3045a6d6e0@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270109T193000
 SUMMARY:Couplet: Honey Honey Moon Moon
 DESCRIPTION:A hilarious musical comedy telling of a honeymoon fighting of
@@ -64,7 +64,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:0f3146381401c704f102@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270110T150000
 SUMMARY:Maui Pops Orchestra - Modern Broadway
 DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
@@ -79,7 +79,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:79cf6854b81d8978bc76@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270111T180000
 SUMMARY:Scriptless in Seattle
 DESCRIPTION:Scriptless in Seattle is a fast-paced comedy improv show wher
@@ -94,7 +94,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:2883c5ad8102af1b73f2@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:2027 Annual Juried Exhibition
@@ -110,7 +110,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:41453a17bd73c364f686@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270122T193000
 SUMMARY:Big Bad Voodoo Daddy
 DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
@@ -123,8 +123,24 @@ URL:https://alohacalendar.com/events/big-bad-voodoo-daddy-2027-01-22
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
+UID:2c1a42b735a0829dfa95@hawaii-arts-calendar
+DTSTAMP:20261224T163037Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Brett Goldstein: Sex\, Death\, & Small Talk
+DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
+ i\, Thursday\, January 28\, 2027. Tickets $70 to $165.  https://alohacal
+ endar.com/events/brett-goldstein-sex-death-small-talk  https://mauiarts.
+ org/show-details/brett-goldstein-sex-death-small-talk  Sources: AlohaCal
+ endar https://alohacalendar.com/events/brett-goldstein-sex-death-small-t
+ alk
+LOCATION:Maui Arts & Cultural Center (Maui)
+URL:https://alohacalendar.com/events/brett-goldstein-sex-death-small-talk
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:a6073bb19da202297718@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270205T190000
 SUMMARY:Jimmy O. Yang
 DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
@@ -138,7 +154,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:3e970e2706a78fc1d4d8@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270214T150000
 SUMMARY:An Afternoon with David Sedaris
 DESCRIPTION:David Sedaris\, America's best-selling humorist and social sa
@@ -153,7 +169,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:ee9cb3dfe1d6cab5c75a@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270220T100000
 SUMMARY:Maui Open Studios 2027: Wailuku\, North Shore & Haʻikū
 DESCRIPTION:Visit artists in their studios around Wailuku\, the North Sho
@@ -168,7 +184,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:92226fea5f2eed61a295@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270221T150000
 SUMMARY:Maui Pops Orchestra - Classical Mystery Tour
 DESCRIPTION:At the Castle Theater\, Maui Arts & Cultural Center in Kahulu
@@ -184,7 +200,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:70cb05b0cfe56b72edf1@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:The Da Vinci Code
@@ -199,7 +215,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:257097e940e3d84274b5@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270227T163000
 SUMMARY:Art Affair 2027: Curious & Extraordinary\; Wonder Awaits
 DESCRIPTION:Inspire creativity. Support the Hui & the Arts in Maui County
@@ -214,7 +230,7 @@ CATEGORIES:Food & Drink
 END:VEVENT
 BEGIN:VEVENT
 UID:41d7e5046fcadbc69fa0@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270227T100000
 SUMMARY:Maui Open Studios 2027: Kīhei
 DESCRIPTION:Visit artists in their studios around Kīhei\, February 27 an

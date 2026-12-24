@@ -1,371 +1,6 @@
 {
  "events": [
   {
-   "id": 10045527,
-   "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2026-12-23/",
-   "title": "Tai Chi Chuan",
-   "description": "<p>Have you ever wanted to learn Tai Chi? Join us at  Waikīkī-Kapahulu Library, where Jim Gusukuma leads a class in Yang Style 108 Tai Chi! Previous experience not required.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-23 09:15:00",
-   "end_date": "2026-12-23 10:15:00",
-   "utc_start_date": "2026-12-23 19:15:00",
-   "utc_end_date": "2026-12-23 20:15:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "health-and-wellness",
-     "name": "Health &amp; Wellness"
-    },
-    {
-     "slug": "sports-and-fitness",
-     "name": "Sports &amp; Fitness"
-    }
-   ],
-   "tags": [
-    {
-     "slug": "adults",
-     "name": "adults"
-    },
-    {
-     "slug": "community",
-     "name": "community"
-    },
-    {
-     "slug": "kupuna",
-     "name": "Kupuna"
-    },
-    {
-     "slug": "low-impact",
-     "name": "low impact"
-    },
-    {
-     "slug": "tai-chi",
-     "name": "tai chi"
-    },
-    {
-     "slug": "tai-chi-chuan",
-     "name": "Tai Chi Chuan"
-    },
-    {
-     "slug": "yang-108",
-     "name": "yang 108"
-    }
-   ],
-   "venue": {
-    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
-   }
-  },
-  {
-   "id": 10046863,
-   "url": "https://www.librarieshawaii.org/event/mahjong-for-beginners/2026-12-23/",
-   "title": "Hong Kong Style Mahjong for Beginners",
-   "description": "<p>Ever wanted to learn mahjong, but all your friends are already experts, with no time to teach you? Join us for a beginner-friendly group that will help you learn learn the basics. Every Wednesday until further notice.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-23 09:30:00",
-   "end_date": "2026-12-23 12:00:00",
-   "utc_start_date": "2026-12-23 19:30:00",
-   "utc_end_date": "2026-12-23 22:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Honoka‘a",
-    "city": "Honoka‘a",
-    "url": "https://www.librarieshawaii.org/branch/honokaa-public-library/"
-   }
-  },
-  {
-   "id": 10035261,
-   "url": "https://www.librarieshawaii.org/event/keiki-storytime-9/2026-12-23/",
-   "title": "Keiki Storytime",
-   "description": "<p><span>Join us for Keiki Storytime every Wednesday at 10am! This storytime is designed for preschool-age children and features themed stories, rhymes, and songs. Each storytime is followed by a simple craft. All children must be accompanied by a parent or caregiver.</span></p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-23 10:00:00",
-   "end_date": "2026-12-23 11:00:00",
-   "utc_start_date": "2026-12-23 20:00:00",
-   "utc_end_date": "2026-12-23 21:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    },
-    {
-     "slug": "storytime-for-kids",
-     "name": "Storytime (for kids)"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Liliha",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
-   }
-  },
-  {
-   "id": 295694,
-   "url": "https://www.librarieshawaii.org/event/family-holiday-story-time-12-23-26/",
-   "title": "Family Holiday Story Time",
-   "description": "<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Join Julia for cozy holiday stories, songs, and play to strengthen early literacy skills for the whole family. </span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\"><strong>All are welcome! </strong>This program is suitable for <strong>all ages, particularly 0-5</strong>. This is our final storytime of the year!</span></p>\n<p class=\"cvGsUA direction-ltr align-start para-style-body\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Young children must be accompanied by a parent or adult caregiver.</span><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none white-space-prewrap\"></span></p>\n<p>Mahalo nui to the <em>Friends of the Libraries, Kona</em> (F.O.L.K.) for sponsoring this program!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedules are subject to change.</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-23 10:00:00",
-   "end_date": "2026-12-23 11:00:00",
-   "utc_start_date": "2026-12-23 20:00:00",
-   "utc_end_date": "2026-12-23 21:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    },
-    {
-     "slug": "reading-programs",
-     "name": "Reading programs"
-    },
-    {
-     "slug": "storytime-for-kids",
-     "name": "Storytime (for kids)"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Kailua-Kona",
-    "city": "Kailua-Kona",
-    "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
-   }
-  },
-  {
-   "id": 296578,
-   "url": "https://www.librarieshawaii.org/event/holiday-sing-along/",
-   "title": "Holiday Sing-Along",
-   "description": "<p>Celebrate the holiday season with a merry sing-along!</p>\n<p>This is a 30-minute program led by volunteers from the group Sing For Your Life. Sing For Your Life has been bringing sing-along entertainment to O&#8217;ahu since 2016. Their purpose is to uplift, inspire, promote friendship, and strengthen the community.</p>\n<p>Recommended for children and families. All children must be accompanied by an adult. This program will immediately follow Keiki Storytime.</p>\n<p><span>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged but not required. Program schedule is subject to change.</span></p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-23 10:30:00",
-   "end_date": "2026-12-23 11:00:00",
-   "utc_start_date": "2026-12-23 20:30:00",
-   "utc_end_date": "2026-12-23 21:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "holiday-season-december",
-     "name": "Holiday Season"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Liliha",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/liliha-public-library/"
-   }
-  },
-  {
-   "id": 295955,
-   "url": "https://www.librarieshawaii.org/event/holiday-magic-melodies/",
-   "title": "Holiday Magic &amp; Melodies",
-   "description": "<p data-pm-slice=\"1 1 []\">Waiʻanae Public Library invites everyone to join us for<strong> Holiday Magic &amp; Melodies!</strong> Enjoy the sounds of the season with festive Christmas music and holiday favorites. Stop by the Children&#8217;s Section from <strong>1:00 PM to 3:00 PM</strong> and celebrate the magic of Christmas through music, community, and holiday cheer!</p>\n<div>\n<p>The afternoon will also feature a special Santa Claus Storytime for keiki and families to enjoy together. Following Storytime, children will receive a simple Christmas gift while supplies last.</p>\n<p>Bring your ʻohana and enjoy a festive afternoon filled with holiday music, Christmas fun, and seasonal cheer. Whether you&#8217;re singing along to familiar favorites, listening to holiday stories, or celebrating with family and friends, there will be something for everyone to enjoy.</p>\n<p>All ages are welcome. We hope to see you there!</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events on the HSPLS Events Calendar.</p>\n</div>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-23 13:00:00",
-   "end_date": "2026-12-23 15:00:00",
-   "utc_start_date": "2026-12-23 23:00:00",
-   "utc_end_date": "2026-12-24 01:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "holiday-season-december",
-     "name": "Holiday Season"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Waiʻanae",
-    "city": "Waiʻanae",
-    "url": "https://www.librarieshawaii.org/branch/waianae-public-library/"
-   }
-  },
-  {
-   "id": 297112,
-   "url": "https://www.librarieshawaii.org/event/talk-story-time-2026-12-23/",
-   "title": "Talk Story-Time",
-   "description": "<p><span data-teams=\"true\">Youth Service Librarians, Ms. Pukahi (Children&#8217;s Librarian) and Mrs. Kylee (Young Adult Librarian) team up to bring you an after school extravaganza!</span></p>\n<p><span data-teams=\"true\">Join us for read alouds, book talks, singing, bubbles, and fun crafts for the whole family! Literacy is always fun with us.</span></p>\n<p>Appropriate for PreK to Middle School.</p>\n<div class=\"tribe-events-single-event-description tribe-events-content\">\n<div class=\"tribe-events-single-event-description tribe-events-content\">\n<p>&nbsp;</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>\n</div>\n</div>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-23 14:00:00",
-   "end_date": "2026-12-23 15:00:00",
-   "utc_start_date": "2026-12-24 00:00:00",
-   "utc_end_date": "2026-12-24 01:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "activities",
-     "name": "Arts &amp; Crafts"
-    },
-    {
-     "slug": "books",
-     "name": "Books"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    },
-    {
-     "slug": "music",
-     "name": "Music"
-    },
-    {
-     "slug": "reading-programs",
-     "name": "Reading programs"
-    },
-    {
-     "slug": "storytime-for-kids",
-     "name": "Storytime (for kids)"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
-    "city": "Honolulu",
-    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
-   }
-  },
-  {
-   "id": 296924,
-   "url": "https://www.librarieshawaii.org/event/pokemon-club-10/",
-   "title": "Pokémon Club",
-   "description": "<p>Learn to play the Pokémon Trading Card Game (TCG)! Demo decks will be provided for learning and casual game play.</p>\n<p><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Learn to play the Pokémon Trading Card Game (TCG)! Demo decks will be provided for learning and casual game play. Fans of all </span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">ages are welcome to join</span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">. Young children must be accompanied by an adult caregiver. No signup required, just come ready to learn and play!</span></p>\n<p><span>We are accepting donations of new or old Pokémon Trading Cards. This program is thanks to a partnership with AASL/ALSC and the Pokémon Company.</span></p>\n<p class=\"cvGsUA direction-ltr align-center para-style-body\"><em><span data-contrast=\"auto\" xml:lang=\"EN-US\" lang=\"EN-US\" class=\"TextRun SCXW1752196 BCX0\"><span class=\"NormalTextRun SCXW1752196 BCX0\">Anyone who requires an auxiliary aid or service for effective communication,</span><span class=\"NormalTextRun SCXW1752196 BCX0\"> </span><span class=\"NormalTextRun SCXW1752196 BCX0\">or a modification of policies or procedures to </span><span class=\"NormalTextRun SCXW1752196 BCX0\">participate</span><span class=\"NormalTextRun SCXW1752196 BCX0\"> in a program, service, or activity should contact library staff as soon as possible. Advance requests </span><span class=\"NormalTextRun SCXW1752196 BCX0\">48 hours</span><span class=\"NormalTextRun SCXW1752196 BCX0\"> or more before the event are </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW1752196 BCX0\">encouraged, but</span><span class=\"NormalTextRun SCXW1752196 BCX0\"> not </span><span class=\"NormalTextRun SCXW1752196 BCX0\">required</span><span class=\"NormalTextRun SCXW1752196 BCX0\">.</span><span class=\"NormalTextRun SCXW1752196 BCX0\"> </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW1752196 BCX0\">Program</span><span class=\"NormalTextRun SCXW1752196 BCX0\"> schedule is subject to change.</span></span><span class=\"EOP Selected SCXW1752196 BCX0\" data-ccp-props=\"{}\"> </span></em></p>\n<p>&nbsp;</p>",
-   "excerpt": "",
-   "all_day": false,
-   "start_date": "2026-12-23 16:00:00",
-   "end_date": "2026-12-23 18:00:00",
-   "utc_start_date": "2026-12-24 02:00:00",
-   "utc_end_date": "2026-12-24 04:00:00",
-   "timezone": "Pacific/Honolulu",
-   "cost": "",
-   "website": "",
-   "categories": [
-    {
-     "slug": "community",
-     "name": "Community"
-    },
-    {
-     "slug": "culture",
-     "name": "Culture"
-    },
-    {
-     "slug": "entertainment",
-     "name": "Entertainment"
-    },
-    {
-     "slug": "films-movies",
-     "name": "Films &amp; Movies"
-    },
-    {
-     "slug": "games",
-     "name": "Games"
-    },
-    {
-     "slug": "learning",
-     "name": "Learning"
-    }
-   ],
-   "tags": [],
-   "venue": {
-    "venue": "Hawai‘i &#8211; Kealakekua",
-    "city": "Kealakekua",
-    "url": "https://www.librarieshawaii.org/branch/kealakekua-public-library/"
-   }
-  },
-  {
    "id": 10053171,
    "url": "https://www.librarieshawaii.org/event/babies-and-blankets-2025-05-29-2025-07-31-2025-10-30/2026-12-24/",
    "title": "Babies, Books, and Blankets",
@@ -836,6 +471,41 @@
     "venue": "O‘ahu &#8211; Salt Lake-Moanalua",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/salt-lake-moanalua-public-library/"
+   }
+  },
+  {
+   "id": 10053462,
+   "url": "https://www.librarieshawaii.org/event/boom-whacker-wednesdays/2026-12-30/",
+   "title": "Boom Whacker Wednesdays",
+   "description": "<p>Back only for Winter Break: make some music (or at least noise) with Kylee!</p>\n<p>Learn about music notes and octaves, play fun songs, and enjoy the magic of boom whackers.</p>\n<p>&nbsp;</p>\n<p><em>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</em></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2026-12-30 13:00:00",
+   "end_date": "2026-12-30 14:00:00",
+   "utc_start_date": "2026-12-30 23:00:00",
+   "utc_end_date": "2026-12-31 00:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "games",
+     "name": "Games"
+    },
+    {
+     "slug": "music",
+     "name": "Music"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waikīkī-Kapahulu",
+    "city": "Honolulu",
+    "url": "https://www.librarieshawaii.org/branch/waikiki-kapahulu-public-library/"
    }
   },
   {
@@ -3281,6 +2951,45 @@
    }
   },
   {
+   "id": 299716,
+   "url": "https://www.librarieshawaii.org/event/chinese-lion-dance/",
+   "title": "Chinese Lion Dance",
+   "description": "<p>Welcome in the Chinese New Year at Kailua Public Library. Come celebrate 2027, the Year of the Ram, with a lion dance performed by the Gee Yung Dragon &amp; Lion Dance Sports Association.</p>\n<p>&nbsp;</p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. All programs are subject to change. See a schedule of upcoming events at librarieshawaii.org/events.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-16 11:00:00",
+   "end_date": "2027-01-16 11:30:00",
+   "utc_start_date": "2027-01-16 21:00:00",
+   "utc_end_date": "2027-01-16 21:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "librarieshawaii.org/events",
+   "categories": [
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "holiday-season-december",
+     "name": "Holiday Season"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kailua",
+    "city": "Kailua",
+    "url": "https://www.librarieshawaii.org/branch/kailua/"
+   }
+  },
+  {
    "id": 10053344,
    "url": "https://www.librarieshawaii.org/event/hawaiian-language-beginners-class-for-adults-series-3/2027-01-16/",
    "title": "Hawaiian Language Beginner&#8217;s Class for Adults &#8211; Series",
@@ -4891,6 +4600,41 @@
     "venue": "O‘ahu &#8211; Kaimukī",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 299750,
+   "url": "https://www.librarieshawaii.org/event/readers-group-2027jan/",
+   "title": "Readers Group",
+   "description": "<p class=\"cvGsUA block-font-kerning-normal block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-start\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Books can transport us to different places and open doors to new ways of thinking and being. </span><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\"></span></p>\n<p>Join the Readers Group at the Waialua Public Library to discuss the book of the month and engage in lively (and respectful) discourse with other readers.</p>\n<p class=\"cvGsUA block-font-kerning-normal block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-start\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">This month&#8217;s selection is: <strong>The Light Between Oceans&#8221; by M.L. Stedman</strong></span></p>\n<p>From the publisher:</p>\n<div>\n<div>\n<div>\n<blockquote><p><span><span class=\"aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">After four harrowing years on the Western Front, Tom Sherbourne returns to Australia and takes a job as the lighthouse keeper on Janus Rock, nearly half a day’s journey from the coast. To this isolated island, where the supply boat comes once a season, Tom brings a young, bold, and loving wife, Isabel. Years later, after two miscarriages and one stillbirth, the grieving Isabel hears a baby’s cries on the wind. A boat has washed up onshore carrying a dead man and a living baby.</span></span></p></blockquote>\n</div>\n</div>\n<p>Copies will be available in-branch for a limited time.</p>\n</div>\n<p class=\"cvGsUA block-font-kerning-normal block-font-feature-liga-off block-font-feature-clig-off block-font-feature-calt-off direction-ltr align-center\"><em><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Best suited for adults.</span></em></p>\n<p>Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required.</p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-28 09:30:00",
+   "end_date": "2027-01-28 10:30:00",
+   "utc_start_date": "2027-01-28 19:30:00",
+   "utc_end_date": "2027-01-28 20:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "books",
+     "name": "Books"
+    },
+    {
+     "slug": "community",
+     "name": "Community"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Waialua",
+    "city": "Waialua",
+    "url": "https://www.librarieshawaii.org/branch/waialua-public-library/"
    }
   },
   {

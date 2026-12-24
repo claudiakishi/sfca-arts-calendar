@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:205c3d6495025c3983b8@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270104T163000
 DTEND;TZID=Pacific/Honolulu:20270104T173000
 SUMMARY:Kaua‘i Live Poets Society Workshop
@@ -32,7 +32,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:39a06800ea545401a5c8@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270115T103000
 DTEND;TZID=Pacific/Honolulu:20270115T113000
 SUMMARY:Hawaiʻi Symphony Orchestra – Small Ensemble Community Concerts
@@ -52,7 +52,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:bd7bee6c1d3f0caec4b5@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270115T120000
 DTEND;TZID=Pacific/Honolulu:20270115T124500
 SUMMARY:Hawaiʻi Symphony Orchestra – Small Ensemble Community Concerts
@@ -72,7 +72,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:fdbbbc404745f069cf53@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270115T143000
 DTEND;TZID=Pacific/Honolulu:20270115T153000
 SUMMARY:Hawaiʻi Symphony Orchestra – Small Ensemble Community Concerts
@@ -92,7 +92,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:78155fd051538c4687f6@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270201T163000
 DTEND;TZID=Pacific/Honolulu:20270201T173000
 SUMMARY:Kaua‘i Live Poets Society Workshop
@@ -107,24 +107,8 @@ URL:https://www.librarieshawaii.org/event/kauai-live-poets-society-worksh
 CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
-UID:b3ef1600a8a1003f2e41@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
-DTSTART;TZID=Pacific/Honolulu:20261223T130000
-DTEND;TZID=Pacific/Honolulu:20261223T170000
-SUMMARY:Makai Music & Art Festival Kauai
-DESCRIPTION:Come share the Aloha with us every Wednesday from 1-5pm at ou
- r Makai Music and Art Festival Kaua’i. Free-entry\, f  https://alohaca
- lendar.com/events/makai-music-art-festival-kauai-2026-12-23  Sources: Al
- ohaCalendar https://alohacalendar.com/events/makai-music-art-festival-ka
- uai-2026-12-23
-LOCATION:Princeville Makai Golf Club (Kauai)
-URL:https://alohacalendar.com/events/makai-music-art-festival-kauai-2026-
- 12-23
-CATEGORIES:Concerts & Live Music
-END:VEVENT
-BEGIN:VEVENT
 UID:e9ae126603d38d38ff09-opens@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — opens
@@ -141,7 +125,7 @@ CATEGORIES:Farmers Markets
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ae126603d38d38ff09-closes@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Kauai Beach Resort Kauai Made Craft Fair Fridays — closes (last
@@ -159,7 +143,7 @@ CATEGORIES:Farmers Markets
 END:VEVENT
 BEGIN:VEVENT
 UID:303b38c383d17c16e714-opens@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Kauai Museum 1st Thursday Courtyard Market — opens
@@ -176,7 +160,7 @@ CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:303b38c383d17c16e714-closes@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Kauai Museum 1st Thursday Courtyard Market — closes (last day)
@@ -192,8 +176,22 @@ URL:https://alohacalendar.com/events/kauai-museum-1st-thursday-courtyard-
 CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
+UID:1ec43bf1ffc432b52db7@hawaii-arts-calendar
+DTSTAMP:20261224T163037Z
+DTSTART;TZID=Pacific/Honolulu:20270108T170000
+SUMMARY:Hanapēpē Friday Art Night
+DESCRIPTION:Kauaʻi’s weekly art night in Hanapēpē: open galleries\, 
+ live music and food vendors on the old main street. Fridays\, 5–8 PM. 
+ Free.  https://alohacalendar.com/events/hanapepe-friday-art-night  Sourc
+ es: AlohaCalendar https://alohacalendar.com/events/hanapepe-friday-art-n
+ ight
+LOCATION:Historic Hanapepe Town (Kauai)
+URL:https://alohacalendar.com/events/hanapepe-friday-art-night
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
 UID:4ebf693afb5f7b94c9a9@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270206T190000
 DTEND;TZID=Pacific/Honolulu:20270206T210000
 SUMMARY:American String Quartet & Clarinetist Stefan Schilling
@@ -209,7 +207,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:95314b4b45c05e0956fd@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270212T190000
 SUMMARY:An Evening With David Sedaris
 DESCRIPTION:David Sedaris\, America’s best-selling humorist and social 
@@ -218,13 +216,13 @@ DESCRIPTION:David Sedaris\, America’s best-selling humorist and social
  etmaster.com/an-evening-with-david-sedaris-lihue-hawaii-02-12-2027/event
  /0A0064949E9C5BA0  Sources: AlohaCalendar https://alohacalendar.com/even
  ts/an-evening-with-david-sedaris
-LOCATION:Kauai Community College (Kauai)
+LOCATION:KCC Performing Arts Center (Kauai)
 URL:https://alohacalendar.com/events/an-evening-with-david-sedaris
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:9bc2a21b577a226c4f49@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270212T100000
 SUMMARY:Kaua’i Quilt Show 2027
 DESCRIPTION:Our 22nd Annual Kaua’i Quilt Show is FEBRUARY 12-24 2027. H
@@ -237,7 +235,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:d43f19cb3e26d4552ef1@hawaii-arts-calendar
-DTSTAMP:20261223T163816Z
+DTSTAMP:20261224T163037Z
 DTSTART;TZID=Pacific/Honolulu:20270226T190000
 SUMMARY:The Cemetery Club
 DESCRIPTION:Ivan Menchell's comedy about three widows\, from Kauaʻi Comm

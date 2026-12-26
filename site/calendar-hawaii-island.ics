@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:70eca5c5c711a9a6ca22@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270105T160000
 DTEND;TZID=Pacific/Honolulu:20270105T173000
 SUMMARY:Cozy Crafternoon: Clay Critters
@@ -34,7 +34,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:c32a56deb52d096247b2@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270107T150000
 DTEND;TZID=Pacific/Honolulu:20270107T160000
 SUMMARY:Kohala Kendama Club
@@ -50,7 +50,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:073a3b878d8635f3ddbb@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270109T140000
 DTEND;TZID=Pacific/Honolulu:20270109T153000
 SUMMARY:Hawaiian Language Beginner’s Class for Adults – Series
@@ -69,7 +69,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:3f8841b97ea9bebbef93@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270111T173000
 DTEND;TZID=Pacific/Honolulu:20270111T185000
 SUMMARY:Hawaiian History Talk Story-The History of Sugar
@@ -86,7 +86,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:d755d1e052c8440df98a@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270113T140000
 DTEND;TZID=Pacific/Honolulu:20270113T150000
 SUMMARY:Earthquake Hazards
@@ -99,7 +99,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:688f3e2db67231e23c6c@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270114T150000
 DTEND;TZID=Pacific/Honolulu:20270114T160000
 SUMMARY:Kohala Kendama Club
@@ -115,7 +115,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:b6af3b5d05211744800d@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270116T140000
 DTEND;TZID=Pacific/Honolulu:20270116T153000
 SUMMARY:Hawaiian Language Beginner’s Class for Adults – Series
@@ -134,7 +134,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:314ce997126524edd264@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270121T150000
 DTEND;TZID=Pacific/Honolulu:20270121T160000
 SUMMARY:Kohala Kendama Club
@@ -150,7 +150,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:f91b09041de352941b82@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270123T100000
 DTEND;TZID=Pacific/Honolulu:20270123T113000
 SUMMARY:Teen Reading Feast featuring ‘A Forgery of Fate’ (Part 2)
@@ -170,7 +170,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:a871172859d6dd0a211b@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270123T140000
 DTEND;TZID=Pacific/Honolulu:20270123T153000
 SUMMARY:Hawaiian Language Beginner’s Class for Adults – Series
@@ -189,7 +189,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:ccd453d7166c41d39b32@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270125T173000
 DTEND;TZID=Pacific/Honolulu:20270125T190000
 SUMMARY:Ancient Medicine is Natural Medicine with Dr. Deborah Ardolf\, ND
@@ -209,7 +209,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:4c6e1e490412695beae2@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270128T150000
 DTEND;TZID=Pacific/Honolulu:20270128T160000
 SUMMARY:Kohala Kendama Club
@@ -225,7 +225,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:78fc4bded498d406d456@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270130T100000
 DTEND;TZID=Pacific/Honolulu:20270130T120000
 SUMMARY:Needlework Social Circle
@@ -241,7 +241,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:99b33a420a0ea4bf0366@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270130T140000
 DTEND;TZID=Pacific/Honolulu:20270130T153000
 SUMMARY:Hawaiian Language Beginner’s Class for Adults – Series
@@ -260,7 +260,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:8a7d382fb1a06a168d29@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270222T173000
 DTEND;TZID=Pacific/Honolulu:20270222T190000
 SUMMARY:Ancient Medicine is Natural Medicine with Dr. Deborah Ardolf\, ND
@@ -281,7 +281,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:612194576bace8125dde@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Kris Fuchigami in Concert at the Volcano Art Center  Saturday\, J
@@ -301,7 +301,7 @@ CATEGORIES:Concert
 END:VEVENT
 BEGIN:VEVENT
 UID:61328d3d00d7599a2ace@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Swing Dance Class: Swinging in the Forest  Saturdays\, January 16
@@ -321,7 +321,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:f42a44c3e7a6892efd37-opens@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Cyanotype Class with Joe Laceby  Wednesdays\, January 20th throug
@@ -341,7 +341,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:f42a44c3e7a6892efd37-closes@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Cyanotype Class with Joe Laceby  Wednesdays\, January 20th throug
@@ -361,7 +361,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:4e0fc73d1476c9ee7718@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Glass Mosaic Class  March 20th & 21st
@@ -378,7 +378,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:a62c7533fccc0f8df961@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20261226T190000
 SUMMARY:Die Hard at the Aloha Theatre
 DESCRIPTION:The 1988 Christmas Eve action movie on the big screen in Keal
@@ -393,7 +393,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:9db807e5424f555d9a3c-opens@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Club Kid at the Palace Theater — opens
@@ -410,7 +410,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:9db807e5424f555d9a3c-closes@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Club Kid at the Palace Theater — closes (last day)
@@ -427,7 +427,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:2adf7a0b3d91b591da02@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270108T190000
 SUMMARY:Behemoth! at the Palace Theater
 DESCRIPTION:Pedro Pascal plays a cellist coming home to Los Angeles after
@@ -441,7 +441,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:b39f5134773dd514c541@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270109T150000
 SUMMARY:The 100th\, Seeds of Aloha: Free Screening
 DESCRIPTION:Free documentary about Hawaiʻi's 100th Infantry Battalion an
@@ -457,7 +457,7 @@ CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:c2eb2492c719adb19902@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270110T180000
 SUMMARY:POTUS: Free Play Reading
 DESCRIPTION:Local actors read Selina Fillinger's White House farce about 
@@ -472,7 +472,7 @@ CATEGORIES:Comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:8fb33fe8fc4010c53c23@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270115T190000
 SUMMARY:Club Kahilu Dance Night: Afro Fusion Night w/ Fara Tolno
 DESCRIPTION:Feel the beat and move your soul with Fara Tolno\, master per
@@ -487,23 +487,8 @@ URL:https://alohacalendar.com/events/club-kahilu-dance-night-afro-fusion-
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
-UID:f9e75bd37cd029401a5b@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
-DTSTART;TZID=Pacific/Honolulu:20270115T173000
-SUMMARY:Artist Talk and Potluck with Lisa Maione
-DESCRIPTION:A free artist talk and potluck dinner at Donkey Mill Art Cent
- er\, Holualoa. Friday\, January 15\, 2027\, 5:30–7:30 PM.  https://alo
- hacalendar.com/events/lisa-maione-artist-talk-donkey-mill-2027-01-15  So
- urces: AlohaCalendar https://alohacalendar.com/events/lisa-maione-artist
- -talk-donkey-mill-2027-01-15
-LOCATION:Donkey Mill Art Center (Big Island)
-URL:https://alohacalendar.com/events/lisa-maione-artist-talk-donkey-mill-
- 2027-01-15
-CATEGORIES:Community
-END:VEVENT
-BEGIN:VEVENT
 UID:d4897f64efdd4d4ebf27@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270115T170000
 SUMMARY:Over the Ānuenue: Muʻumuʻu Exhibit Opening
 DESCRIPTION:Opening night of a muʻumuʻu exhibit at Wailoa Center\, Hilo
@@ -517,8 +502,23 @@ URL:https://alohacalendar.com/events/over-the-anuenue-muumuu-exhibit-open
 CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
+UID:f9e75bd37cd029401a5b@hawaii-arts-calendar
+DTSTAMP:20261226T154221Z
+DTSTART;TZID=Pacific/Honolulu:20270115T173000
+SUMMARY:Artist Talk and Potluck with Lisa Maione
+DESCRIPTION:A free artist talk and potluck dinner at Donkey Mill Art Cent
+ er\, Holualoa. Friday\, January 15\, 2027\, 5:30–7:30 PM.  https://alo
+ hacalendar.com/events/lisa-maione-artist-talk-donkey-mill-2027-01-15  So
+ urces: AlohaCalendar https://alohacalendar.com/events/lisa-maione-artist
+ -talk-donkey-mill-2027-01-15
+LOCATION:Donkey Mill Art Center (Big Island)
+URL:https://alohacalendar.com/events/lisa-maione-artist-talk-donkey-mill-
+ 2027-01-15
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
 UID:d01965407c612d87a380@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270116T100000
 SUMMARY:Hawaiian Islands Comic Art Festival 2027
 DESCRIPTION:Meet comic artists like Stan Sakai and Bill Sienkiewicz in Ko
@@ -533,7 +533,7 @@ CATEGORIES:Festivals
 END:VEVENT
 BEGIN:VEVENT
 UID:526a64364b24384e80b8-opens@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Script & Sip — opens
@@ -549,7 +549,7 @@ CATEGORIES:Nightlife
 END:VEVENT
 BEGIN:VEVENT
 UID:526a64364b24384e80b8-closes@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Script & Sip — closes (last day)
@@ -565,7 +565,7 @@ CATEGORIES:Nightlife
 END:VEVENT
 BEGIN:VEVENT
 UID:4f227cac737dde6352dc@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270121T190000
 SUMMARY:Yu & I: Violin and Guitar in Hilo
 DESCRIPTION:Violin and guitar duo Yu & I. Thursday\, January 21\, 2027\, 
@@ -579,7 +579,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:8dc5b4c25e20ce5c1ca0@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270122T193000
 SUMMARY:The Playboy of the Western World (National Theatre Live)
 DESCRIPTION:A filmed National Theatre production of J.M. Synge's dark Iri
@@ -595,7 +595,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:aecc633009614a6db439@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Illuminate: Art Auction Opening Reception
@@ -611,7 +611,7 @@ CATEGORIES:Community
 END:VEVENT
 BEGIN:VEVENT
 UID:5532cbca3c91fcf12e03@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270203T190000
 SUMMARY:American String Quartet with Stefan Schilling in Hilo
 DESCRIPTION:A celebrated string quartet with clarinetist Stefan Schilling
@@ -626,7 +626,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:f7416d1f2013bd3dac53@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270206T090000
 SUMMARY:34th Waimea Cherry Blossom Heritage Festival
 DESCRIPTION:Free cherry blossom festival across Waimea town on Hawaiʻi I
@@ -642,7 +642,7 @@ CATEGORIES:Festivals
 END:VEVENT
 BEGIN:VEVENT
 UID:300b41d9255432c04c12@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Love Letters
@@ -658,7 +658,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:707b8f46e91448066c41@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270213T200000
 SUMMARY:An Evening With David Sedaris
 DESCRIPTION:David Sedaris\, America’s best-selling humorist and social 
@@ -673,7 +673,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:198fa19620c80a2cec5e@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270214T190000
 SUMMARY:Valentine's Dinner & Dancing w/ Jesse Snyder
 DESCRIPTION:Celebrate Valentine’s Day with an intimate evening of dinne
@@ -689,7 +689,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:14363a0d17582fe74d4e-opens@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Mary Poppins at the Aloha Theatre — opens
@@ -706,7 +706,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:14363a0d17582fe74d4e-closes@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Mary Poppins at the Aloha Theatre — closes (last day)
@@ -723,7 +723,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:dc32f0e3f30c193cfdb1@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270220T160000
 SUMMARY:Illuminate: Donkey Mill Art Center Auction
 DESCRIPTION:A live art auction with dinner and artists at work\, for Donk
@@ -738,7 +738,7 @@ CATEGORIES:Food & Drink
 END:VEVENT
 BEGIN:VEVENT
 UID:470bca0c445eae5626d1@hawaii-arts-calendar
-DTSTAMP:20261225T163535Z
+DTSTAMP:20261226T154221Z
 DTSTART;TZID=Pacific/Honolulu:20270228T140000
 SUMMARY:Cristina Cazorla Dance Company: Danzas Solemnes
 DESCRIPTION:Experience the Hawai‘i debut of Cristina Cazorla Dance Comp

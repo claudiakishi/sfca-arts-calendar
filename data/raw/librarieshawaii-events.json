@@ -1188,6 +1188,49 @@
    }
   },
   {
+   "id": 299976,
+   "url": "https://www.librarieshawaii.org/event/pokemon-club-11/",
+   "title": "Pokemon Club",
+   "description": "<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">\n<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">Keiki ages 5-14 are invited to join Kapolei Public Library’s Pokémon Club!</div>\n</div>\n<ul>\n<li data-olk-copy-source=\"MessageBody\">\n<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">1/6: Learn and play the Pokémon Trading Card Game (TCG). Cards will be loaned to newcomers. Experienced players are encouraged to join in and may bring their own cards (that should be marked to prevent them from being mixed up with another person’s deck).</div>\n</li>\n<li data-olk-copy-source=\"MessageBody\">\n<div class=\"x_elementToProof\">1/20: Turn your Pokémon drawings into a fun pendant that you can use as a keychain, jewelry, or more using shrink plastic!.</div>\n</li>\n</ul>\n<p>We are accepting donations of new or old Pokémon Trading Cards. This program is thanks to a partnership with AASL/ALSC and the Pokémon Company.</p>\n<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">\n<div class=\"x_elementToProof\"><span data-contrast=\"none\">All programs are subject to change. Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. See a schedule of upcoming events on the <a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a>.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559685&quot;:0,&quot;335559737&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-06 14:30:00",
+   "end_date": "2027-01-06 16:00:00",
+   "utc_start_date": "2027-01-07 00:30:00",
+   "utc_end_date": "2027-01-07 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "games",
+     "name": "Games"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kapolei",
+    "city": "Kapolei",
+    "url": "https://www.librarieshawaii.org/branch/kapolei-public-library/"
+   }
+  },
+  {
    "id": 10053270,
    "url": "https://www.librarieshawaii.org/event/haw-301/2027-01-06/",
    "title": "HAW 301",
@@ -3151,6 +3194,49 @@
     "venue": "Hawai‘i &#8211; Kailua-Kona",
     "city": "Kailua-Kona",
     "url": "https://www.librarieshawaii.org/branch/kailua-kona-public-library/"
+   }
+  },
+  {
+   "id": 299978,
+   "url": "https://www.librarieshawaii.org/event/pokemon-club-12/",
+   "title": "Pokemon Club",
+   "description": "<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">\n<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">Keiki ages 5-14 are invited to join Kapolei Public Library’s Pokémon Club!</div>\n</div>\n<div></div>\n<div class=\"x_elementToProof\">You’re invited to turn your Pokémon drawings into a fun pendant that you can use for a keychain, jewelry, or more using shrink plastic!.</div>\n<p>We are accepting donations of new or old Pokémon Trading Cards. This program is thanks to a partnership with AASL/ALSC and the Pokémon Company.</p>\n<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">\n<div class=\"x_elementToProof\"><span data-contrast=\"none\">All programs are subject to change. Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service, or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. See a schedule of upcoming events on the <a href=\"http://librarieshawaii.org/events\">HSPLS Events Calendar</a>.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559685&quot;:0,&quot;335559737&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></div>\n</div>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-01-20 14:30:00",
+   "end_date": "2027-01-20 16:00:00",
+   "utc_start_date": "2027-01-21 00:30:00",
+   "utc_end_date": "2027-01-21 02:00:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "activities",
+     "name": "Arts &amp; Crafts"
+    },
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "games",
+     "name": "Games"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kapolei",
+    "city": "Kapolei",
+    "url": "https://www.librarieshawaii.org/branch/kapolei-public-library/"
    }
   },
   {

@@ -5026,6 +5026,45 @@
    }
   },
   {
+   "id": 10053930,
+   "url": "https://www.librarieshawaii.org/event/mahjong-morning-10/2027-02-02/",
+   "title": "Mahjong Morning",
+   "description": "<p style=\"background: white;vertical-align: baseline;margin: 0in 0in 12.0pt 0in\"><span style=\"font-size: 13.5pt;font-family: &apos;Source Sans 3&apos;,sans-serif;color: #141827\">Interested in playing basic Chinese mahjong?  Stop by the library for a chance to play!  Tables are open for teen and adult players.  All are welcome and tables are available for beginners and experienced players.</span></p>\n<p>Mahjong Mornings are usually held on the first and third Tuesdays of each month except during state holidays.</p>\n<p>This program is sponsored by the Friends of the Library Kapolei.</p>\n<p style=\"background: white;vertical-align: baseline;margin: 0in 0in 21.0pt 0in\"><span style=\"font-size: 13.5pt;font-family: &apos;Source Sans 3&apos;,sans-serif;color: #141827\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-02 11:00:00",
+   "end_date": "2027-02-02 13:30:00",
+   "utc_start_date": "2027-02-02 21:00:00",
+   "utc_end_date": "2027-02-02 23:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "games",
+     "name": "Games"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kapolei",
+    "city": "Kapolei",
+    "url": "https://www.librarieshawaii.org/branch/kapolei-public-library/"
+   }
+  },
+  {
    "id": 10045533,
    "url": "https://www.librarieshawaii.org/event/tai-chi-chuan-2/2027-02-03/",
    "title": "Tai Chi Chuan",
@@ -5824,6 +5863,45 @@
     "venue": "O‘ahu &#8211; Kaimukī",
     "city": "Honolulu",
     "url": "https://www.librarieshawaii.org/branch/kaimuki-public-library/"
+   }
+  },
+  {
+   "id": 10053918,
+   "url": "https://www.librarieshawaii.org/event/mahjong-morning-9/2027-02-16/",
+   "title": "Mahjong Morning",
+   "description": "<p style=\"background: white;vertical-align: baseline;margin: 0in 0in 12.0pt 0in\"><span style=\"font-size: 13.5pt;font-family: &apos;Source Sans 3&apos;,sans-serif;color: #141827\">Interested in playing basic Chinese mahjong?  Stop by the library for a chance to play!  Tables are open for teen and adult players.  All are welcome and tables are available for beginners and experienced players.</span></p>\n<p>Mahjong mornings are usually held during the first and third Tuesdays of each month except on state holidays.</p>\n<p>This program is sponsored by the Friends of the Library Kapolei.</p>\n<p style=\"background: white;vertical-align: baseline;margin: 0in 0in 21.0pt 0in\"><span style=\"font-size: 13.5pt;font-family: &apos;Source Sans 3&apos;,sans-serif;color: #141827\">Anyone who requires an auxiliary aid or service for effective communication, or a modification of policies or procedures to participate in a program, service or activity should contact library staff as soon as possible. Advance requests 48 hours or more before the event are encouraged, but not required. Program schedule is subject to change.</span></p>",
+   "excerpt": "",
+   "all_day": false,
+   "start_date": "2027-02-16 11:00:00",
+   "end_date": "2027-02-16 13:30:00",
+   "utc_start_date": "2027-02-16 21:00:00",
+   "utc_end_date": "2027-02-16 23:30:00",
+   "timezone": "Pacific/Honolulu",
+   "cost": "",
+   "website": "",
+   "categories": [
+    {
+     "slug": "culture",
+     "name": "Culture"
+    },
+    {
+     "slug": "entertainment",
+     "name": "Entertainment"
+    },
+    {
+     "slug": "games",
+     "name": "Games"
+    },
+    {
+     "slug": "learning",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "venue": {
+    "venue": "O‘ahu &#8211; Kapolei",
+    "city": "Kapolei",
+    "url": "https://www.librarieshawaii.org/branch/kapolei-public-library/"
    }
   },
   {

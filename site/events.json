@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 17:15 UTC",
+  "generated": "2026-12-30 17:00 UTC",
   "sources": [
     {
       "name": "SFCA",
@@ -34,7 +34,7 @@
     {
       "name": "AlohaCalendar",
       "status": "ok",
-      "detail": "85 upcoming events"
+      "detail": "87 upcoming events"
     }
   ],
   "attribution": "Event information aggregated from the Hawaiʻi State Foundation on Culture and the Arts (SFCA), Capitol Modern: the Hawaiʻi State Art Museum, Hawaiʻi State Public Libraries, Volcano Art Center, The Creative City, and AlohaCalendar. Unofficial mirror; confirm details at the source.",
@@ -314,108 +314,6 @@
           "island": "oahu"
         },
         {
-          "title": "HUKI: Canoe Show at Polynesian Cultural Center",
-          "description": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
-          "category": "Family & Keiki",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-29",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Polynesian Cultural Center (Oahu)",
-          "date_start": "2026-12-29",
-          "date_end": "2027-01-11",
-          "date_display": "10 dates, December 29, 2026 – January 11, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-29"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.polynesia.com/packages"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|huki-canoe-show-at-polynesian-cultural-center-2026-12-29",
-          "island": "oahu"
-        },
-        {
-          "title": "HA: Breath of Life Evening Show",
-          "description": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
-          "category": "Cultural & Heritage",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-29",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Polynesian Cultural Center (Oahu)",
-          "date_start": "2026-12-29",
-          "date_end": "2027-01-11",
-          "date_display": "10 dates, December 29, 2026 – January 11, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-29"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.polynesia.com/packages"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|ha-breath-of-life-evening-show-2026-12-29",
-          "island": "oahu"
-        },
-        {
-          "title": "T. REX: Extended Cut Screenings",
-          "description": "T. REX at the Bishop Museum planetarium in Honolulu, Tuesday, December 29, 2026, 5:30 PM and 7 PM. $5, advance registration required.",
-          "category": "Family & Keiki",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/t-rex-extended-cut-screenings-2026-10-11",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Bishop Museum (Oahu)",
-          "date_start": "2026-12-29",
-          "date_end": "2026-12-29",
-          "date_display": "December 29, 2026",
-          "time_display": "5:30 PM - 6:30 PM HST",
-          "dt_start_utc": "2026-12-30T03:30:00Z",
-          "dt_end_utc": "2026-12-30T04:30:00Z",
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/t-rex-extended-cut-screenings-2026-10-11"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|t-rex-extended-cut-screenings-2026-10-11",
-          "island": "oahu"
-        },
-        {
           "title": "Cirque du Soleil: Auana",
           "description": "Cirque du Soleil's first resident show in Hawaiʻi: acrobatics, aerial acts, hula and live music in Waikīkī. About 80 minutes, Wednesday to Sunday.",
           "category": "Arts & Gallery",
@@ -447,6 +345,142 @@
           ],
           "fallback_month": null,
           "uid_seed": "aloha|cirque-du-soleil-auana-382",
+          "island": "oahu"
+        },
+        {
+          "title": "HA: Breath of Life Evening Show",
+          "description": "Action-packed evening show featuring over 100 Polynesian performers in a story of passion ignited by fire, song, and dan",
+          "category": "Cultural & Heritage",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-30",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Polynesian Cultural Center (Oahu)",
+          "date_start": "2026-12-30",
+          "date_end": "2027-01-12",
+          "date_display": "10 dates, December 30, 2026 – January 12, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/ha-breath-of-life-evening-show-2026-12-30"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.polynesia.com/packages"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|ha-breath-of-life-evening-show-2026-12-30",
+          "island": "oahu"
+        },
+        {
+          "title": "The Magical Mystery Show",
+          "description": "Close-up magic and comedy in a small Victorian-style theater at Hilton Waikiki Beach. Every day at 5 and 7:30 PM.",
+          "category": "Family & Keiki",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/magical-mystery-show-waikiki",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Hilton Waikiki Beach Resort & Spa (Oahu)",
+          "date_start": "2026-12-30",
+          "date_end": "2026-12-30",
+          "date_display": "December 30, 2026",
+          "time_display": "5:00 PM HST",
+          "dt_start_utc": "2026-12-31T03:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/magical-mystery-show-waikiki"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://hotel-magic.com/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|magical-mystery-show-waikiki",
+          "island": "oahu"
+        },
+        {
+          "title": "The Epic Tale of Hiʻiaka: The Hawaiian Goddess",
+          "description": "A Hawaiian musical by the ocean at Ko Olina: Pele, Hiʻiaka, hula and live music. Wednesday to Saturday, from $126.",
+          "category": "Cultural & Heritage",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/the-epic-tale-of-hiiaka-the-hawaiian-goddess",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Ocean's Edge at Ko Olina (Oahu)",
+          "date_start": "2026-12-30",
+          "date_end": "2026-12-30",
+          "date_display": "December 30, 2026",
+          "time_display": "5:30 PM HST",
+          "dt_start_utc": "2026-12-31T03:30:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/the-epic-tale-of-hiiaka-the-hawaiian-goddess"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.hiiaka.com/"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|the-epic-tale-of-hiiaka-the-hawaiian-goddess",
+          "island": "oahu"
+        },
+        {
+          "title": "HUKI: Canoe Show at Polynesian Cultural Center",
+          "description": "One-of-a-kind canoe performance on the lagoon featuring live musicians and native performers telling stories from Pacifi",
+          "category": "Family & Keiki",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-30",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Polynesian Cultural Center (Oahu)",
+          "date_start": "2026-12-30",
+          "date_end": "2027-01-12",
+          "date_display": "10 dates, December 30, 2026 – January 12, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/huki-canoe-show-at-polynesian-cultural-center-2026-12-30"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.polynesia.com/packages"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|huki-canoe-show-at-polynesian-cultural-center-2026-12-30",
           "island": "oahu"
         },
         {
@@ -646,6 +680,36 @@
           "fallback_month": null,
           "uid_seed": "aloha|friday-night-funny-tipsy-pig-ii-jan-1st",
           "island": "oahu"
+        },
+        {
+          "title": "Maui Art Night at The Shops at Wailea",
+          "description": "Meet local artists at five galleries, with light refreshments, at The Shops at Wailea. Saturday, January 2, 5–8 PM.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/maui-art-night-shops-at-wailea-2027-01-02",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "The Shops at Wailea (Maui)",
+          "date_start": "2027-01-02",
+          "date_end": "2027-01-02",
+          "date_display": "January 2, 2027",
+          "time_display": "5:00 PM HST",
+          "dt_start_utc": "2027-01-03T03:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/maui-art-night-shops-at-wailea-2027-01-02"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|maui-art-night-shops-at-wailea-2027-01-02",
+          "island": "maui-county"
         },
         {
           "title": "Club Kid at the Palace Theater",
@@ -1024,6 +1088,36 @@
           "island": "oahu"
         },
         {
+          "title": "Hokusai’s “Great Wave” at the Honolulu Museum of Art",
+          "description": "See “The Great Wave” and other Mount Fuji prints by Hokusai at the Honolulu Museum of Art, January 8 to April 25, 2027. Free in April.",
+          "category": "Cultural & Heritage",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/hokusai-great-wave-honolulu-museum-of-art-2027",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Honolulu Museum of Art (Oahu)",
+          "date_start": "2027-01-08",
+          "date_end": "2027-01-08",
+          "date_display": "January 8, 2027",
+          "time_display": "10:00 AM HST",
+          "dt_start_utc": "2027-01-08T20:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/hokusai-great-wave-honolulu-museum-of-art-2027"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|hokusai-great-wave-honolulu-museum-of-art-2027",
+          "island": "oahu"
+        },
+        {
           "title": "Behemoth! at the Palace Theater",
           "description": "Pedro Pascal plays a cellist coming home to Los Angeles after 20 years on the road. One night in Hilo.",
           "category": "Arts & Gallery",
@@ -1056,36 +1150,6 @@
           "fallback_month": null,
           "uid_seed": "aloha|behemoth-hilo-palace-theater",
           "island": "hawaii-island"
-        },
-        {
-          "title": "Hokusai’s “Great Wave” at the Honolulu Museum of Art",
-          "description": "See “The Great Wave” and other Mount Fuji prints by Hokusai at the Honolulu Museum of Art, January 8 to April 25, 2027. Free in April.",
-          "category": "Cultural & Heritage",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/hokusai-great-wave-honolulu-museum-of-art-2027",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Honolulu Museum of Art (Oahu)",
-          "date_start": "2027-01-08",
-          "date_end": "2027-01-08",
-          "date_display": "January 8, 2027",
-          "time_display": "10:00 AM HST",
-          "dt_start_utc": "2027-01-08T20:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/hokusai-great-wave-honolulu-museum-of-art-2027"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|hokusai-great-wave-honolulu-museum-of-art-2027",
-          "island": "oahu"
         },
         {
           "title": "Hanapēpē Friday Art Night",
@@ -1374,40 +1438,6 @@
           "island": "oahu"
         },
         {
-          "title": "Maui Pops Orchestra - Modern Broadway",
-          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Sunday, January 10, 2027, 3 PM. Tickets $37 to $80.",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Maui Arts & Cultural Center (Maui)",
-          "date_start": "2027-01-10",
-          "date_end": "2027-01-10",
-          "date_display": "January 10, 2027",
-          "time_display": "3:00 PM HST",
-          "dt_start_utc": "2027-01-11T01:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://mauiarts.org/show-details/maui-pops-orchestra-modern-broadway-2027"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|maui-pops-orchestra-modern-broadway",
-          "island": "maui-county"
-        },
-        {
           "title": "POTUS: Free Play Reading",
           "description": "Local actors read Selina Fillinger's White House farce about seven women cleaning up after the president.",
           "category": "Comedy",
@@ -1474,6 +1504,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|beethovens-ode-to-joy",
           "island": "oahu"
+        },
+        {
+          "title": "Maui Pops Orchestra - Modern Broadway",
+          "description": "At the Castle Theater, Maui Arts & Cultural Center in Kahului, Sunday, January 10, 2027, 3 PM. Tickets $37 to $80.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Maui Arts & Cultural Center (Maui)",
+          "date_start": "2027-01-10",
+          "date_end": "2027-01-10",
+          "date_display": "January 10, 2027",
+          "time_display": "3:00 PM HST",
+          "dt_start_utc": "2027-01-11T01:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/maui-pops-orchestra-modern-broadway"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://mauiarts.org/show-details/maui-pops-orchestra-modern-broadway-2027"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|maui-pops-orchestra-modern-broadway",
+          "island": "maui-county"
         },
         {
           "title": "Tales of the Sun and Moon at Honolulu Theatre for Youth",
@@ -1769,8 +1833,8 @@
           "date_start": "2027-01-14",
           "date_end": "2027-01-14",
           "date_display": "January 14, 2027",
-          "time_display": "1:00 PM HST",
-          "dt_start_utc": "2027-01-14T23:00:00Z",
+          "time_display": "5:00 PM HST",
+          "dt_start_utc": "2027-01-15T03:00:00Z",
           "dt_end_utc": null,
           "recurring": false,
           "links": [
@@ -1874,6 +1938,40 @@
           "island": "kauai"
         },
         {
+          "title": "2027 Annual Juried Exhibition",
+          "description": "Mahalo to our exhibition sponsors: Doug & Madeline Callahan, Carolyn M. Schaefer, and Robert Stoner & Caroline Koley-Stoner in honor of Sandi Stoner.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/2027-annual-juried-exhibition",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Hui Noʻeau Visual Arts Center (Maui)",
+          "date_start": "2027-01-15",
+          "date_end": "2027-01-15",
+          "date_display": "January 15, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/2027-annual-juried-exhibition"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.huinoeau.com/exhibitions/2027/annualjuried"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|2027-annual-juried-exhibition",
+          "island": "maui-county"
+        },
+        {
           "title": "Artist Talk and Potluck with Lisa Maione",
           "description": "A free artist talk and potluck dinner at Donkey Mill Art Center, Holualoa. Friday, January 15, 2027, 5:30–7:30 PM.",
           "category": "Community",
@@ -1936,40 +2034,6 @@
           "fallback_month": null,
           "uid_seed": "aloha|john-cameron-mitchell-hedwig-25th-anniversary-movie-tour-2027-01-15",
           "island": "oahu"
-        },
-        {
-          "title": "2027 Annual Juried Exhibition",
-          "description": "Mahalo to our exhibition sponsors: Doug & Madeline Callahan, Carolyn M. Schaefer, and Robert Stoner & Caroline Koley-Stoner in honor of Sandi Stoner.",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/2027-annual-juried-exhibition",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Hui Noʻeau Visual Arts Center (Maui)",
-          "date_start": "2027-01-15",
-          "date_end": "2027-01-15",
-          "date_display": "January 15, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/2027-annual-juried-exhibition"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.huinoeau.com/exhibitions/2027/annualjuried"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|2027-annual-juried-exhibition",
-          "island": "maui-county"
         },
         {
           "title": "Over the Ānuenue: Muʻumuʻu Exhibit Opening",
@@ -2156,40 +2220,6 @@
           "island": "oahu"
         },
         {
-          "title": "The Radcliffe Pitches: Harvard A Cappella at Studio 101",
-          "description": "Harvard a cappella group the Radcliffe Pitches at Hawaii Opera Theatre's Studio 101 in Honolulu, Saturday, January 16, 2027, 7 PM. Tickets from $50.",
-          "category": "Concerts & Live Music",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/radcliffe-pitches-hawaii-opera-studio-101-2027-01-16",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Hawaii Opera Theatre Headquarters & Studio 101 (Oahu)",
-          "date_start": "2027-01-16",
-          "date_end": "2027-01-17",
-          "date_display": "2 dates, January 16 – 17, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/radcliffe-pitches-hawaii-opera-studio-101-2027-01-16"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://tickets.hawaiiopera.org/882/883"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|radcliffe-pitches-hawaii-opera-studio-101-2027-01-16",
-          "island": "oahu"
-        },
-        {
           "title": "Hawaiian Islands Comic Art Festival 2027",
           "description": "Meet comic artists like Stan Sakai and Bill Sienkiewicz in Kona, January 16–17, 2027. $225 a day, or $50 on Sunday for Hawaiʻi residents.",
           "category": "Festivals",
@@ -2222,6 +2252,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|hawaiian-islands-comic-art-festival-2027",
           "island": "hawaii-island"
+        },
+        {
+          "title": "The Radcliffe Pitches: Harvard A Cappella at Studio 101",
+          "description": "Harvard a cappella group the Radcliffe Pitches at Hawaii Opera Theatre's Studio 101 in Honolulu, Saturday, January 16, 2027, 7 PM. Tickets from $50.",
+          "category": "Concerts & Live Music",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/radcliffe-pitches-hawaii-opera-studio-101-2027-01-16",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Hawaii Opera Theatre Headquarters & Studio 101 (Oahu)",
+          "date_start": "2027-01-16",
+          "date_end": "2027-01-17",
+          "date_display": "2 dates, January 16 – 17, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
+          "dt_end_utc": null,
+          "recurring": true,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/radcliffe-pitches-hawaii-opera-studio-101-2027-01-16"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://tickets.hawaiiopera.org/882/883"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|radcliffe-pitches-hawaii-opera-studio-101-2027-01-16",
+          "island": "oahu"
         },
         {
           "title": "Community Sunday at the Honolulu Museum of Art",
@@ -3481,7 +3545,7 @@
         },
         {
           "title": "Illuminate: Art Auction Opening Reception",
-          "description": "Free opening reception for Donkey Mill Art Center’s auction show in Holualoa. Saturday, January 30, 2027. Hours to be posted.",
+          "description": "Free opening reception for Donkey Mill Art Center’s auction show in Holualoa. Saturday, January 30, 2027, 5 to 8 PM.",
           "category": "Community",
           "provider": "AlohaCalendar",
           "sources": [
@@ -3495,8 +3559,8 @@
           "date_start": "2027-01-30",
           "date_end": "2027-01-30",
           "date_display": "January 30, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
+          "time_display": "5:00 PM HST",
+          "dt_start_utc": "2027-01-31T03:00:00Z",
           "dt_end_utc": null,
           "recurring": false,
           "links": [
@@ -4178,40 +4242,6 @@
           "island": "oahu"
         },
         {
-          "title": "An Evening With David Sedaris",
-          "description": "David Sedaris, America’s best-selling humorist and social satirist, returns following publication of his most recent...",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/an-evening-with-david-sedaris-1",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Hilo Palace Theater (Big Island)",
-          "date_start": "2027-02-13",
-          "date_end": "2027-02-13",
-          "date_display": "February 13, 2027",
-          "time_display": "8:00 PM HST",
-          "dt_start_utc": "2027-02-14T06:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/an-evening-with-david-sedaris-1"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.ticketmaster.com/an-evening-with-david-sedaris-hilo-hawaii-02-13-2027/event/0A0064967D7E543E"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|an-evening-with-david-sedaris-1",
-          "island": "hawaii-island"
-        },
-        {
           "title": "Love Letters",
           "description": "A.R. Gurney's two-person play, told through a lifetime of letters, the day before Valentine's Day.",
           "category": "Arts & Gallery",
@@ -4246,37 +4276,37 @@
           "island": "hawaii-island"
         },
         {
-          "title": "Valentine's Dinner & Dancing w/ Jesse Snyder",
-          "description": "Celebrate Valentine’s Day with an intimate evening of dinner, dancing, and live jazz at Club Kahilu, featuring Nā Hōkū Hanohano Jazz Album of the Year…",
+          "title": "An Evening With David Sedaris",
+          "description": "David Sedaris, America’s best-selling humorist and social satirist, returns following publication of his most recent...",
           "category": "Arts & Gallery",
           "provider": "AlohaCalendar",
           "sources": [
             {
               "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-snyder",
+              "url": "https://alohacalendar.com/events/an-evening-with-david-sedaris-1",
               "label": "alohacalendar.com"
             }
           ],
-          "venue": "Kahilu Theatre (Big Island)",
-          "date_start": "2027-02-14",
-          "date_end": "2027-02-14",
-          "date_display": "February 14, 2027",
-          "time_display": "7:00 PM HST",
-          "dt_start_utc": "2027-02-15T05:00:00Z",
+          "venue": "Hilo Palace Theater (Big Island)",
+          "date_start": "2027-02-13",
+          "date_end": "2027-02-13",
+          "date_display": "February 13, 2027",
+          "time_display": "8:00 PM HST",
+          "dt_start_utc": "2027-02-14T06:00:00Z",
           "dt_end_utc": null,
           "recurring": false,
           "links": [
             {
               "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-snyder"
+              "href": "https://alohacalendar.com/events/an-evening-with-david-sedaris-1"
             },
             {
               "text": "Tickets",
-              "href": "https://events.kahilu.org/ChooseSeats/61801"
+              "href": "https://www.ticketmaster.com/an-evening-with-david-sedaris-hilo-hawaii-02-13-2027/event/0A0064967D7E543E"
             }
           ],
           "fallback_month": null,
-          "uid_seed": "aloha|valentines-dinner-dancing-w-jesse-snyder",
+          "uid_seed": "aloha|an-evening-with-david-sedaris-1",
           "island": "hawaii-island"
         },
         {
@@ -4312,6 +4342,40 @@
           "fallback_month": null,
           "uid_seed": "aloha|an-afternoon-with-david-sedaris",
           "island": "maui-county"
+        },
+        {
+          "title": "Valentine's Dinner & Dancing w/ Jesse Snyder",
+          "description": "Celebrate Valentine’s Day with an intimate evening of dinner, dancing, and live jazz at Club Kahilu, featuring Nā Hōkū Hanohano Jazz Album of the Year…",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-snyder",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Kahilu Theatre (Big Island)",
+          "date_start": "2027-02-14",
+          "date_end": "2027-02-14",
+          "date_display": "February 14, 2027",
+          "time_display": "7:00 PM HST",
+          "dt_start_utc": "2027-02-15T05:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/valentines-dinner-dancing-w-jesse-snyder"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://events.kahilu.org/ChooseSeats/61801"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|valentines-dinner-dancing-w-jesse-snyder",
+          "island": "hawaii-island"
         },
         {
           "title": "Papa ʻŌlelo Hawaiʻi: Hawaiian 101 at the library",
@@ -4763,36 +4827,6 @@
           "island": "oahu"
         },
         {
-          "title": "The Da Vinci Code",
-          "description": "Maui OnStage's play based on the Dan Brown thriller, three weekends in Wailuku.",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/the-da-vinci-code-iao-theater-2027-02-26",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "The Iao Theater (Maui)",
-          "date_start": "2027-02-26",
-          "date_end": "2027-02-28",
-          "date_display": "3 dates, February 26 – 28, 2027",
-          "time_display": null,
-          "dt_start_utc": null,
-          "dt_end_utc": null,
-          "recurring": true,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/the-da-vinci-code-iao-theater-2027-02-26"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|the-da-vinci-code-iao-theater-2027-02-26",
-          "island": "maui-county"
-        },
-        {
           "title": "The Cemetery Club",
           "description": "Ivan Menchell's comedy about three widows, from Kauaʻi Community Players in Līhuʻe, February 26 to March 14, 2027.",
           "category": "Arts & Gallery",
@@ -4827,37 +4861,33 @@
           "island": "kauai"
         },
         {
-          "title": "Art Affair 2027: Curious & Extraordinary; Wonder Awaits",
-          "description": "Inspire creativity. Support the Hui & the Arts in Maui County!",
-          "category": "Food & Drink",
+          "title": "The Da Vinci Code",
+          "description": "Maui OnStage's play based on the Dan Brown thriller, three weekends in Wailuku.",
+          "category": "Arts & Gallery",
           "provider": "AlohaCalendar",
           "sources": [
             {
               "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/art-affair-2027-curious-extraordinary-wonder-awaits",
+              "url": "https://alohacalendar.com/events/the-da-vinci-code-iao-theater-2027-02-26",
               "label": "alohacalendar.com"
             }
           ],
-          "venue": "Hui Noʻeau Visual Arts Center (Maui)",
-          "date_start": "2027-02-27",
-          "date_end": "2027-02-27",
-          "date_display": "February 27, 2027",
-          "time_display": "4:30 PM HST",
-          "dt_start_utc": "2027-02-28T02:30:00Z",
+          "venue": "The Iao Theater (Maui)",
+          "date_start": "2027-02-26",
+          "date_end": "2027-02-28",
+          "date_display": "3 dates, February 26 – 28, 2027",
+          "time_display": null,
+          "dt_start_utc": null,
           "dt_end_utc": null,
-          "recurring": false,
+          "recurring": true,
           "links": [
             {
               "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/art-affair-2027-curious-extraordinary-wonder-awaits"
-            },
-            {
-              "text": "Tickets",
-              "href": "https://www.huinoeau.com/art-events/2026/art-affair-2027"
+              "href": "https://alohacalendar.com/events/the-da-vinci-code-iao-theater-2027-02-26"
             }
           ],
           "fallback_month": null,
-          "uid_seed": "aloha|art-affair-2027-curious-extraordinary-wonder-awaits",
+          "uid_seed": "aloha|the-da-vinci-code-iao-theater-2027-02-26",
           "island": "maui-county"
         },
         {
@@ -4889,36 +4919,6 @@
           "fallback_month": null,
           "uid_seed": "aloha|shin-hanga-prints-honolulu-museum-of-art-2027",
           "island": "oahu"
-        },
-        {
-          "title": "Maui Open Studios 2027: Kīhei",
-          "description": "Visit artists in their studios around Kīhei, February 27 and 28, 2027, 10 AM to 5 PM. A free, self-guided weekend.",
-          "category": "Arts & Gallery",
-          "provider": "AlohaCalendar",
-          "sources": [
-            {
-              "name": "AlohaCalendar",
-              "url": "https://alohacalendar.com/events/maui-open-studios-2027-kihei",
-              "label": "alohacalendar.com"
-            }
-          ],
-          "venue": "Artist studios around Kīhei (Maui)",
-          "date_start": "2027-02-27",
-          "date_end": "2027-02-27",
-          "date_display": "February 27, 2027",
-          "time_display": "10:00 AM HST",
-          "dt_start_utc": "2027-02-27T20:00:00Z",
-          "dt_end_utc": null,
-          "recurring": false,
-          "links": [
-            {
-              "text": "Event details (AlohaCalendar)",
-              "href": "https://alohacalendar.com/events/maui-open-studios-2027-kihei"
-            }
-          ],
-          "fallback_month": null,
-          "uid_seed": "aloha|maui-open-studios-2027-kihei",
-          "island": "maui-county"
         },
         {
           "title": "Beyond the Music: Beloved Brahms",
@@ -4953,6 +4953,70 @@
           "fallback_month": null,
           "uid_seed": "aloha|beyond-the-music-beloved-brahms",
           "island": "oahu"
+        },
+        {
+          "title": "Maui Open Studios 2027: Kīhei",
+          "description": "Visit artists in their studios around Kīhei, February 27 and 28, 2027, 10 AM to 5 PM. A free, self-guided weekend.",
+          "category": "Arts & Gallery",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/maui-open-studios-2027-kihei",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Artist studios around Kīhei (Maui)",
+          "date_start": "2027-02-27",
+          "date_end": "2027-02-27",
+          "date_display": "February 27, 2027",
+          "time_display": "10:00 AM HST",
+          "dt_start_utc": "2027-02-27T20:00:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/maui-open-studios-2027-kihei"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|maui-open-studios-2027-kihei",
+          "island": "maui-county"
+        },
+        {
+          "title": "Art Affair 2027: Curious & Extraordinary; Wonder Awaits",
+          "description": "Inspire creativity. Support the Hui & the Arts in Maui County!",
+          "category": "Food & Drink",
+          "provider": "AlohaCalendar",
+          "sources": [
+            {
+              "name": "AlohaCalendar",
+              "url": "https://alohacalendar.com/events/art-affair-2027-curious-extraordinary-wonder-awaits",
+              "label": "alohacalendar.com"
+            }
+          ],
+          "venue": "Hui Noʻeau Visual Arts Center (Maui)",
+          "date_start": "2027-02-27",
+          "date_end": "2027-02-27",
+          "date_display": "February 27, 2027",
+          "time_display": "4:30 PM HST",
+          "dt_start_utc": "2027-02-28T02:30:00Z",
+          "dt_end_utc": null,
+          "recurring": false,
+          "links": [
+            {
+              "text": "Event details (AlohaCalendar)",
+              "href": "https://alohacalendar.com/events/art-affair-2027-curious-extraordinary-wonder-awaits"
+            },
+            {
+              "text": "Tickets",
+              "href": "https://www.huinoeau.com/art-events/2026/art-affair-2027"
+            }
+          ],
+          "fallback_month": null,
+          "uid_seed": "aloha|art-affair-2027-curious-extraordinary-wonder-awaits",
+          "island": "maui-county"
         },
         {
           "title": "Brahms & Destiny",

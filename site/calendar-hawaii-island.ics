@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:70eca5c5c711a9a6ca22@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270105T160000
 DTEND;TZID=Pacific/Honolulu:20270105T173000
 SUMMARY:Cozy Crafternoon: Clay Critters
@@ -34,7 +34,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:c32a56deb52d096247b2@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270107T150000
 DTEND;TZID=Pacific/Honolulu:20270107T160000
 SUMMARY:Kohala Kendama Club
@@ -50,7 +50,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:073a3b878d8635f3ddbb@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270109T140000
 DTEND;TZID=Pacific/Honolulu:20270109T153000
 SUMMARY:Hawaiian Language Beginner’s Class for Adults – Series
@@ -69,7 +69,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:3f8841b97ea9bebbef93@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270111T173000
 DTEND;TZID=Pacific/Honolulu:20270111T185000
 SUMMARY:Hawaiian History Talk Story-The History of Sugar
@@ -86,7 +86,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:d755d1e052c8440df98a@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270113T140000
 DTEND;TZID=Pacific/Honolulu:20270113T150000
 SUMMARY:Earthquake Hazards
@@ -99,7 +99,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:688f3e2db67231e23c6c@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270114T150000
 DTEND;TZID=Pacific/Honolulu:20270114T160000
 SUMMARY:Kohala Kendama Club
@@ -115,7 +115,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:b6af3b5d05211744800d@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270116T140000
 DTEND;TZID=Pacific/Honolulu:20270116T153000
 SUMMARY:Hawaiian Language Beginner’s Class for Adults – Series
@@ -134,7 +134,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:314ce997126524edd264@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270121T150000
 DTEND;TZID=Pacific/Honolulu:20270121T160000
 SUMMARY:Kohala Kendama Club
@@ -150,7 +150,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:f91b09041de352941b82@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270123T100000
 DTEND;TZID=Pacific/Honolulu:20270123T113000
 SUMMARY:Teen Reading Feast featuring ‘A Forgery of Fate’ (Part 2)
@@ -170,7 +170,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:a871172859d6dd0a211b@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270123T140000
 DTEND;TZID=Pacific/Honolulu:20270123T153000
 SUMMARY:Hawaiian Language Beginner’s Class for Adults – Series
@@ -189,7 +189,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:ccd453d7166c41d39b32@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270125T173000
 DTEND;TZID=Pacific/Honolulu:20270125T190000
 SUMMARY:Ancient Medicine is Natural Medicine with Dr. Deborah Ardolf\, ND
@@ -209,7 +209,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:4c6e1e490412695beae2@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270128T150000
 DTEND;TZID=Pacific/Honolulu:20270128T160000
 SUMMARY:Kohala Kendama Club
@@ -225,7 +225,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:78fc4bded498d406d456@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270130T100000
 DTEND;TZID=Pacific/Honolulu:20270130T120000
 SUMMARY:Needlework Social Circle
@@ -241,7 +241,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:99b33a420a0ea4bf0366@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270130T140000
 DTEND;TZID=Pacific/Honolulu:20270130T153000
 SUMMARY:Hawaiian Language Beginner’s Class for Adults – Series
@@ -260,7 +260,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:8a7d382fb1a06a168d29@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270222T173000
 DTEND;TZID=Pacific/Honolulu:20270222T190000
 SUMMARY:Ancient Medicine is Natural Medicine with Dr. Deborah Ardolf\, ND
@@ -281,7 +281,7 @@ CATEGORIES:Library programs
 END:VEVENT
 BEGIN:VEVENT
 UID:612194576bace8125dde@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Kris Fuchigami in Concert at the Volcano Art Center  Saturday\, J
@@ -301,7 +301,7 @@ CATEGORIES:Concert
 END:VEVENT
 BEGIN:VEVENT
 UID:61328d3d00d7599a2ace@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Swing Dance Class: Swinging in the Forest  Saturdays\, January 16
@@ -321,7 +321,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:f42a44c3e7a6892efd37-opens@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Cyanotype Class with Joe Laceby  Wednesdays\, January 20th throug
@@ -341,7 +341,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:f42a44c3e7a6892efd37-closes@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Cyanotype Class with Joe Laceby  Wednesdays\, January 20th throug
@@ -361,7 +361,7 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:4e0fc73d1476c9ee7718@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Glass Mosaic Class  March 20th & 21st
@@ -378,35 +378,35 @@ CATEGORIES:Workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:609aca921b6265112abe-opens@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Club Kid at the Palace Theater — opens
-DESCRIPTION:Runs 7 dates\, January 1 – 7\, 2027.   https://alohacalenda
- r.com/events/club-kid-at-the-palace-theater  https://hilopalace.com/pala
- ce-event/club-kid/  Sources: AlohaCalendar https://alohacalendar.com/eve
- nts/club-kid-at-the-palace-theater
+DESCRIPTION:Runs 8 dates\, January 1 – 12\, 2027.   https://alohacalend
+ ar.com/events/club-kid-at-the-palace-theater  https://hilopalace.com/pal
+ ace-event/club-kid/  Sources: AlohaCalendar https://alohacalendar.com/ev
+ ents/club-kid-at-the-palace-theater
 LOCATION:Hilo Palace Theater (Big Island)
 URL:https://alohacalendar.com/events/club-kid-at-the-palace-theater
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:609aca921b6265112abe-closes@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTAMP:20270101T172457Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 SUMMARY:Club Kid at the Palace Theater — closes (last day)
-DESCRIPTION:Runs 7 dates\, January 1 – 7\, 2027.   https://alohacalenda
- r.com/events/club-kid-at-the-palace-theater  https://hilopalace.com/pala
- ce-event/club-kid/  Sources: AlohaCalendar https://alohacalendar.com/eve
- nts/club-kid-at-the-palace-theater
+DESCRIPTION:Runs 8 dates\, January 1 – 12\, 2027.   https://alohacalend
+ ar.com/events/club-kid-at-the-palace-theater  https://hilopalace.com/pal
+ ace-event/club-kid/  Sources: AlohaCalendar https://alohacalendar.com/ev
+ ents/club-kid-at-the-palace-theater
 LOCATION:Hilo Palace Theater (Big Island)
 URL:https://alohacalendar.com/events/club-kid-at-the-palace-theater
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:2adf7a0b3d91b591da02-opens@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Behemoth! at the Palace Theater — opens
@@ -422,7 +422,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:2adf7a0b3d91b591da02-closes@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Behemoth! at the Palace Theater — closes (last day)
@@ -438,7 +438,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:b39f5134773dd514c541@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270109T150000
 SUMMARY:The 100th\, Seeds of Aloha: Free Screening
 DESCRIPTION:Free documentary about Hawaiʻi's 100th Infantry Battalion an
@@ -454,7 +454,7 @@ CATEGORIES:Cultural & Heritage
 END:VEVENT
 BEGIN:VEVENT
 UID:c2eb2492c719adb19902@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270110T180000
 SUMMARY:POTUS: Free Play Reading
 DESCRIPTION:Local actors read Selina Fillinger's White House farce about 
@@ -468,23 +468,8 @@ URL:https://alohacalendar.com/events/potus-staged-reading-hilo-palace-the
 CATEGORIES:Comedy
 END:VEVENT
 BEGIN:VEVENT
-UID:d4897f64efdd4d4ebf27@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
-DTSTART;TZID=Pacific/Honolulu:20270115T170000
-SUMMARY:Over the Ānuenue: Muʻumuʻu Exhibit Opening
-DESCRIPTION:Opening night of a muʻumuʻu exhibit at Wailoa Center\, Hilo
- \, with a swap rack and coloring. Friday\, January 15\, 2027\, 5–7 PM.
-   https://alohacalendar.com/events/over-the-anuenue-muumuu-exhibit-openi
- ng-hilo-2027  Sources: AlohaCalendar https://alohacalendar.com/events/ov
- er-the-anuenue-muumuu-exhibit-opening-hilo-2027
-LOCATION:Wailoa Center (Big Island)
-URL:https://alohacalendar.com/events/over-the-anuenue-muumuu-exhibit-open
- ing-hilo-2027
-CATEGORIES:Cultural & Heritage
-END:VEVENT
-BEGIN:VEVENT
 UID:8fb33fe8fc4010c53c23@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270115T190000
 SUMMARY:Club Kahilu Dance Night: Afro Fusion Night w/ Fara Tolno
 DESCRIPTION:Feel the beat and move your soul with Fara Tolno\, master per
@@ -499,8 +484,37 @@ URL:https://alohacalendar.com/events/club-kahilu-dance-night-afro-fusion-
 CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
+UID:36e5f84086d8a245f393@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;TZID=Pacific/Honolulu:20270115T190000
+SUMMARY:Ken Russell’s The Devil at the Palace Theater
+DESCRIPTION:  https://alohacalendar.com/events/ken-russells-the-devil-at-
+ the-palace-theater  https://hilopalace.com/palace-event/ken-russells-the
+ -devils/  Sources: AlohaCalendar https://alohacalendar.com/events/ken-ru
+ ssells-the-devil-at-the-palace-theater
+LOCATION:Hilo Palace Theater (Big Island)
+URL:https://alohacalendar.com/events/ken-russells-the-devil-at-the-palace
+ -theater
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:d4897f64efdd4d4ebf27@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;TZID=Pacific/Honolulu:20270115T170000
+SUMMARY:Over the Ānuenue: Muʻumuʻu Exhibit Opening
+DESCRIPTION:Opening night of a muʻumuʻu exhibit at Wailoa Center\, Hilo
+ \, with a swap rack and coloring. Friday\, January 15\, 2027\, 5–7 PM.
+   https://alohacalendar.com/events/over-the-anuenue-muumuu-exhibit-openi
+ ng-hilo-2027  Sources: AlohaCalendar https://alohacalendar.com/events/ov
+ er-the-anuenue-muumuu-exhibit-opening-hilo-2027
+LOCATION:Wailoa Center (Big Island)
+URL:https://alohacalendar.com/events/over-the-anuenue-muumuu-exhibit-open
+ ing-hilo-2027
+CATEGORIES:Cultural & Heritage
+END:VEVENT
+BEGIN:VEVENT
 UID:f9e75bd37cd029401a5b@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270115T173000
 SUMMARY:Artist Talk and Potluck with Lisa Maione
 DESCRIPTION:A free artist talk and potluck dinner at Donkey Mill Art Cent
@@ -515,7 +529,7 @@ CATEGORIES:Community
 END:VEVENT
 BEGIN:VEVENT
 UID:d01965407c612d87a380@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270116T100000
 SUMMARY:Hawaiian Islands Comic Art Festival 2027
 DESCRIPTION:Meet comic artists like Stan Sakai and Bill Sienkiewicz in Ko
@@ -530,39 +544,39 @@ CATEGORIES:Festivals
 END:VEVENT
 BEGIN:VEVENT
 UID:526a64364b24384e80b8-opens@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Script & Sip — opens
-DESCRIPTION:Runs 2 dates\, January 20 – February 17\, 2027. Kahilu Scri
- pt & Sip is a monthly play reading night where theatre lovers gather to 
- read great plays\, share a favorite beverage\, and enjoy an evening of
- …  https://alohacalendar.com/events/script-sip-2027-01-20  https://eve
- nts.kahilu.org/EventAvailability?WebEventId=ScriptSip  Sources: AlohaCal
- endar https://alohacalendar.com/events/script-sip-2027-01-20
+DESCRIPTION:Runs 3 dates\, January 20 – March 17\, 2027. Kahilu Script 
+ & Sip is a monthly play reading night where theatre lovers gather to rea
+ d great plays\, share a favorite beverage\, and enjoy an evening of…  
+ https://alohacalendar.com/events/script-sip-2027-01-20  https://events.k
+ ahilu.org/EventAvailability?WebEventId=ScriptSip  Sources: AlohaCalendar
+  https://alohacalendar.com/events/script-sip-2027-01-20
 LOCATION:Kahilu Theatre (Big Island)
 URL:https://alohacalendar.com/events/script-sip-2027-01-20
 CATEGORIES:Nightlife
 END:VEVENT
 BEGIN:VEVENT
 UID:526a64364b24384e80b8-closes@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
+DTSTAMP:20270101T172457Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
 SUMMARY:Script & Sip — closes (last day)
-DESCRIPTION:Runs 2 dates\, January 20 – February 17\, 2027. Kahilu Scri
- pt & Sip is a monthly play reading night where theatre lovers gather to 
- read great plays\, share a favorite beverage\, and enjoy an evening of
- …  https://alohacalendar.com/events/script-sip-2027-01-20  https://eve
- nts.kahilu.org/EventAvailability?WebEventId=ScriptSip  Sources: AlohaCal
- endar https://alohacalendar.com/events/script-sip-2027-01-20
+DESCRIPTION:Runs 3 dates\, January 20 – March 17\, 2027. Kahilu Script 
+ & Sip is a monthly play reading night where theatre lovers gather to rea
+ d great plays\, share a favorite beverage\, and enjoy an evening of…  
+ https://alohacalendar.com/events/script-sip-2027-01-20  https://events.k
+ ahilu.org/EventAvailability?WebEventId=ScriptSip  Sources: AlohaCalendar
+  https://alohacalendar.com/events/script-sip-2027-01-20
 LOCATION:Kahilu Theatre (Big Island)
 URL:https://alohacalendar.com/events/script-sip-2027-01-20
 CATEGORIES:Nightlife
 END:VEVENT
 BEGIN:VEVENT
 UID:ce5744eebe36e37c16bb@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270121T173000
 SUMMARY:Kīlauea update: Eruptions\, insights\, and what's next
 DESCRIPTION:Thursday\, January 21 | 5:30 PM | ʻImiloa Planetarium Kīlau
@@ -578,7 +592,7 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:4f227cac737dde6352dc@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270121T190000
 SUMMARY:Yu & I: Violin and Guitar in Hilo
 DESCRIPTION:Violin and guitar duo Yu & I. Thursday\, January 21\, 2027\, 
@@ -591,8 +605,64 @@ URL:https://alohacalendar.com/events/yu-and-i-duo-hilo-2027-01-21
 CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
+UID:929f1d68b9c431db2400-opens@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Fjord at the Palace Theater — opens
+DESCRIPTION:Runs 3 dates\, January 21 – 26\, 2027.   https://alohacalen
+ dar.com/events/fjord-at-the-palace-theater  https://hilopalace.com/palac
+ e-event/fjord/  Sources: AlohaCalendar https://alohacalendar.com/events/
+ fjord-at-the-palace-theater
+LOCATION:Hilo Palace Theater (Big Island)
+URL:https://alohacalendar.com/events/fjord-at-the-palace-theater
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:929f1d68b9c431db2400-closes@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Fjord at the Palace Theater — closes (last day)
+DESCRIPTION:Runs 3 dates\, January 21 – 26\, 2027.   https://alohacalen
+ dar.com/events/fjord-at-the-palace-theater  https://hilopalace.com/palac
+ e-event/fjord/  Sources: AlohaCalendar https://alohacalendar.com/events/
+ fjord-at-the-palace-theater
+LOCATION:Hilo Palace Theater (Big Island)
+URL:https://alohacalendar.com/events/fjord-at-the-palace-theater
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:743a83f94a3c6e92ace9-opens@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:The Debut at the Palace Theater — opens
+DESCRIPTION:Runs 7 dates\, January 22 – February 2\, 2027.   https://al
+ ohacalendar.com/events/the-debut-at-the-palace-theater  https://hilopala
+ ce.com/palace-event/the-debut/  Sources: AlohaCalendar https://alohacale
+ ndar.com/events/the-debut-at-the-palace-theater
+LOCATION:Hilo Palace Theater (Big Island)
+URL:https://alohacalendar.com/events/the-debut-at-the-palace-theater
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:743a83f94a3c6e92ace9-closes@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:The Debut at the Palace Theater — closes (last day)
+DESCRIPTION:Runs 7 dates\, January 22 – February 2\, 2027.   https://al
+ ohacalendar.com/events/the-debut-at-the-palace-theater  https://hilopala
+ ce.com/palace-event/the-debut/  Sources: AlohaCalendar https://alohacale
+ ndar.com/events/the-debut-at-the-palace-theater
+LOCATION:Hilo Palace Theater (Big Island)
+URL:https://alohacalendar.com/events/the-debut-at-the-palace-theater
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:8dc5b4c25e20ce5c1ca0@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270122T193000
 SUMMARY:The Playboy of the Western World (National Theatre Live)
 DESCRIPTION:A filmed National Theatre production of J.M. Synge's dark Iri
@@ -608,7 +678,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:58764ff2dbc58dfd9816@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270125T100000
 SUMMARY:Hālau ʻŌkupu Manu
 DESCRIPTION:Read The parent handbook Register Now MONDAY: Jan 25th\, 2026
@@ -622,8 +692,21 @@ URL:https://alohacalendar.com/events/halau-okupu-manu
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
+UID:62eb10cc74d15588959a@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;TZID=Pacific/Honolulu:20270129T190000
+SUMMARY:Artificial at the Palace Theater
+DESCRIPTION:  https://alohacalendar.com/events/artificial-at-the-palace-t
+ heater  https://hilopalace.com/palace-event/artificial/  Sources: AlohaC
+ alendar https://alohacalendar.com/events/artificial-at-the-palace-theate
+ r
+LOCATION:Hilo Palace Theater (Big Island)
+URL:https://alohacalendar.com/events/artificial-at-the-palace-theater
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:aecc633009614a6db439@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270130T170000
 SUMMARY:Illuminate: Art Auction Opening Reception
 DESCRIPTION:Free opening reception for Donkey Mill Art Center’s auction
@@ -638,7 +721,7 @@ CATEGORIES:Community
 END:VEVENT
 BEGIN:VEVENT
 UID:5532cbca3c91fcf12e03@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270203T190000
 SUMMARY:American String Quartet with Stefan Schilling in Hilo
 DESCRIPTION:A celebrated string quartet with clarinetist Stefan Schilling
@@ -653,7 +736,7 @@ CATEGORIES:Concerts & Live Music
 END:VEVENT
 BEGIN:VEVENT
 UID:f7416d1f2013bd3dac53@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270206T090000
 SUMMARY:34th Waimea Cherry Blossom Heritage Festival
 DESCRIPTION:Free cherry blossom festival across Waimea town on Hawaiʻi I
@@ -669,7 +752,7 @@ CATEGORIES:Festivals
 END:VEVENT
 BEGIN:VEVENT
 UID:300b41d9255432c04c12@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Love Letters
@@ -685,7 +768,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:707b8f46e91448066c41@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270213T200000
 SUMMARY:An Evening With David Sedaris
 DESCRIPTION:David Sedaris\, America’s best-selling humorist and social 
@@ -700,7 +783,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:198fa19620c80a2cec5e@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270214T190000
 SUMMARY:Valentine's Dinner & Dancing w/ Jesse Snyder
 DESCRIPTION:Celebrate Valentine’s Day with an intimate evening of dinne
@@ -716,16 +799,16 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:14363a0d17582fe74d4e-opens@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Mary Poppins at the Aloha Theatre — opens
-DESCRIPTION:Runs 6 dates\, February 19 – 28\, 2027. The Broadway musica
- l about the magical nanny\, four weekends in Kealakekua.  https://alohac
- alendar.com/events/mary-poppins-aloha-theatre-2027-02-19  https://thealo
- hatheatre.ludus.com/show_page.php?show_id=200549293  Sources: AlohaCalen
- dar https://alohacalendar.com/events/mary-poppins-aloha-theatre-2027-02-
- 19
+DESCRIPTION:Runs 12 dates\, February 19 – March 14\, 2027. The Broadway
+  musical about the magical nanny\, four weekends in Kealakekua.  https:/
+ /alohacalendar.com/events/mary-poppins-aloha-theatre-2027-02-19  https:/
+ /thealohatheatre.ludus.com/show_page.php?show_id=200549293  Sources: Alo
+ haCalendar https://alohacalendar.com/events/mary-poppins-aloha-theatre-2
+ 027-02-19
 LOCATION:Aloha Theatre (Big Island)
 URL:https://alohacalendar.com/events/mary-poppins-aloha-theatre-2027-02-1
  9
@@ -733,24 +816,55 @@ CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
 UID:14363a0d17582fe74d4e-closes@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
+DTSTAMP:20270101T172457Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
 SUMMARY:Mary Poppins at the Aloha Theatre — closes (last day)
-DESCRIPTION:Runs 6 dates\, February 19 – 28\, 2027. The Broadway musica
- l about the magical nanny\, four weekends in Kealakekua.  https://alohac
- alendar.com/events/mary-poppins-aloha-theatre-2027-02-19  https://thealo
- hatheatre.ludus.com/show_page.php?show_id=200549293  Sources: AlohaCalen
- dar https://alohacalendar.com/events/mary-poppins-aloha-theatre-2027-02-
- 19
+DESCRIPTION:Runs 12 dates\, February 19 – March 14\, 2027. The Broadway
+  musical about the magical nanny\, four weekends in Kealakekua.  https:/
+ /alohacalendar.com/events/mary-poppins-aloha-theatre-2027-02-19  https:/
+ /thealohatheatre.ludus.com/show_page.php?show_id=200549293  Sources: Alo
+ haCalendar https://alohacalendar.com/events/mary-poppins-aloha-theatre-2
+ 027-02-19
 LOCATION:Aloha Theatre (Big Island)
 URL:https://alohacalendar.com/events/mary-poppins-aloha-theatre-2027-02-1
  9
 CATEGORIES:Family & Keiki
 END:VEVENT
 BEGIN:VEVENT
+UID:36efcbb9079ab7620974@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;TZID=Pacific/Honolulu:20270219T110000
+SUMMARY:Hawaiʻi Island JuggleFest 2027
+DESCRIPTION:Three days of juggling workshops\, games\, jams and shows at 
+ SPACE in lower Puna\, Hawaiʻi Island. Day passes $35\; Saturday gala sh
+ ow only\, $25.  https://alohacalendar.com/events/hawaii-island-jugglefes
+ t-2027  https://www.zeffy.com/en-US/ticketing/hawaii-island-jugglefest-c
+ opy  Sources: AlohaCalendar https://alohacalendar.com/events/hawaii-isla
+ nd-jugglefest-2027
+LOCATION:SPACE (Seaview Performing Arts Center for Education) (Big Island
+ )
+URL:https://alohacalendar.com/events/hawaii-island-jugglefest-2027
+CATEGORIES:Family & Keiki
+END:VEVENT
+BEGIN:VEVENT
+UID:dc32f0e3f30c193cfdb1@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;TZID=Pacific/Honolulu:20270220T160000
+SUMMARY:Illuminate: Donkey Mill Art Center Auction
+DESCRIPTION:A live art auction with dinner and artists at work\, for Donk
+ ey Mill Art Center. Saturday\, February 20\, 2027\, 4–8 PM\, Mauna Lan
+ i.  https://alohacalendar.com/events/illuminate-art-auction-mauna-lani-2
+ 027  Sources: AlohaCalendar https://alohacalendar.com/events/illuminate-
+ art-auction-mauna-lani-2027
+LOCATION:Mauna Lani\, Auberge Resorts Collection (Big Island)
+URL:https://alohacalendar.com/events/illuminate-art-auction-mauna-lani-20
+ 27
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
 UID:82f4f5af4abaf66aa21b@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270220T120000
 SUMMARY:Love the Arts 2027: Volcano Art Center Garden Party
 DESCRIPTION:Volcano Art Center's yearly fundraiser is a garden party at N
@@ -765,23 +879,23 @@ URL:https://alohacalendar.com/events/volcano-art-center-love-the-arts-202
 CATEGORIES:Food & Drink
 END:VEVENT
 BEGIN:VEVENT
-UID:dc32f0e3f30c193cfdb1@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
-DTSTART;TZID=Pacific/Honolulu:20270220T160000
-SUMMARY:Illuminate: Donkey Mill Art Center Auction
-DESCRIPTION:A live art auction with dinner and artists at work\, for Donk
- ey Mill Art Center. Saturday\, February 20\, 2027\, 4–8 PM\, Mauna Lan
- i.  https://alohacalendar.com/events/illuminate-art-auction-mauna-lani-2
- 027  Sources: AlohaCalendar https://alohacalendar.com/events/illuminate-
- art-auction-mauna-lani-2027
-LOCATION:Mauna Lani\, Auberge Resorts Collection (Big Island)
-URL:https://alohacalendar.com/events/illuminate-art-auction-mauna-lani-20
- 27
-CATEGORIES:Food & Drink
+UID:c9810851605a943e2a62@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Heiva i Hawaiʻi 2027: Tahitian Dance Festival
+DESCRIPTION:Two days of Tahitian dance and drumming at the Makaʻeo pavil
+ ion\, Old Airport Beach Park\, Kailua-Kona\, February 27–28\, 2027. Op
+ en to the public.  https://alohacalendar.com/events/heiva-i-hawaii-2027 
+  Sources: AlohaCalendar https://alohacalendar.com/events/heiva-i-hawaii-
+ 2027
+LOCATION:Makaʻeo Pavilion\, Old Airport Beach Park (Big Island)
+URL:https://alohacalendar.com/events/heiva-i-hawaii-2027
+CATEGORIES:Festivals
 END:VEVENT
 BEGIN:VEVENT
 UID:e22ed85a9cd1c12cabac@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270227T090000
 SUMMARY:South Kona Artists Studio Tour 2027
 DESCRIPTION:Visit 21 artists at 14 stops across South Kona on Hawaiʻi Is
@@ -795,7 +909,7 @@ CATEGORIES:Arts & Gallery
 END:VEVENT
 BEGIN:VEVENT
 UID:470bca0c445eae5626d1@hawaii-arts-calendar
-DTSTAMP:20261231T171215Z
+DTSTAMP:20270101T172457Z
 DTSTART;TZID=Pacific/Honolulu:20270228T140000
 SUMMARY:Cristina Cazorla Dance Company: Danzas Solemnes
 DESCRIPTION:Experience the Hawai‘i debut of Cristina Cazorla Dance Comp
@@ -808,5 +922,36 @@ LOCATION:Kahilu Theatre (Big Island)
 URL:https://alohacalendar.com/events/cristina-cazorla-dance-company-danza
  s-solemnes
 CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:8773c9b9fef41610b291@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;TZID=Pacific/Honolulu:20270306T190000
+SUMMARY:Club Kahilu Dance Night: Tango Night w/ Pedro Giraudo Tango Quart
+ et
+DESCRIPTION:Experience the passion\, elegance\, and irresistible rhythms 
+ of Argentina as Club Kahilu transforms into an evening of tango\, music\
+ , and dance.  https://alohacalendar.com/events/club-kahilu-dance-night-t
+ ango-night-w-pedro-giraudo-tango-quartet  https://events.kahilu.org/Choo
+ seSeats/59801  Sources: AlohaCalendar https://alohacalendar.com/events/c
+ lub-kahilu-dance-night-tango-night-w-pedro-giraudo-tango-quartet
+LOCATION:Kahilu Theatre (Big Island)
+URL:https://alohacalendar.com/events/club-kahilu-dance-night-tango-night-
+ w-pedro-giraudo-tango-quartet
+CATEGORIES:Arts & Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:588a2f5eef77f02fb4f3@hawaii-arts-calendar
+DTSTAMP:20270101T172457Z
+DTSTART;TZID=Pacific/Honolulu:20270318T190000
+SUMMARY:Daniel Adam Maltz: Fortepiano in Hilo
+DESCRIPTION:A Beethoven tribute on the fortepiano. Thursday\, March 18\, 
+ 2027\, 7 PM\, The Crown Room\, Hilo. $30.  https://alohacalendar.com/eve
+ nts/daniel-adam-maltz-hilo-2027-03-18  https://www.hawaiiconcertsociety.
+ org/tickets  Sources: AlohaCalendar https://alohacalendar.com/events/dan
+ iel-adam-maltz-hilo-2027-03-18
+LOCATION:The Crown Room (Big Island)
+URL:https://alohacalendar.com/events/daniel-adam-maltz-hilo-2027-03-18
+CATEGORIES:Concerts & Live Music
 END:VEVENT
 END:VCALENDAR
